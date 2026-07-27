@@ -1,0 +1,127 @@
+#STYLE : Checkbutton 20x20 façon VBA
+
+import tkinter as tk
+from tkinter import ttk
+
+
+# -------------------------------------------------------------
+# STYLE : Checkbutton 20x20 façon VBA
+# -------------------------------------------------------------
+def create_checkbox_style(root):
+    style = ttk.Style(root)
+
+    # --- Images 20x20 ---
+    # Case vide bordée de noir
+    unchecked = tk.PhotoImage(width=20, height=20)
+    unchecked.put(("white",), to=(1, 1, 19, 19))
+
+    for i in range(20):
+        unchecked.put(("black",), to=(i, 0))       # haut
+        unchecked.put(("black",), to=(i, 19))      # bas
+        unchecked.put(("black",), to=(0, i))       # gauche
+        unchecked.put(("black",), to=(19, i))      # droite
+
+    # Case cochée : copier la case vide puis dessiner une coche
+    checked = tk.PhotoImage(width=20, height=20)
+    checked.tk.call(checked, "copy", unchecked)
+
+    # Coche simple (modifiable si tu veux plus joli)
+    for x, y in [(5, 10), (6, 11), (7, 12), (8, 13), (9, 12), (10, 11), (11, 10)]:
+        checked.put(("black",), to=(x, y))
+
+    # Définition du nouvel élément
+    style.element_create(
+        "VBA20.indicator",        # nom interne
+        "image", unchecked,
+        ("selected", checked)
+    )
+
+    # Définition du layout du Checkbutton
+    style.layout(
+        "VBA20.TCheckbutton",
+        [
+            ("Checkbutton.padding", {
+                "children": [
+                    ("VBA20.indicator", {"side": "left"}),
+                    ("Checkbutton.label", {"side": "left", "expand": 1})
+                ]
+            })
+        ]
+    )
+
+    # IMPORTANT : retourner les images pour éviter leur destruction
+    return unchecked, checked
+
+
+# -------------------------------------------------------------
+# APPLICATION
+# -------------------------------------------------------------
+class App(tk.Tk):
+    def __init__(self):
+        super().__init__()
+
+        self.title("Formulaire avec Checkbutton 20x20 VBA")
+
+        # Créer style du Checkbutton
+        self.img_unchecked, self.img_checked = create_checkbox_style(self)
+
+        # --- Notebook ---
+        notebook = ttk.Notebook(self)
+        notebook.pack(fill="both", expand=True)
+
+        # --- Onglet principal ---
+        tab1 = ttk.Frame(notebook)
+        notebook.add(tab1, text="Onglet 1")
+
+        # --- Frame interne ---
+        frame = ttk.LabelFrame(tab1, text="Informations")
+        frame.grid(row=0, column=0, padx=10, pady=10, sticky="nsew")
+
+        tab1.rowconfigure(0, weight=1)
+        tab1.columnconfigure(0, weight=1)
+
+        # -----------------------------
+        # Ligne 1 : Radiobuttons + case En vie
+        # -----------------------------
+
+        self.genre = tk.StringVar(value="U")
+
+        rb_m = ttk.Radiobutton(frame, text="M", value="M", variable=self.genre)
+        rb_f = ttk.Radiobutton(frame, text="F", value="F", variable=self.genre)
+        rb_u = ttk.Radiobutton(frame, text="U", value="U", variable=self.genre)
+
+        rb_m.grid(row=0, column=0, padx=5, pady=5, sticky="w")
+        rb_f.grid(row=0, column=1, padx=5, pady=5, sticky="w")
+        rb_u.grid(row=0, column=2, padx=5, pady=5, sticky="w")
+
+        # Case "En vie"
+        self.en_vie = tk.BooleanVar(value=True)
+        chk_envie = ttk.Checkbutton(
+            frame,
+            text="En vie",
+            variable=self.en_vie,
+            style="VBA20.TCheckbutton"
+        )
+        chk_envie.grid(row=0, column=3, padx=(20, 5), pady=5, sticky="w")
+
+        # -----------------------------
+        # Ligne 2 et 3 : Nom / Prénom
+        # -----------------------------
+        ttk.Label(frame, text="Nom :").grid(row=1, column=0, padx=5, pady=5, sticky="e")
+        self.ent_nom = ttk.Entry(frame, width=25)
+        self.ent_nom.grid(row=1, column=1, columnspan=3, padx=5, pady=5, sticky="w")
+
+        ttk.Label(frame, text="Prénom :").grid(row=2, column=0, padx=5, pady=5, sticky="e")
+        self.ent_prenom = ttk.Entry(frame, width=25)
+        self.ent_prenom.grid(row=2, column=1, columnspan=3, padx=5, pady=5, sticky="w")
+
+        # Colonnes extensibles
+        for col in range(4):
+            frame.columnconfigure(col, weight=1)
+
+
+# -------------------------------------------------------------
+# RUN
+# -------------------------------------------------------------
+if __name__ == "__main__":
+    App().mainloop()

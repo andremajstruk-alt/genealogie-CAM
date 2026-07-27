@@ -1,0 +1,60 @@
+#class app
+import tkinter as tk
+from tkinter import ttk
+
+
+class App(tk.Tk):
+    def __init__(self):
+        super().__init__()
+
+        self.title("Notebook + Frame + Radiobuttons")
+
+        # --- Notebook ---
+        notebook = ttk.Notebook(self)
+        notebook.pack(fill="both", expand=True)
+
+        # --- Onglet 1 ---
+        tab1 = ttk.Frame(notebook)
+        notebook.add(tab1, text="Onglet 1")
+
+        # --- Frame interne pour votre contenu ---
+        frame = ttk.LabelFrame(tab1, text="Informations")
+        frame.grid(row=0, column=0, padx=10, pady=10, sticky="nsew")
+
+        # Rendre la frame extensible
+        tab1.columnconfigure(0, weight=1)
+        tab1.rowconfigure(0, weight=1)
+
+        # -----------------------------
+        #  Ligne 1 : Radiobuttons M/F/U
+        # -----------------------------
+
+        self.genre = tk.StringVar(value="U")   # valeur par défaut
+
+        rb_m = ttk.Radiobutton(frame, text="M", value="M", variable=self.genre)
+        rb_f = ttk.Radiobutton(frame, text="F", value="F", variable=self.genre)
+        rb_u = ttk.Radiobutton(frame, text="U", value="U", variable=self.genre)
+
+        rb_m.grid(row=0, column=0, padx=5, pady=5, sticky="w")
+        rb_f.grid(row=0, column=1, padx=5, pady=5, sticky="w")
+        rb_u.grid(row=0, column=2, padx=5, pady=5, sticky="w")
+
+        # -----------------------------
+        #  Ligne 2 : Nom / Prénom
+        # -----------------------------
+
+        ttk.Label(frame, text="Nom :").grid(row=1, column=0, padx=5, pady=5, sticky="e")
+        self.ent_nom = ttk.Entry(frame, width=25)
+        self.ent_nom.grid(row=1, column=1, padx=5, pady=5, sticky="w", columnspan=2)
+
+        ttk.Label(frame, text="Prénom :").grid(row=2, column=0, padx=5, pady=5, sticky="e")
+        self.ent_prenom = ttk.Entry(frame, width=25)
+        self.ent_prenom.grid(row=2, column=1, padx=5, pady=5, sticky="w", columnspan=2)
+
+        # Ajuster largeur des colonnes
+        for col in range(3):
+            frame.columnconfigure(col, weight=1)
+
+
+if __name__ == "__main__":
+    App().mainloop()

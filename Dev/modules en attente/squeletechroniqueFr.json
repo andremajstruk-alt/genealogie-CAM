@@ -1,0 +1,11 @@
+{
+  "birth": {
+    "M": "{first_name} est n� le {weekday} {date} � {place}.",
+    "F": "{first_name} est n�e le {weekday} {date} � {place}."
+  },
+  "parents_intro": "{first_name} {last_name} est l'enfant de :",
+  "father": "{first_name} {last_name}, n� le {date} � {place}.",
+  "mother": "{first_name} {last_name}, n�e le {date} � {place}.",
+  "marriage": "{first_name} {last_name} a �pous� {spouse_first} {spouse_last} le {date} � {place}."
+}
+

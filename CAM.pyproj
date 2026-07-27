@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{ce28238b-915b-4fb0-9fa1-0fb0d68371a7}</ProjectGuid>
+    <ProjectHome />
+    <StartupFile>Dev\main.py</StartupFile>
+    <SearchPath />
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <ProjectTypeGuids>{888888a0-9f3d-457c-b088-3a5042f75d52}</ProjectTypeGuids>
+    <LaunchProvider>Standard Python launcher</LaunchProvider>
+    <InterpreterId />
+    <TestFramework>Pytest</TestFramework>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'" />
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'" />
+  <PropertyGroup>
+    <VisualStudioVersion Condition=" '$(VisualStudioVersion)' == '' ">10.0</VisualStudioVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Dev\main.py" />
+    <Compile Include="Dev\modules\classDB3.py" />
+    <Compile Include="Dev\modules\classFamily.py" />
+    <Compile Include="Dev\modules\classFenetreEditionIndividu.py" />
+    <Compile Include="Dev\modules\classFenetreEditionIndividu2.py" />
+    <Compile Include="Dev\modules\ClassPerson.py" />
+    <Compile Include="Dev\modules\import_gedcomV2.py" />
+    <Compile Include="Dev\modules\module12recherche.py" />
+    <Compile Include="Dev\modules\module1configjson.py" />
+    <Compile Include="Dev\modules\module2arbredecendant.py" />
+    <Compile Include="Dev\modules\module2fctdate.py" />
+    <Compile Include="Dev\modules\module3ascendantgraphique.py" />
+    <Compile Include="Dev\modules\module4descendantgraphique.py" />
+    <Compile Include="Dev\modules\module4newGFAfficherages.py" />
+    <Compile Include="Dev\modules\modulelangues.py" />
+    <Compile Include="Dev\modules\moduleongletascendant.py" />
+    <Compile Include="Dev\modules\ongletchronique.py" />
+    <Compile Include="Dev\modules\__init__.py" />
+    <Compile Include="Dev\scripts\make_scripts_executable.py" />
+    <Compile Include="import sqlite3.py" />
+    <Compile Include="modules\init_db.py" />
+    <Compile Include="modules\module12recherche.py" />
+    <Compile Include=" saisie données.py" />
+    <Compile Include="python Dev\modules\choixlangue.py" />
+    <Compile Include="Recette\main.py" />
+    <Compile Include="test CFT.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="awk Dev\scripts\find_imports.awk" />
+    <Content Include="Dev\modules\!CFTW_ICO.ico" />
+    <Content Include="Dev\scripts\find_imports.bat" />
+    <Content Include="Dev\scripts\find_imports.sh" />
+    <Content Include="icones\event.png" />
+    <Content Include="icones\exit.png" />
+    <Content Include="icones\new.png" />
+    <Content Include="icones\open.png" />
+    <Content Include="icones\person.png" />
+    <Content Include="icones\save.png" />
+    <Content Include="icones\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="awk Dev\" />
+    <Folder Include="awk Dev\scripts\" />
+    <Folder Include="Dev\" />
+    <Folder Include="Dev\modules\" />
+    <Folder Include="Dev\scripts\" />
+    <Folder Include="icones" />
+    <Folder Include="modules\" />
+    <Folder Include="python Dev\" />
+    <Folder Include="python Dev\modules\" />
+    <Folder Include="Recette\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+</Project>

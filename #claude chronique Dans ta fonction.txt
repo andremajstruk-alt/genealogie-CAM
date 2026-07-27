@@ -1,0 +1,49 @@
+#claude chronique Dans ta fonction d'affichage de chronique
+def afficher_chronique(self):
+    self.text.delete("1.0", "end")
+    
+    # Connexion DB
+    conn = sqlite3.connect(self.db_path)
+    
+    # Récupérer la personne
+    person = Person.from_db(conn, self.current_person_id)
+    
+    # === CRÉER LE DICTIONNAIRE COMPLET ===
+    chronicle_data = person.to_chronicle_dict(conn)
+    
+    # Créer le renderer
+    lang = self.lang_var.get()
+    renderer = ChronicleRenderer(f'templates/{lang}.json')
+    
+    # === GÉNÉRER LES DIFFÉRENTES SECTIONS ===
+    
+    # Introduction familiale
+    intro = renderer.render_event('family_intro', chronicle_data, person.gender)
+    self.text.insert("end", intro + "\n\n")
+    
+    # Résumé de vie
+    summary = renderer.render_event('life_summary', chronicle_data, person.gender)
+    self.text.insert("end", summary + "\n\n")
+    
+    # Mariage et enfants
+    if chronicle_data['spouse_name']:
+        marriage = renderer.render_event('marriage_children', chronicle_data, person.gender)
+        self.text.insert("end", marriage + "\n\n")
+    
+    # Événements chronologiques
+    events = self.get_all_events_sorted(person.id, conn)
+    self.text.insert("end", "=== Chronologie ===\n\n")
+    
+    for event in events:
+        # Enrichir avec les données de chronicle_data
+        event_data = chronicle_data.copy()
+        event_data.update({
+            'date': event['date'],
+            'place': event['place'],
+            'misc': event.get('description', '')
+        })
+        
+        texte = renderer.render_event(event['type'], event_data, person.gender)
+        self.text.insert("end", f"• {texte}\n")
+    
+    conn.close()

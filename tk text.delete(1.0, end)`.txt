@@ -1,0 +1,155 @@
+tk text.delete("1.0", "end")` :
+
+## La syntaxe complète :
+
+```python
+self.text.delete("1.0", "end")
+```
+
+C'est la méthode pour **effacer du contenu** dans un widget `Text` de Tkinter.
+
+---
+
+## Les paramètres expliqués :
+
+### 1️⃣ **`"1.0"`** = Position de départ
+
+C'est un **index** dans le format Tkinter pour les widgets Text :
+- `"1"` = **ligne 1** (première ligne)
+- `".0"` = **caractère 0** (premier caractère de cette ligne)
+
+Donc `"1.0"` signifie : **début du texte** (ligne 1, caractère 0)
+
+### 2️⃣ **`"end"`** = Position de fin
+
+C'est un **mot-clé spécial** qui signifie : **la fin du texte**
+
+---
+
+## Donc `delete("1.0", "end")` signifie :
+
+> "Efface tout depuis le début (ligne 1, caractère 0) jusqu'à la fin"
+
+---
+
+## Autres exemples d'index :
+
+```python
+# Effacer tout
+self.text.delete("1.0", "end")
+
+# Effacer la première ligne seulement
+self.text.delete("1.0", "2.0")  # De ligne 1 char 0 à ligne 2 char 0
+
+# Effacer les 5 premiers caractères de la ligne 3
+self.text.delete("3.0", "3.5")  # Ligne 3, du char 0 au char 5
+
+# Effacer un seul caractère à la position ligne 2, char 10
+self.text.delete("2.10")  # Si on met qu'un seul paramètre
+```
+
+---
+
+## Le système d'index Tkinter :
+
+### Format : `"ligne.caractère"`
+
+```python
+"1.0"   # Ligne 1, caractère 0 (tout début)
+"5.12"  # Ligne 5, caractère 12
+"10.0"  # Ligne 10, début de ligne
+```
+
+### Mots-clés spéciaux :
+
+```python
+"end"      # Fin du texte
+"insert"   # Position actuelle du curseur
+"current"  # Position de la souris
+```
+
+### Modificateurs :
+
+```python
+"1.0 + 5 chars"     # 5 caractères après le début
+"end - 1 chars"     # Avant-dernier caractère
+"2.0 lineend"       # Fin de la ligne 2
+```
+
+---
+
+## Visualisation :
+
+Imagine ce texte dans ton widget :
+
+```
+Bonjour    ← Ligne 1
+Monde      ← Ligne 2
+Python     ← Ligne 3
+```
+
+Les index :
+```
+"1.0" → B (début de "Bonjour")
+"1.7" → fin de "Bonjour" (après le 'r')
+"2.0" → M (début de "Monde")
+"end" → fin de "Python"
+```
+
+Donc `delete("1.0", "end")` efface **tout** !
+
+---
+
+## Pourquoi `"1.0"` et pas `"0.0"` ?
+
+Dans Tkinter, **les lignes commencent à 1**, pas à 0 (contrairement à la plupart des choses en programmation). C'est une particularité de Tkinter ! 😊
+
+---
+
+## Comparaison avec d'autres méthodes :
+
+```python
+# EFFACER du contenu
+self.text.delete("1.0", "end")
+
+# INSÉRER du contenu
+self.text.insert("1.0", "Texte au début")
+self.text.insert("end", "Texte à la fin")
+
+# RÉCUPÉRER du contenu
+contenu = self.text.get("1.0", "end")
+premiere_ligne = self.text.get("1.0", "2.0")
+```
+
+---
+
+## Astuce : Effacer SANS le dernier retour à la ligne
+
+Parfois, tu veux récupérer le contenu sans le `\n` final automatique :
+
+```python
+# Avec le \n final
+contenu = self.text.get("1.0", "end")  # "Bonjour\n"
+
+# Sans le \n final
+contenu = self.text.get("1.0", "end-1c")  # "Bonjour"
+#                              ^^^^^^
+#                           "end minus 1 char"
+```
+
+---
+
+C'est plus clair maintenant ? C'est vrai que la notation `"1.0"` est un peu bizarre au début quand on vient de COBOL/Fortran ! 😊
+# Pour un widget Text :
+self.text.delete("1.0", "end")
+
+# Pour un Canvas (graphique) :
+self.canvas.delete("all")
+
+# Pour un Treeview :
+for item in self.tree.get_children():
+    self.tree.delete(item)
+
+# Pour un Frame avec des widgets dedans :
+for widget in self.frame.winfo_children():
+    widget.destroy()

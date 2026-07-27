@@ -1,0 +1,4804 @@
+[
+  {
+    "ref": "400000BIRT Standard",
+    "event": "BIRT",
+    "label": "Event",
+    "en": "Birth",
+    "fr": "Naissance"
+  },
+  {
+    "ref": "400001BIRT sentence1",
+    "event": "BIRT",
+    "label": "",
+    "en": "%N was born %D p{at} %P.",
+    "fr": "%N est né %D p{à} %P."
+  },
+  {
+    "ref": "400002BIRT Sentence2",
+    "event": "BIRT",
+    "label": "",
+    "en": "%W witnessed the birth of %N %D p{at} %P.",
+    "fr": "%W a été témoin de la naissance de %N %D p{à} %P."
+  },
+  {
+    "ref": "400003BIRT Sentence3",
+    "event": "BIRT",
+    "label": "",
+    "en": "%N was born %D p{at} %P.",
+    "fr": "%N est née %D p{à} %P."
+  },
+  {
+    "ref": "400004BIRT sentence4",
+    "event": "BIRT",
+    "label": "",
+    "en": "%W witnessed the birth of %N %D p{at} %P.",
+    "fr": "%W a été témoin de la naissance de %N %D p{à} %P."
+  },
+  {
+    "ref": "400005BIRT sentence5",
+    "event": "BIRT",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400006BIRT sentence6",
+    "event": "BIRT",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400010DEAT",
+    "event": "DEAT",
+    "label": "Standard Event",
+    "en": "Death",
+    "fr": "Décès"
+  },
+  {
+    "ref": "400011DEAT",
+    "event": "DEAT",
+    "label": "Sentence1",
+    "en": "%N died %D m{of} %M p{at} %P.",
+    "fr": "%N est décédé %D m{de} %M p{à} %P."
+  },
+  {
+    "ref": "400012DEAT",
+    "event": "DEAT",
+    "label": "Sentence2",
+    "en": "%W witnessed the death of %N %D m{of} %M p{at} %P.",
+    "fr": "%W a été témoin du décès de %N %D m {de} %M p{à} %P."
+  },
+  {
+    "ref": "400013DEAT",
+    "event": "DEAT",
+    "label": "sentence3",
+    "en": "%N died %D m{of} %M p{at} %P.",
+    "fr": "%N est décédée %D m{de} %M p{à} %P."
+  },
+  {
+    "ref": "400014DEAT",
+    "event": "DEAT",
+    "label": "sentence4",
+    "en": "%W witnessed the death of %N %D m{of} %M p{at} %P.",
+    "fr": "%W a été témoin du décès de %N %D m {de} %M p{à} %P."
+  },
+  {
+    "ref": "400015DEAT",
+    "event": "DEAT",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400016DEAT",
+    "event": "DEAT",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400020ADDR",
+    "event": "ADDR",
+    "label": "Standard Event",
+    "en": "Address",
+    "fr": "Adresse"
+  },
+  {
+    "ref": "400021ADDR",
+    "event": "ADDR",
+    "label": "Sentence1",
+    "en": "%N lived %D a{at} %A %M.",
+    "fr": "%N habitait a{à} %A %D."
+  },
+  {
+    "ref": "400022ADDR",
+    "event": "ADDR",
+    "label": "Sentence2",
+    "en": "%W witnessed the address of %N who lived %D a{at} %A.",
+    "fr": "%W witnessed the address of %N who lived %D a{at} %A."
+  },
+  {
+    "ref": "400023ADDR",
+    "event": "ADDR",
+    "label": "sentence3",
+    "en": "%N lived %D a{at} %A %M.",
+    "fr": "%N habitait a{à} %A %D."
+  },
+  {
+    "ref": "400024ADDR",
+    "event": "ADDR",
+    "label": "sentence4",
+    "en": "%W witnessed the address of %N who lived %D a{at} %A.",
+    "fr": "%W witnessed the address of %N who lived %D a{at} %A."
+  },
+  {
+    "ref": "400025ADDR",
+    "event": "ADDR",
+    "label": "sentence5",
+    "en": "%N s{and} %S lived %D a{at} %A %M.",
+    "fr": "%N s{et} %S habitaient a{à} %A %D ."
+  },
+  {
+    "ref": "400026ADDR",
+    "event": "ADDR",
+    "label": "sentence6",
+    "en": "%W witnessed the address of %N s{and} %S who lived %D a{at} %A.",
+    "fr": "%W witnessed the address of %N s{and} %S who lived %D a{at} %A."
+  },
+  {
+    "ref": "400030ADOP",
+    "event": "ADOP",
+    "label": "Standard Event",
+    "en": "Adoption",
+    "fr": "Adoption"
+  },
+  {
+    "ref": "400031ADOP",
+    "event": "ADOP",
+    "label": "Sentence1",
+    "en": "%N was adopted %D p{at} %P.",
+    "fr": "%N a été adopté %D p{à} %P."
+  },
+  {
+    "ref": "400032ADOP",
+    "event": "ADOP",
+    "label": "Sentence2",
+    "en": "%W witnessed the adoption of %N %D p {at} %P.",
+    "fr": "%W a été témoin de l'adoption de %N %D p{à} %P."
+  },
+  {
+    "ref": "400033ADOP",
+    "event": "ADOP",
+    "label": "sentence3",
+    "en": "%N was adopted %D p{at} %P.",
+    "fr": "%N a été adoptée %D p{à} %P."
+  },
+  {
+    "ref": "400034ADOP",
+    "event": "ADOP",
+    "label": "sentence4",
+    "en": "%W witnessed the adoption of %N %D p {at} %P.",
+    "fr": "%W a été témoin de l'adoption de %N %D p{à} %P."
+  },
+  {
+    "ref": "400035ADOP",
+    "event": "ADOP",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400036ADOP",
+    "event": "ADOP",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400040NALT",
+    "event": "NALT",
+    "label": "Standard Event",
+    "en": "Alternate Name (unofficial name) Language Report for French",
+    "fr": "Alternate Name (unofficial name)"
+  },
+  {
+    "ref": "400041NALT",
+    "event": "NALT",
+    "label": "Sentence1",
+    "en": "%N has an alternate name of %M d{(%D)}.",
+    "fr": "%N has an alternate name of %M d{(%D)}."
+  },
+  {
+    "ref": "400042NALT",
+    "event": "NALT",
+    "label": "Sentence2",
+    "en": "%W witnessed the alternate name of %N which is %M d{(%D)}.",
+    "fr": "%W witnessed the alternate name of %N which is %M d{(%D)}."
+  },
+  {
+    "ref": "400043NALT",
+    "event": "NALT",
+    "label": "sentence3",
+    "en": "%N has an alternate name of %M d{(%D)}.",
+    "fr": "%N has an alternate name of %M d{(%D)}."
+  },
+  {
+    "ref": "400044NALT",
+    "event": "NALT",
+    "label": "sentence4",
+    "en": "%W witnessed the alternate name of %N which is %M d{(%D)}.",
+    "fr": "%W witnessed the alternate name of %N which is %M d{(%D)}."
+  },
+  {
+    "ref": "400045NALT",
+    "event": "NALT",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400046NALT",
+    "event": "NALT",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400050AFN",
+    "event": "AFN",
+    "label": "Standard Event",
+    "en": "Ancestral File Number",
+    "fr": "Ancestral File Number"
+  },
+  {
+    "ref": "400051AFN",
+    "event": "AFN",
+    "label": "Sentence1",
+    "en": "%N has an Ancestral File Number (AFN) of %M d{(%D)}.",
+    "fr": "%N has an Ancestral File Number (AFN) of %M d{(%D)}."
+  },
+  {
+    "ref": "400052AFN",
+    "event": "AFN",
+    "label": "Sentence2",
+    "en": "%W witnessed the Ancestral File Number (AFN) of %N which is %M d{(%D)}.",
+    "fr": "%W witnessed the Ancestral File Number (AFN) of %N which is %M d{(%D)}."
+  },
+  {
+    "ref": "400053AFN",
+    "event": "AFN",
+    "label": "sentence3",
+    "en": "%N has an Ancestral File Number (AFN) of %M d{(%D)}.",
+    "fr": "%N has an Ancestral File Number (AFN) of %M d{(%D)}."
+  },
+  {
+    "ref": "400054AFN",
+    "event": "AFN",
+    "label": "sentence4",
+    "en": "%W witnessed the Ancestral File Number (AFN) of %N which is %M d{(%D)}.",
+    "fr": "%W witnessed the Ancestral File Number (AFN) of %N which is %M d{(%D)}."
+  },
+  {
+    "ref": "400055AFN",
+    "event": "AFN",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400056AFN",
+    "event": "AFN",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400060ANUL",
+    "event": "ANUL",
+    "label": "Standard Event",
+    "en": "Annulment",
+    "fr": "Annulment"
+  },
+  {
+    "ref": "400061ANUL",
+    "event": "ANUL",
+    "label": "Sentence1",
+    "en": "%N and %S had their marriage annuled %D p{at} %P.",
+    "fr": "%N and %S had their marriage annuled %D p{at} %P."
+  },
+  {
+    "ref": "400062ANUL",
+    "event": "ANUL",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400063ANUL",
+    "event": "ANUL",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400064ANUL",
+    "event": "ANUL",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400065ANUL",
+    "event": "ANUL",
+    "label": "sentence5",
+    "en": "%N and %S had their marriage annuled %D p{at} %P.",
+    "fr": "%N and %S had their marriage annuled %D p{at} %P."
+  },
+  {
+    "ref": "400066ANUL",
+    "event": "ANUL",
+    "label": "sentence6",
+    "en": "%W witnessed the marriage annulment of %N and %S %D p{at} %P.",
+    "fr": "%W witnessed the marriage annulment of %N and %S %D p{at} %P."
+  },
+  {
+    "ref": "400070ARVL",
+    "event": "ARVL",
+    "label": "Standard Event",
+    "en": "Arrival",
+    "fr": "Arrivée"
+  },
+  {
+    "ref": "400071ARVL",
+    "event": "ARVL",
+    "label": "Sentence1",
+    "en": "%N arrived %D p{at} %P.",
+    "fr": "%N est arrivé %D p{à} %P."
+  },
+  {
+    "ref": "400072ARVL",
+    "event": "ARVL",
+    "label": "Sentence2",
+    "en": "%W witnessed the arrival of %N %D p{at} %P.",
+    "fr": "%W a été témoin de l'arrivée de %N %D p{à} %P."
+  },
+  {
+    "ref": "400073ARVL",
+    "event": "ARVL",
+    "label": "sentence3",
+    "en": "%N arrived %D p{at} %P.",
+    "fr": "%N est arrivée %D p{à} %P."
+  },
+  {
+    "ref": "400074ARVL",
+    "event": "ARVL",
+    "label": "sentence4",
+    "en": "%W witnessed the arrival of %N %D p{at} %P.",
+    "fr": "%W a été témoin de l'arrivée de %N %D p{à} %P."
+  },
+  {
+    "ref": "400075ARVL",
+    "event": "ARVL",
+    "label": "sentence5",
+    "en": "%N s{and} %S arrived %D p{at} %P.",
+    "fr": "%N s{and} %S sont arrivés %D p{à} %P."
+  },
+  {
+    "ref": "400076ARVL",
+    "event": "ARVL",
+    "label": "sentence6",
+    "en": "%W witnessed the arrival of %N s{and} %S %D p{at} %P.",
+    "fr": "%W a été témoin de l'arrivée de %N et %S %D p{à} %P."
+  },
+  {
+    "ref": "400080BAPM",
+    "event": "BAPM",
+    "label": "Standard Event",
+    "en": "Baptism (cannot substitute for Birth)",
+    "fr": "Baptême (Ne peut remplacer la naissance)"
+  },
+  {
+    "ref": "400081BAPM",
+    "event": "BAPM",
+    "label": "Sentence1",
+    "en": "%N was baptised %D p{at} %P m{by} %M.",
+    "fr": "%N a été baptisé %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400082BAPM",
+    "event": "BAPM",
+    "label": "Sentence2",
+    "en": "%W witnessed the baptism of %N d{on} %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the baptism of %N d{on} %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400083BAPM",
+    "event": "BAPM",
+    "label": "sentence3",
+    "en": "%N was baptised %D p{at} %P m{by} %M.",
+    "fr": "%N a été baptisée %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400084BAPM",
+    "event": "BAPM",
+    "label": "sentence4",
+    "en": "%W witnessed the baptism of %N d{on} %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the baptism of %N d{on} %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400085BAPM",
+    "event": "BAPM",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400086BAPM",
+    "event": "BAPM",
+    "label": "sentence6",
+    "en": "Language Report for French",
+    "fr": ""
+  },
+  {
+    "ref": "400090BAPL",
+    "event": "BAPL",
+    "label": "Standard Event",
+    "en": "Baptism (LDS)",
+    "fr": "Baptism (LDS)"
+  },
+  {
+    "ref": "400091BAPL",
+    "event": "BAPL",
+    "label": "Sentence1",
+    "en": "%N was baptised into the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%N was baptised into the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400092BAPL",
+    "event": "BAPL",
+    "label": "Sentence2",
+    "en": "%W witnessed the baptism of %N into the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the baptism of %N into the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400093BAPL",
+    "event": "BAPL",
+    "label": "sentence3",
+    "en": "%N was baptised into the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%N was baptised into the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400094BAPL",
+    "event": "BAPL",
+    "label": "sentence4",
+    "en": "%W witnessed the baptism of %N into the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the baptism of %N into the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400095BAPL",
+    "event": "BAPL",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400096BAPL",
+    "event": "BAPL",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400100BARM",
+    "event": "BARM",
+    "label": "Standard Event",
+    "en": "Bar Mitzvah",
+    "fr": "Bar Mitzvah"
+  },
+  {
+    "ref": "400101BARM",
+    "event": "BARM",
+    "label": "Sentence1",
+    "en": "%N had a Bar Mitzvah %D p{at} %P.",
+    "fr": "%N had a Bar Mitzvah %D p{at} %P."
+  },
+  {
+    "ref": "400102BARM",
+    "event": "BARM",
+    "label": "Sentence2",
+    "en": "%W witnessed the Bar Mitzvah of %N %D p{at} %P.",
+    "fr": "%W witnessed the Bar Mitzvah of %N %D p{at} %P."
+  },
+  {
+    "ref": "400103BARM",
+    "event": "BARM",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400104BARM",
+    "event": "BARM",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400105BARM",
+    "event": "BARM",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400106BARM",
+    "event": "BARM",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400110BASM",
+    "event": "BASM",
+    "label": "Standard Event",
+    "en": "Bas Mitzvah",
+    "fr": "Bas Mitzvah"
+  },
+  {
+    "ref": "400111BASM",
+    "event": "BASM",
+    "label": "Sentence1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400112BASM",
+    "event": "BASM",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400113BASM",
+    "event": "BASM",
+    "label": "sentence3",
+    "en": "%N had a Bas Mitzvah %D p{at} %P.",
+    "fr": "%N had a Bas Mitzvah %D p{at} %P."
+  },
+  {
+    "ref": "400114BASM",
+    "event": "BASM",
+    "label": "sentence4",
+    "en": "%W witness the Bas Mitzvah of %N %D p {at} %P.",
+    "fr": "%W witness the Bas Mitzvah of %N %D p {at} %P."
+  },
+  {
+    "ref": "400115BASM",
+    "event": "BASM",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400116BASM",
+    "event": "BASM",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400120BLES",
+    "event": "BLES",
+    "label": "Standard Event",
+    "en": "Blessing",
+    "fr": "Bénédiction"
+  },
+  {
+    "ref": "400121BLES",
+    "event": "BLES",
+    "label": "Sentence1",
+    "en": "%N was blessed %D p{at} %P m{by} %M.",
+    "fr": "%N a été béni %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400122BLES",
+    "event": "BLES",
+    "label": "Sentence2",
+    "en": "%W witnessed the blessing of %N %D p {at} %P m{by} %M.",
+    "fr": "%W a été témoin de la bénédiction de %N %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400123BLES",
+    "event": "BLES",
+    "label": "sentence3",
+    "en": "%N was blessed %D p{at} %P m{by} %M.",
+    "fr": "%N a été bénie %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400124BLES",
+    "event": "BLES",
+    "label": "sentence4",
+    "en": "%W witnessed the blessing of %N %D p {at} %P m{by} %M.",
+    "fr": "%W witnessed the blessing of %N %D p {at} %P m{by} %M."
+  },
+  {
+    "ref": "400125BLES",
+    "event": "BLES",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400126BLES",
+    "event": "BLES",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400130BLSL",
+    "event": "BLSL",
+    "label": "Standard Event",
+    "en": "Blessing (LDS)",
+    "fr": "Blessing (LDS)"
+  },
+  {
+    "ref": "400131BLSL",
+    "event": "BLSL",
+    "label": "Sentence1",
+    "en": "%N was blessed in the LDS Church %D p {at} %P m{by} %M.",
+    "fr": "%N was blessed in the LDS Church %D p {at} %P m{by} %M."
+  },
+  {
+    "ref": "400132BLSL",
+    "event": "BLSL",
+    "label": "Sentence2",
+    "en": "%W witnessed the blessing of %N in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the blessing of %N in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400133BLSL",
+    "event": "BLSL",
+    "label": "sentence3",
+    "en": "%N was blessed in the LDS Church %D p {at} %P m{by} %M.",
+    "fr": "%N was blessed in the LDS Church %D p {at} %P m{by} %M."
+  },
+  {
+    "ref": "400134BLSL",
+    "event": "BLSL",
+    "label": "sentence4",
+    "en": "%W witnessed the blessing of %N in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the blessing of %N in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400135BLSL",
+    "event": "BLSL",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400136BLSL",
+    "event": "BLSL",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400140BURI",
+    "event": "BURI",
+    "label": "Standard Event",
+    "en": "Burial Language Report for French",
+    "fr": "Inhumation"
+  },
+  {
+    "ref": "400141BURI",
+    "event": "BURI",
+    "label": "Sentence1",
+    "en": "%N was buried %D p{at} %P.",
+    "fr": "%N a été inhumé %D p{à} %P."
+  },
+  {
+    "ref": "400142BURI",
+    "event": "BURI",
+    "label": "Sentence2",
+    "en": "%W witnessed the burial of %N %D p{at} %P.",
+    "fr": "%W a été témoin de l'inhumation de %N %D p{à} %P."
+  },
+  {
+    "ref": "400143BURI",
+    "event": "BURI",
+    "label": "sentence3",
+    "en": "%N was buried %D p{at} %P.",
+    "fr": "%N a été inhumée %D p{à} %P."
+  },
+  {
+    "ref": "400144BURI",
+    "event": "BURI",
+    "label": "sentence4",
+    "en": "%W witnessed the burial of %N %D p{at} %P.",
+    "fr": "%W a été témoin de l'inhumation de %N %D p{à} %P."
+  },
+  {
+    "ref": "400145BURI",
+    "event": "BURI",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400146BURI",
+    "event": "BURI",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400150BUSN",
+    "event": "BUSN",
+    "label": "Standard Event",
+    "en": "Business Startup",
+    "fr": "Business Startup"
+  },
+  {
+    "ref": "400151BUSN",
+    "event": "BUSN",
+    "label": "Sentence1",
+    "en": "%N started a business %D p{at} %P m {called} %M.",
+    "fr": "%N started a business %D p{at} %P m {called} %M."
+  },
+  {
+    "ref": "400152BUSN",
+    "event": "BUSN",
+    "label": "Sentence2",
+    "en": "%W witnessed the business startup of %N %D p{at} %P m{(the business was called} %M m{)}.",
+    "fr": "%W witnessed the business startup of %N %D p{at} %P m{(the business was called} %M m{)}."
+  },
+  {
+    "ref": "400153BUSN",
+    "event": "BUSN",
+    "label": "sentence3",
+    "en": "%N started a business %D p{at} %P m {called} %M.",
+    "fr": "%N started a business %D p{at} %P m {called} %M."
+  },
+  {
+    "ref": "400154BUSN",
+    "event": "BUSN",
+    "label": "sentence4",
+    "en": "%W witnessed the business startup of %N %D p{at} %P m{(the business was called} %M m{)}.",
+    "fr": "%W witnessed the business startup of %N %D p{at} %P m{(the business was called} %M m{)}."
+  },
+  {
+    "ref": "400155BUSN",
+    "event": "BUSN",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400156BUSN",
+    "event": "BUSN",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400160CANC",
+    "event": "CANC",
+    "label": "Standard Event",
+    "en": "Cancellation of Sealing",
+    "fr": "Cancellation of Sealing"
+  },
+  {
+    "ref": "400161CANC",
+    "event": "CANC",
+    "label": "Sentence1",
+    "en": "%N and %S had their sealing cancelled %D p{at} %P.",
+    "fr": "%N and %S had their sealing cancelled %D p{at} %P."
+  },
+  {
+    "ref": "400162CANC",
+    "event": "CANC",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400163CANC",
+    "event": "CANC",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400164CANC",
+    "event": "CANC",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400165CANC",
+    "event": "CANC",
+    "label": "sentence5",
+    "en": "%N and %S had their sealing cancelled %D p{at} %P.",
+    "fr": "%N and %S had their sealing cancelled %D p{at} %P."
+  },
+  {
+    "ref": "400166CANC",
+    "event": "CANC",
+    "label": "sentence6",
+    "en": "%W witnessed the cancellation of sealing for %N and %S %D p{at} %P.",
+    "fr": "%W witnessed the cancellation of sealing for %N and %S %D p{at} %P."
+  },
+  {
+    "ref": "400170CAST",
+    "event": "CAST",
+    "label": "Standard Event",
+    "en": "Caste",
+    "fr": "Caste"
+  },
+  {
+    "ref": "400171CAST",
+    "event": "CAST",
+    "label": "Sentence1",
+    "en": "%N belonged to the %M caste.",
+    "fr": "%N belonged to the %M caste."
+  },
+  {
+    "ref": "400172CAST",
+    "event": "CAST",
+    "label": "Sentence2",
+    "en": "%N belonged to the %M caste - as witnessed by %W.",
+    "fr": "%N belonged to the %M caste - as witnessed by %W."
+  },
+  {
+    "ref": "400173CAST",
+    "event": "CAST",
+    "label": "sentence3",
+    "en": "%N belonged to the %M caste.",
+    "fr": "%N belonged to the %M caste."
+  },
+  {
+    "ref": "400174CAST",
+    "event": "CAST",
+    "label": "sentence4",
+    "en": "%N belonged to the %M caste - as witnessed by %W.",
+    "fr": "%N belonged to the %M caste - as witnessed by %W."
+  },
+  {
+    "ref": "400175CAST",
+    "event": "CAST",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400176CAST",
+    "event": "CAST",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400180CENS",
+    "event": "CENS",
+    "label": "Standard Event",
+    "en": "Census",
+    "fr": "Recensement"
+  },
+  {
+    "ref": "400181CENS",
+    "event": "CENS",
+    "label": "Sentence1",
+    "en": "%N was recorded in the census %D p{at} %P.",
+    "fr": "%N a été recensé %D p{à} %P."
+  },
+  {
+    "ref": "400182CENS",
+    "event": "CENS",
+    "label": "Sentence2",
+    "en": "%W witnessed the recording in the census of %N %D p{at} %P.",
+    "fr": "%W witnessed the recording in the census of %N %D p{at} %P."
+  },
+  {
+    "ref": "400183CENS",
+    "event": "CENS",
+    "label": "sentence3",
+    "en": "%N was recorded in the census %D p{at} %P.",
+    "fr": "%N a été recensée %D p{à} %P."
+  },
+  {
+    "ref": "400184CENS",
+    "event": "CENS",
+    "label": "sentence4",
+    "en": "%W witnessed the recording in the census of %N %D p{at} %P.",
+    "fr": "%W witnessed the recording in the census of %N %D p{at} %P."
+  },
+  {
+    "ref": "400185CENS",
+    "event": "CENS",
+    "label": "sentence5",
+    "en": "Language Report for French",
+    "fr": ""
+  },
+  {
+    "ref": "400186CENS",
+    "event": "CENS",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400190CHRA",
+    "event": "CHRA",
+    "label": "Standard Event",
+    "en": "Christening (Adult Baptism)",
+    "fr": "Baptême (d'un adulte)"
+  },
+  {
+    "ref": "400191CHRA",
+    "event": "CHRA",
+    "label": "Sentence1",
+    "en": "%N was christened (as an adult) %D p{at} %P.",
+    "fr": "%N a été baptisé (à l'age adulte) %D p{à} %P."
+  },
+  {
+    "ref": "400192CHRA",
+    "event": "CHRA",
+    "label": "Sentence2",
+    "en": "%W witnessed the christening of %N (as an adult) %D p{at} %P.",
+    "fr": "%W witnessed the christening of %N (as an adult) %D p{at} %P."
+  },
+  {
+    "ref": "400193CHRA",
+    "event": "CHRA",
+    "label": "sentence3",
+    "en": "%N was christened (as an adult) %D p{at} %P.",
+    "fr": "%N a été baptisée (à l'age adulte) %D p{à} %P."
+  },
+  {
+    "ref": "400194CHRA",
+    "event": "CHRA",
+    "label": "sentence4",
+    "en": "%W witnessed the christening of %N (as an adult) %D p{at} %P.",
+    "fr": "%W witnessed the christening of %N (as an adult) %D p{at} %P."
+  },
+  {
+    "ref": "400195CHRA",
+    "event": "CHRA",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400196CHRA",
+    "event": "CHRA",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400200CHR",
+    "event": "CHR",
+    "label": "Standard Event",
+    "en": "Christening (Infant, may substitute for birth)",
+    "fr": "Baptême (d'un nouveau-né, peut remplacer la naissance)"
+  },
+  {
+    "ref": "400201CHR",
+    "event": "CHR",
+    "label": "Sentence1",
+    "en": "%N was christened %D p{at} %P m{by} %M.",
+    "fr": "%N a été baptisé %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400202CHR",
+    "event": "CHR",
+    "label": "Sentence2",
+    "en": "%W witnessed the christening of %N %D p{at} %P m{by} %M.",
+    "fr": "%W a été témoin lors du baptême de %N %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400203CHR",
+    "event": "CHR",
+    "label": "sentence3",
+    "en": "%N was christened %D p{at} %P m{by} %M.",
+    "fr": "%N a été baptisée %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400204CHR",
+    "event": "CHR",
+    "label": "sentence4",
+    "en": "%W witnessed the christening of %N %D p{at} %P m{by} %M.",
+    "fr": "%W a été témoin lors du baptême de %N %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400205CHR",
+    "event": "CHR",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400206CHR",
+    "event": "CHR",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400210COLL",
+    "event": "COLL",
+    "label": "Standard Event",
+    "en": "College",
+    "fr": "College"
+  },
+  {
+    "ref": "400211COLL",
+    "event": "COLL",
+    "label": "Sentence1",
+    "en": "%N attended college %D p{at} %P m{and majored in} %M.",
+    "fr": "%N attended college %D p{at} %P m{and majored in} %M."
+  },
+  {
+    "ref": "400212COLL",
+    "event": "COLL",
+    "label": "Sentence2",
+    "en": "%W witnessed the college attendance of %N %D p{at} %P m{majoring in} %M.",
+    "fr": "%W witnessed the college attendance of %N %D p{at} %P m{majoring in} %M."
+  },
+  {
+    "ref": "400213COLL",
+    "event": "COLL",
+    "label": "sentence3",
+    "en": "%N attended college %D p{at} %P m{and majored in} %M.",
+    "fr": "%N attended college %D p{at} %P m{and majored in} %M."
+  },
+  {
+    "ref": "400214COLL",
+    "event": "COLL",
+    "label": "sentence4",
+    "en": "%W witnessed the college attendance of %N %D p{at} %P m{majoring in} %M.",
+    "fr": "%W witnessed the college attendance of %N %D p{at} %P m{majoring in} %M."
+  },
+  {
+    "ref": "400215COLL",
+    "event": "COLL",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400216COLL",
+    "event": "COLL",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400220CONF",
+    "event": "CONF",
+    "label": "Standard Event",
+    "en": "Confirmation",
+    "fr": "Confirmation"
+  },
+  {
+    "ref": "400221CONF",
+    "event": "CONF",
+    "label": "Sentence1",
+    "en": "%N was confirmed %D p{at} %P m{by} %M.",
+    "fr": "%N a été confirmé %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400222CONF",
+    "event": "CONF",
+    "label": "Sentence2",
+    "en": "%W witnessed the confirmation of %N %D p{at} %P m{by} %M.",
+    "fr": "%W a été témoin de la confirmation de %N %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400223CONF",
+    "event": "CONF",
+    "label": "sentence3",
+    "en": "%N was confirmed %D p{at} %P m{by} %M.",
+    "fr": "%N was confirmed %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400224CONF",
+    "event": "CONF",
+    "label": "sentence4",
+    "en": "%W witnessed the confirmation of %N %D p{at} %P m{by} %M.",
+    "fr": "%W a été témoin de la confirmation de %N %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400225CONF",
+    "event": "CONF",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400226CONF",
+    "event": "CONF",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400230CONL",
+    "event": "CONL",
+    "label": "Standard Event",
+    "en": "Confirmation (LDS)",
+    "fr": "Confirmation (LDS)"
+  },
+  {
+    "ref": "400231CONL",
+    "event": "CONL",
+    "label": "Sentence1",
+    "en": "%N was confirmed into the LDS Church %D p{at} %P m{by} %M. Language Report for French",
+    "fr": "%N was confirmed into the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400232CONL",
+    "event": "CONL",
+    "label": "Sentence2",
+    "en": "%W witnessed the confirmation of %N into the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the confirmation of %N into the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400233CONL",
+    "event": "CONL",
+    "label": "sentence3",
+    "en": "%N was confirmed into the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%N was confirmed into the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400234CONL",
+    "event": "CONL",
+    "label": "sentence4",
+    "en": "%W witnessed the confirmation of %N into the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the confirmation of %N into the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400235CONL",
+    "event": "CONL",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400236CONL",
+    "event": "CONL",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400240CREM",
+    "event": "CREM",
+    "label": "Standard Event",
+    "en": "Cremation",
+    "fr": "Incinération"
+  },
+  {
+    "ref": "400241CREM",
+    "event": "CREM",
+    "label": "Sentence1",
+    "en": "%N was cremated %D p{at} %P.",
+    "fr": "%N a été incinéré %D p{à} %P."
+  },
+  {
+    "ref": "400242CREM",
+    "event": "CREM",
+    "label": "Sentence2",
+    "en": "%W witnessed the cremation of %N %D p {at} %P.",
+    "fr": "%W a été témoin de l'incinération de %N %D p{à} %P."
+  },
+  {
+    "ref": "400243CREM",
+    "event": "CREM",
+    "label": "sentence3",
+    "en": "%N was cremated %D p{at} %P.",
+    "fr": "%N a été incinérée %D p{à} %P."
+  },
+  {
+    "ref": "400244CREM",
+    "event": "CREM",
+    "label": "sentence4",
+    "en": "%W witnessed the cremation of %N %D p {at} %P.",
+    "fr": "%W witnessed the cremation of %N %D p {at} %P."
+  },
+  {
+    "ref": "400245CREM",
+    "event": "CREM",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400246CREM",
+    "event": "CREM",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400250DPRT",
+    "event": "DPRT",
+    "label": "Standard Event",
+    "en": "Departure",
+    "fr": "Embarquement"
+  },
+  {
+    "ref": "400251DPRT",
+    "event": "DPRT",
+    "label": "Sentence1",
+    "en": "%N departed %D p{from} %P.",
+    "fr": "%N a embarqué %D p{à} %P."
+  },
+  {
+    "ref": "400252DPRT",
+    "event": "DPRT",
+    "label": "Sentence2",
+    "en": "%W witnessed the departure of %N %D p {from} %P.",
+    "fr": "%W a été témoin de l'embarquement de %N %D p{à} %P."
+  },
+  {
+    "ref": "400253DPRT",
+    "event": "DPRT",
+    "label": "sentence3",
+    "en": "%N departed %D p{from} %P.",
+    "fr": "%N a embarqué %D p{à} %P."
+  },
+  {
+    "ref": "400254DPRT",
+    "event": "DPRT",
+    "label": "sentence4",
+    "en": "%W witnessed the departure of %N %D p {from} %P.",
+    "fr": "%W witnessed the departure of %N %D p {at} %P."
+  },
+  {
+    "ref": "400255DPRT",
+    "event": "DPRT",
+    "label": "sentence5",
+    "en": "%N s{and} %S departed %D p{from} %P.",
+    "fr": "%N ont embarqué %D p{à} %P."
+  },
+  {
+    "ref": "400256DPRT",
+    "event": "DPRT",
+    "label": "sentence6",
+    "en": "%W witnessed the departure of %N s{and} %S %D p{from} %P.",
+    "fr": "%W witnessed the departure of %N s{and} %S %D p{at} %P."
+  },
+  {
+    "ref": "400260DESC",
+    "event": "DESC",
+    "label": "Standard Event",
+    "en": "Description",
+    "fr": "Description"
+  },
+  {
+    "ref": "400261DESC",
+    "event": "DESC",
+    "label": "Sentence1",
+    "en": "%N was described as %M d{on} %D.",
+    "fr": "%N était décrit comme %M %D."
+  },
+  {
+    "ref": "400262DESC",
+    "event": "DESC",
+    "label": "Sentence2",
+    "en": "%W witnessed the description of %N as %M d{on} %D.",
+    "fr": "%W witnessed the description of %N as %M d{on} %D."
+  },
+  {
+    "ref": "400263DESC",
+    "event": "DESC",
+    "label": "sentence3",
+    "en": "%N was described as %M d{on} %D.",
+    "fr": "%N était décrite comme %M %D."
+  },
+  {
+    "ref": "400264DESC",
+    "event": "DESC",
+    "label": "sentence4",
+    "en": "%W witnessed the description of %N as %M d{on} %D.",
+    "fr": "%W witnessed the description of %N as %M d{on} %D."
+  },
+  {
+    "ref": "400265DESC",
+    "event": "DESC",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400266DESC",
+    "event": "DESC",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400270DIV Standard",
+    "event": "DIV",
+    "label": "Event",
+    "en": "Divorce",
+    "fr": "Divorce"
+  },
+  {
+    "ref": "400271DIV Sentence1",
+    "event": "DIV",
+    "label": "",
+    "en": "%N and %S were divorced %D p{at} %P.",
+    "fr": "%N et %S ont divorcé %D p{à} %P."
+  },
+  {
+    "ref": "400272DIV Sentence2",
+    "event": "DIV",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400273DIV sentence3",
+    "event": "DIV",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400274DIV sentence4",
+    "event": "DIV",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400275DIV sentence5",
+    "event": "DIV",
+    "label": "",
+    "en": "%N and %S were divorced %D p{at} %P.",
+    "fr": "%N et %S ont divorcé %D p{à} %P."
+  },
+  {
+    "ref": "400276DIV sentence6",
+    "event": "DIV",
+    "label": "",
+    "en": "%W witnessed the divorce of %N and %S %D p{at} %P.",
+    "fr": "%W a été témoin du divorce de %N et %S %D p{à} %P."
+  },
+  {
+    "ref": "400280DIVF",
+    "event": "DIVF",
+    "label": "Standard Event",
+    "en": "Divorce Filing",
+    "fr": "Divorce Filing"
+  },
+  {
+    "ref": "400281DIVF",
+    "event": "DIVF",
+    "label": "Sentence1",
+    "en": "%N and %S filed for divorce %D p{at} %P. Language Report for French",
+    "fr": "%N and %S filed for divorce %D p{at} %P."
+  },
+  {
+    "ref": "400282DIVF",
+    "event": "DIVF",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400283DIVF",
+    "event": "DIVF",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400284DIVF",
+    "event": "DIVF",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400285DIVF",
+    "event": "DIVF",
+    "label": "sentence5",
+    "en": "%N and %S filed for divorce %D p{at} %P.",
+    "fr": "%N et %S ont entamé une procédure de divorce %D p{à} %P."
+  },
+  {
+    "ref": "400286DIVF",
+    "event": "DIVF",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400290EDUC",
+    "event": "EDUC",
+    "label": "Standard Event",
+    "en": "Education",
+    "fr": "Education"
+  },
+  {
+    "ref": "400291EDUC",
+    "event": "EDUC",
+    "label": "Sentence1",
+    "en": "%N was educated %D p{at} %P m {majoring in} %M.",
+    "fr": "%N was educated %D p{at} %P m {majoring in} %M."
+  },
+  {
+    "ref": "400292EDUC",
+    "event": "EDUC",
+    "label": "Sentence2",
+    "en": "%W witnessed the education of %N %D p {at} %P m{majoring in} %M.",
+    "fr": "%W witnessed the education of %N %D p {at} %P m{majoring in} %M."
+  },
+  {
+    "ref": "400293EDUC",
+    "event": "EDUC",
+    "label": "sentence3",
+    "en": "%N was educated %D p{at} %P m {majoring in} %M.",
+    "fr": "%N was educated %D p{at} %P m {majoring in} %M."
+  },
+  {
+    "ref": "400294EDUC",
+    "event": "EDUC",
+    "label": "sentence4",
+    "en": "%W witnessed the education of %N %D p {at} %P m{majoring in} %M.",
+    "fr": "%W witnessed the education of %N %D p {at} %P m{majoring in} %M."
+  },
+  {
+    "ref": "400295EDUC",
+    "event": "EDUC",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400296EDUC",
+    "event": "EDUC",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400300ELEM",
+    "event": "ELEM",
+    "label": "Standard Event",
+    "en": "Elementary School Attendance",
+    "fr": "Elementary School Attendance"
+  },
+  {
+    "ref": "400301ELEM",
+    "event": "ELEM",
+    "label": "Sentence1",
+    "en": "%N attended Elementary School %D p{at} %P.",
+    "fr": "%N attended Elementary School %D p{at} %P."
+  },
+  {
+    "ref": "400302ELEM",
+    "event": "ELEM",
+    "label": "Sentence2",
+    "en": "%W witnessed the Elementary School attendance of %N %D p{at} %P.",
+    "fr": "%W witnessed the Elementary School attendance of %N %D p{at} %P."
+  },
+  {
+    "ref": "400303ELEM",
+    "event": "ELEM",
+    "label": "sentence3",
+    "en": "%N attended Elementary School %D p{at} %P.",
+    "fr": "%N attended Elementary School %D p{at} %P."
+  },
+  {
+    "ref": "400304ELEM",
+    "event": "ELEM",
+    "label": "sentence4",
+    "en": "%W witnessed the Elementary School attendance of %N %D p{at} %P.",
+    "fr": "%W witnessed the Elementary School attendance of %N %D p{at} %P."
+  },
+  {
+    "ref": "400305ELEM",
+    "event": "ELEM",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400306ELEM",
+    "event": "ELEM",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400310EMIG",
+    "event": "EMIG",
+    "label": "Standard Event",
+    "en": "Emigration",
+    "fr": "Emigration"
+  },
+  {
+    "ref": "400311EMIG",
+    "event": "EMIG",
+    "label": "Sentence1",
+    "en": "%N emigrated %D p{from} %P.",
+    "fr": "%N a émigré %D p{vers} %P."
+  },
+  {
+    "ref": "400312EMIG",
+    "event": "EMIG",
+    "label": "Sentence2",
+    "en": "%W witnessed the emigration of %N %D p{from} %P.",
+    "fr": "%W a été témoin de l'émigration de %N %D p{vers} %P."
+  },
+  {
+    "ref": "400313EMIG",
+    "event": "EMIG",
+    "label": "sentence3",
+    "en": "%N emigrated %D p{from} %P.",
+    "fr": "%N %S a émigré %D p{vers} %P."
+  },
+  {
+    "ref": "400314EMIG",
+    "event": "EMIG",
+    "label": "sentence4",
+    "en": "%W witnessed the emigration of %N %D p{from} %P.",
+    "fr": "%W a été témoin de l'émigration de %N %D p{vers} %P."
+  },
+  {
+    "ref": "400315EMIG",
+    "event": "EMIG",
+    "label": "sentence5",
+    "en": "%N s{and} %S emigrated %D p{from} %P.",
+    "fr": "%N s{et} %S ont émigré %D p{vers} %P."
+  },
+  {
+    "ref": "400316EMIG",
+    "event": "EMIG",
+    "label": "sentence6",
+    "en": "%W witnessed the emigration of %N s {and} %S %D p{from} %P.",
+    "fr": "%W a été témoin de l'émigration de %N s {et} %S %D p{vers} %P."
+  },
+  {
+    "ref": "400320EMPL",
+    "event": "EMPL",
+    "label": "Standard Event",
+    "en": "Employment",
+    "fr": "Emploi"
+  },
+  {
+    "ref": "400321EMPL",
+    "event": "EMPL",
+    "label": "Sentence1",
+    "en": "%N was employed %D p{at} %P m{by} %M.",
+    "fr": "%N était employé m{par} %M p{à} %P %D."
+  },
+  {
+    "ref": "400322EMPL",
+    "event": "EMPL",
+    "label": "Sentence2",
+    "en": "%W witnessed the employment of %N %D p{at} %P m{by} %M.",
+    "fr": "%W a été témoin que %N était employé m{by} %M p{at} %P %D."
+  },
+  {
+    "ref": "400323EMPL",
+    "event": "EMPL",
+    "label": "sentence3",
+    "en": "%N was employed %D p{at} %P m{by} %M.",
+    "fr": "%N était employée m{par} %M p{à} %P %D."
+  },
+  {
+    "ref": "400324EMPL",
+    "event": "EMPL",
+    "label": "sentence4",
+    "en": "%W witnessed the employment of %N %D p{at} %P m{by} %M.",
+    "fr": "%W a été témoin que %N était employé m{by} %M p{at} %P %D."
+  },
+  {
+    "ref": "400325EMPL",
+    "event": "EMPL",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400326EMPL",
+    "event": "EMPL",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400330ENDL",
+    "event": "ENDL",
+    "label": "Standard Event",
+    "en": "Endowment (LDS) Language Report for French",
+    "fr": "Endowment (LDS)"
+  },
+  {
+    "ref": "400331ENDL",
+    "event": "ENDL",
+    "label": "Sentence1",
+    "en": "%N was endowed %D p{at} %P.",
+    "fr": "%N was endowed %D p{at} %P."
+  },
+  {
+    "ref": "400332ENDL",
+    "event": "ENDL",
+    "label": "Sentence2",
+    "en": "%W witnessed the endowment of %N %D p{at} %P.",
+    "fr": "%W witnessed the endowment of %N %D p{at} %P."
+  },
+  {
+    "ref": "400333ENDL",
+    "event": "ENDL",
+    "label": "sentence3",
+    "en": "%N was endowed %D p{at} %P.",
+    "fr": "%N was endowed %D p{at} %P."
+  },
+  {
+    "ref": "400334ENDL",
+    "event": "ENDL",
+    "label": "sentence4",
+    "en": "%W witnessed the endowment of %N %D p{at} %P.",
+    "fr": "%W witnessed the endowment of %N %D p{at} %P."
+  },
+  {
+    "ref": "400335ENDL",
+    "event": "ENDL",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400336ENDL",
+    "event": "ENDL",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400340ENGA",
+    "event": "ENGA",
+    "label": "Standard Event",
+    "en": "Engagement of Marriage",
+    "fr": "Fiançailles"
+  },
+  {
+    "ref": "400341ENGA",
+    "event": "ENGA",
+    "label": "Sentence1",
+    "en": "%N and %S were engaged to be married %D p{at} %P.",
+    "fr": "%N et %S se sont fillancés le %D p{à} %P."
+  },
+  {
+    "ref": "400342ENGA",
+    "event": "ENGA",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400343ENGA",
+    "event": "ENGA",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400344ENGA",
+    "event": "ENGA",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400345ENGA",
+    "event": "ENGA",
+    "label": "sentence5",
+    "en": "%N and %S were engaged to be married %D p{at} %P.",
+    "fr": "%N and %S se sont fiancés %D p{à} %P."
+  },
+  {
+    "ref": "400346ENGA",
+    "event": "ENGA",
+    "label": "sentence6",
+    "en": "%W witnessed the marriage engagement of %N and %S %D p{at} %P.",
+    "fr": "%W a été témoin des fiançailles de %N et %S %D p{à} %P."
+  },
+  {
+    "ref": "400350BOUP",
+    "event": "BOUP",
+    "label": "Standard Event",
+    "en": "Estate Inventory Proceedings",
+    "fr": "Estate Inventory Proceedings"
+  },
+  {
+    "ref": "400351BOUP",
+    "event": "BOUP",
+    "label": "Sentence1",
+    "en": "%N had an estate inventory %D p{at} %P.",
+    "fr": "%N had an estate inventory %D p{at} %P."
+  },
+  {
+    "ref": "400352BOUP",
+    "event": "BOUP",
+    "label": "Sentence2",
+    "en": "%W witnessed the estate inventory of %N %D p{at} %P.",
+    "fr": "%W witnessed the estate inventory of %N %D p{at} %P."
+  },
+  {
+    "ref": "400353BOUP",
+    "event": "BOUP",
+    "label": "sentence3",
+    "en": "%N had an estate inventory %D p{at} %P.",
+    "fr": "%N had an estate inventory %D p{at} %P."
+  },
+  {
+    "ref": "400354BOUP",
+    "event": "BOUP",
+    "label": "sentence4",
+    "en": "%W witnessed the estate inventory of %N %D p{at} %P.",
+    "fr": "%W witnessed the estate inventory of %N %D p{at} %P."
+  },
+  {
+    "ref": "400355BOUP",
+    "event": "BOUP",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400356BOUP",
+    "event": "BOUP",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400360EXCO",
+    "event": "EXCO",
+    "label": "Standard Event",
+    "en": "Excommunication",
+    "fr": "Excommunication"
+  },
+  {
+    "ref": "400361EXCO",
+    "event": "EXCO",
+    "label": "Sentence1",
+    "en": "%N was excommunicated %D p{at} %P.",
+    "fr": "%N a été excomunié %D p{à} %P."
+  },
+  {
+    "ref": "400362EXCO",
+    "event": "EXCO",
+    "label": "Sentence2",
+    "en": "%W witnessed the excommunication of %N %D p{at} %P.",
+    "fr": "%W a été témoin de l'excommunication de %N %D p{à} %P."
+  },
+  {
+    "ref": "400363EXCO",
+    "event": "EXCO",
+    "label": "sentence3",
+    "en": "%N was excommunicated %D p{at} %P.",
+    "fr": "%N a été excomuniée %D p{à} %P."
+  },
+  {
+    "ref": "400364EXCO",
+    "event": "EXCO",
+    "label": "sentence4",
+    "en": "%W witnessed the excommunication of %N %D p{at} %P.",
+    "fr": "%W a été témoin de l'excommunication de %N %D p{à} %P."
+  },
+  {
+    "ref": "400365EXCO",
+    "event": "EXCO",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400366EXCO",
+    "event": "EXCO",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400370FCOM",
+    "event": "FCOM",
+    "label": "Standard Event",
+    "en": "First Communion",
+    "fr": "Première communion"
+  },
+  {
+    "ref": "400371FCOM",
+    "event": "FCOM",
+    "label": "Sentence1",
+    "en": "%N received first communion %D p{at} %P.",
+    "fr": "%N a reçu sa première communion %D p {à} %P."
+  },
+  {
+    "ref": "400372FCOM",
+    "event": "FCOM",
+    "label": "Sentence2",
+    "en": "%W witnessed the first communion of %N %D p{at} %P.",
+    "fr": "%W a été témoin de la première communion de %N %D p{à} %P."
+  },
+  {
+    "ref": "400373FCOM",
+    "event": "FCOM",
+    "label": "sentence3",
+    "en": "%N received first communion %D p{at} %P.",
+    "fr": "%N a reçu sa première communion %D p {à} %P."
+  },
+  {
+    "ref": "400374FCOM",
+    "event": "FCOM",
+    "label": "sentence4",
+    "en": "%W witnessed the first communion of %N %D p{at} %P.",
+    "fr": "%W witnessed the first communion of %N %D p{at} %P."
+  },
+  {
+    "ref": "400375FCOM",
+    "event": "FCOM",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400376FCOM",
+    "event": "FCOM",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400380FDAT",
+    "event": "FDAT",
+    "label": "Standard Event",
+    "en": "First Date",
+    "fr": "Première Rencontre"
+  },
+  {
+    "ref": "400381FDAT",
+    "event": "FDAT",
+    "label": "Sentence1",
+    "en": "Language Report for French",
+    "fr": ""
+  },
+  {
+    "ref": "400382FDAT",
+    "event": "FDAT",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400383FDAT",
+    "event": "FDAT",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400384FDAT",
+    "event": "FDAT",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400385FDAT",
+    "event": "FDAT",
+    "label": "sentence5",
+    "en": "%N and %S had their first date %D p{at} %P.",
+    "fr": "%N and %S had their first date %D p{at} %P."
+  },
+  {
+    "ref": "400386FDAT",
+    "event": "FDAT",
+    "label": "sentence6",
+    "en": "%W witnessed the first date of %N and %S %D p{at} %P.",
+    "fr": "%W witnessed the first date of %N and %S %D p{at} %P."
+  },
+  {
+    "ref": "400390GRAD",
+    "event": "GRAD",
+    "label": "Standard Event",
+    "en": "Graduation",
+    "fr": "Graduation"
+  },
+  {
+    "ref": "400391GRAD",
+    "event": "GRAD",
+    "label": "Sentence1",
+    "en": "%N graduated %D p{from} %P m{with a degree in} %M.",
+    "fr": "%N graduated %D p{from} %P m{with a degree in} %M."
+  },
+  {
+    "ref": "400392GRAD",
+    "event": "GRAD",
+    "label": "Sentence2",
+    "en": "%W witnessed the graduation of %N %D p{from} %P m{with a degree in} %M.",
+    "fr": "%W witnessed the graduation of %N %D p{from} %P m{with a degree in} %M."
+  },
+  {
+    "ref": "400393GRAD",
+    "event": "GRAD",
+    "label": "sentence3",
+    "en": "%N graduated %D p{from} %P m{with a degree in} %M.",
+    "fr": "%N graduated %D p{from} %P m{with a degree in} %M."
+  },
+  {
+    "ref": "400394GRAD",
+    "event": "GRAD",
+    "label": "sentence4",
+    "en": "%W witnessed the graduation of %N %D p{from} %P m{with a degree in} %M.",
+    "fr": "%W witnessed the graduation of %N %D p{from} %P m{with a degree in} %M."
+  },
+  {
+    "ref": "400395GRAD",
+    "event": "GRAD",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400396GRAD",
+    "event": "GRAD",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400400HSCH",
+    "event": "HSCH",
+    "label": "Standard Event",
+    "en": "High School Attendance",
+    "fr": "High School Attendance"
+  },
+  {
+    "ref": "400401HSCH",
+    "event": "HSCH",
+    "label": "Sentence1",
+    "en": "%N attended High School %D p{at} %P.",
+    "fr": "%N attended High School %D p{at} %P."
+  },
+  {
+    "ref": "400402HSCH",
+    "event": "HSCH",
+    "label": "Sentence2",
+    "en": "%W witnessed the High School attendance of %N %D p{at} %P.",
+    "fr": "%W witnessed the High School attendance of %N %D p{at} %P."
+  },
+  {
+    "ref": "400403HSCH",
+    "event": "HSCH",
+    "label": "sentence3",
+    "en": "%N attended High School %D p{at} %P.",
+    "fr": "%N attended High School %D p{at} %P."
+  },
+  {
+    "ref": "400404HSCH",
+    "event": "HSCH",
+    "label": "sentence4",
+    "en": "%W witnessed the High School attendance of %N %D p{at} %P.",
+    "fr": "%W witnessed the High School attendance of %N %D p{at} %P."
+  },
+  {
+    "ref": "400405HSCH",
+    "event": "HSCH",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400406HSCH",
+    "event": "HSCH",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400410HREL",
+    "event": "HREL",
+    "label": "Standard Event",
+    "en": "Hospital Release",
+    "fr": "Hospital Release"
+  },
+  {
+    "ref": "400411HREL",
+    "event": "HREL",
+    "label": "Sentence1",
+    "en": "%N was released from the hospital %D p {at} %P.",
+    "fr": "%N was released from the hospital %D p {at} %P."
+  },
+  {
+    "ref": "400412HREL",
+    "event": "HREL",
+    "label": "Sentence2",
+    "en": "%W witnesssed %N released from the hospital %D p{at} %P.",
+    "fr": "%W witnesssed %N released from the hospital %D p{at} %P."
+  },
+  {
+    "ref": "400413HREL",
+    "event": "HREL",
+    "label": "sentence3",
+    "en": "%N was released from the hospital %D p {at} %P.",
+    "fr": "%N was released from the hospital %D p {at} %P."
+  },
+  {
+    "ref": "400414HREL",
+    "event": "HREL",
+    "label": "sentence4",
+    "en": "%W witnesssed %N released from the hospital %D p{at} %P.",
+    "fr": "%W witnesssed %N released from the hospital %D p{at} %P."
+  },
+  {
+    "ref": "400415HREL",
+    "event": "HREL",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400416HREL",
+    "event": "HREL",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400420IDA Standard",
+    "event": "IDA",
+    "label": "Event",
+    "en": "Identification Tag A",
+    "fr": "Identification Tag A"
+  },
+  {
+    "ref": "400421IDA Sentence1",
+    "event": "IDA",
+    "label": "",
+    "en": "%N has an Identification Number %D p{of} %P.",
+    "fr": "%N has an Identification Number %D p{of} %P."
+  },
+  {
+    "ref": "400422IDA Sentence2",
+    "event": "IDA",
+    "label": "",
+    "en": "%W witnessed that %N has an Identification Number %D p{of} %P.",
+    "fr": "%W witnessed that %N has an Identification Number %D p{of} %P."
+  },
+  {
+    "ref": "400423IDA sentence3",
+    "event": "IDA",
+    "label": "",
+    "en": "%N has an Identification Number %D p{of} %P.",
+    "fr": "%N has an Identification Number %D p{of} %P."
+  },
+  {
+    "ref": "400424IDA sentence4",
+    "event": "IDA",
+    "label": "",
+    "en": "%W witnessed that %N has an Identification Number %D p{of} %P.",
+    "fr": "%W witnessed that %N has an Identification Number %D p{of} %P."
+  },
+  {
+    "ref": "400425IDA sentence5",
+    "event": "IDA",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400426IDA sentence6",
+    "event": "IDA",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400430IMMI Standard",
+    "event": "IMMI",
+    "label": "Event",
+    "en": "Immigration Language Report for French",
+    "fr": "Immigration"
+  },
+  {
+    "ref": "400431IMMI Sentence1",
+    "event": "IMMI",
+    "label": "",
+    "en": "%N immigrated %D p{to} %P.",
+    "fr": "%N a immigré %D p{de} %P."
+  },
+  {
+    "ref": "400432IMMI Sentence2",
+    "event": "IMMI",
+    "label": "",
+    "en": "%W witnessed the immigration of %N %D p{to} %P.",
+    "fr": "%W witnessed the immigration of %N %D p{from} %P."
+  },
+  {
+    "ref": "400433IMMI sentence3",
+    "event": "IMMI",
+    "label": "",
+    "en": "%N immigrated %D p{to} %P.",
+    "fr": "%N a immigré %D p{de} %P."
+  },
+  {
+    "ref": "400434IMMI sentence4",
+    "event": "IMMI",
+    "label": "",
+    "en": "%W witnessed the immigration of %N %D p{to} %P.",
+    "fr": "%W witnessed the immigration of %N %D p{from} %P."
+  },
+  {
+    "ref": "400435IMMI sentence5",
+    "event": "IMMI",
+    "label": "",
+    "en": "%N s{and} %S immigrated %D p{to} %P.",
+    "fr": "%N s{and} %S immigrated %D p{from} %P."
+  },
+  {
+    "ref": "400436IMMI sentence6",
+    "event": "IMMI",
+    "label": "",
+    "en": "%W witnessed the immigration of %N s {and} %S %D p{to} %P.",
+    "fr": "%W witnessed the immigration of %N s {and} %S %D p{from} %P."
+  },
+  {
+    "ref": "400440IMMU",
+    "event": "IMMU",
+    "label": "Standard Event",
+    "en": "Immunization",
+    "fr": "Immunization"
+  },
+  {
+    "ref": "400441IMMU",
+    "event": "IMMU",
+    "label": "Sentence1",
+    "en": "%N recieved immunizations %D p{at} %P.",
+    "fr": "%N recieved immunizations %D p{at} %P."
+  },
+  {
+    "ref": "400442IMMU",
+    "event": "IMMU",
+    "label": "Sentence2",
+    "en": "%W witnessed that %N recieved immunizations %D p{at} %P.",
+    "fr": "%W witnessed that %N recieved immunizations %D p{at} %P."
+  },
+  {
+    "ref": "400443IMMU",
+    "event": "IMMU",
+    "label": "sentence3",
+    "en": "%N recieved immunizations %D p{at} %P.",
+    "fr": "%N recieved immunizations %D p{at} %P."
+  },
+  {
+    "ref": "400444IMMU",
+    "event": "IMMU",
+    "label": "sentence4",
+    "en": "%W witnessed that %N recieved immunizations %D p{at} %P.",
+    "fr": "%W witnessed that %N recieved immunizations %D p{at} %P."
+  },
+  {
+    "ref": "400445IMMU",
+    "event": "IMMU",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400446IMMU",
+    "event": "IMMU",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400450LIVD Standard",
+    "event": "LIVD",
+    "label": "Event",
+    "en": "Lived",
+    "fr": "Habitait"
+  },
+  {
+    "ref": "400451LIVD Sentence1",
+    "event": "LIVD",
+    "label": "",
+    "en": "%N lived %D p{at} %P.",
+    "fr": "%N habitait %D p{à} %P."
+  },
+  {
+    "ref": "400452LIVD Sentence2",
+    "event": "LIVD",
+    "label": "",
+    "en": "%w witnessed that %N lived %D p{at} %P.",
+    "fr": "%w a été témoin que %N habitait %D p{à} %P."
+  },
+  {
+    "ref": "400453LIVD sentence3",
+    "event": "LIVD",
+    "label": "",
+    "en": "%N lived %D p{at} %P.",
+    "fr": "%N habitait %D p{à} %P."
+  },
+  {
+    "ref": "400454LIVD sentence4",
+    "event": "LIVD",
+    "label": "",
+    "en": "%w witnessed that %N lived %D p{at} %P.",
+    "fr": "%w a été témoin que %N habitait %D p{à} %P."
+  },
+  {
+    "ref": "400455LIVD sentence5",
+    "event": "LIVD",
+    "label": "",
+    "en": "%N s{and} %S lived %D p{at} %P.",
+    "fr": "%N s{et} %S habitaient %D p{à} %P."
+  },
+  {
+    "ref": "400456LIVD sentence6",
+    "event": "LIVD",
+    "label": "",
+    "en": "%w witnessed that %N s{and} %S lived %D p{at} %P.",
+    "fr": "%w a été témoin que %N et %S habitaient %D p{à} %P."
+  },
+  {
+    "ref": "400460LTOG",
+    "event": "LTOG",
+    "label": "Standard Event",
+    "en": "Lived Together (unmarried)",
+    "fr": "Concubinage"
+  },
+  {
+    "ref": "400461LTOG",
+    "event": "LTOG",
+    "label": "Sentence1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400462LTOG",
+    "event": "LTOG",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400463LTOG",
+    "event": "LTOG",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400464LTOG",
+    "event": "LTOG",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400465LTOG",
+    "event": "LTOG",
+    "label": "sentence5",
+    "en": "%N and %S lived together %D p{at} %P.",
+    "fr": "%N et %S vivaient en concubinage %D p {à} %P."
+  },
+  {
+    "ref": "400466LTOG",
+    "event": "LTOG",
+    "label": "sentence6",
+    "en": "%W witnessed that %N and %S lived together %D p{at} %P.",
+    "fr": "%W witnessed that %N and %S lived together %D p{at} %P."
+  },
+  {
+    "ref": "400470MARR",
+    "event": "MARR",
+    "label": "Standard Event",
+    "en": "Marriage",
+    "fr": "Mariage"
+  },
+  {
+    "ref": "400471MARR",
+    "event": "MARR",
+    "label": "Sentence1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400472MARR",
+    "event": "MARR",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400473MARR",
+    "event": "MARR",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400474MARR",
+    "event": "MARR",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400475MARR",
+    "event": "MARR",
+    "label": "sentence5",
+    "en": "%N and %S were married %D p{at} %P m {by} %M.",
+    "fr": "%N et %S se sont mariés %D p{à} %P m {par} %M."
+  },
+  {
+    "ref": "400476MARR",
+    "event": "MARR",
+    "label": "sentence6",
+    "en": "%W witnessed %N and %S get married %D p{at} %P m{by} %M.",
+    "fr": "%W a été témoin du mariage de %N et %S, %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400480MARB",
+    "event": "MARB",
+    "label": "Standard Event",
+    "en": "Marriage Bann",
+    "fr": "Marriage Bann"
+  },
+  {
+    "ref": "400481MARB",
+    "event": "MARB",
+    "label": "Sentence1",
+    "en": "Language Report for French",
+    "fr": ""
+  },
+  {
+    "ref": "400482MARB",
+    "event": "MARB",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400483MARB",
+    "event": "MARB",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400484MARB",
+    "event": "MARB",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400485MARB",
+    "event": "MARB",
+    "label": "sentence5",
+    "en": "%N and %S had their marriage bann %D p{at} %P.",
+    "fr": "Les bans du mariage de %N et %S ont été publiés %D p{à} %P."
+  },
+  {
+    "ref": "400486MARB",
+    "event": "MARB",
+    "label": "sentence6",
+    "en": "%W witnessed that %N and %S had their marriage bann %D p{at} %P.",
+    "fr": "%W witnessed that %N and %S had their marriage bann %D p{at} %P."
+  },
+  {
+    "ref": "400490MARC",
+    "event": "MARC",
+    "label": "Standard Event",
+    "en": "Marriage Contract",
+    "fr": "Contrat de mariage"
+  },
+  {
+    "ref": "400491MARC",
+    "event": "MARC",
+    "label": "Sentence1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400492MARC",
+    "event": "MARC",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400493MARC",
+    "event": "MARC",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400494MARC",
+    "event": "MARC",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400495MARC",
+    "event": "MARC",
+    "label": "sentence5",
+    "en": "%N and %S entered into a marriage contract %D p{at} %P.",
+    "fr": "%N et %S ont conclu un contrat de mariage %D p{à} %P m{devant} %M."
+  },
+  {
+    "ref": "400496MARC",
+    "event": "MARC",
+    "label": "sentence6",
+    "en": "%W witnessed that %N and %S entered into a marriage contract %D p{at} %P.",
+    "fr": "%W a été témoin du contrat de mariage conclu entre %N et %S %D p{at} %P."
+  },
+  {
+    "ref": "400500MARS",
+    "event": "MARS",
+    "label": "Standard Event",
+    "en": "Marriage Settlement",
+    "fr": "Marriage Settlement"
+  },
+  {
+    "ref": "400501MARS",
+    "event": "MARS",
+    "label": "Sentence1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400502MARS",
+    "event": "MARS",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400503MARS",
+    "event": "MARS",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400504MARS",
+    "event": "MARS",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400505MARS",
+    "event": "MARS",
+    "label": "sentence5",
+    "en": "%N and %S had a marriage settlement %D p{at} %P.",
+    "fr": "%N and %S had a marriage settlement %D p{at} %P."
+  },
+  {
+    "ref": "400506MARS",
+    "event": "MARS",
+    "label": "sentence6",
+    "en": "%W witnessed the marriage settlement of %N and %S %D p{at} %P.",
+    "fr": "%W witnessed the marriage settlement of %N and %S %D p{at} %P."
+  },
+  {
+    "ref": "400510MEDI",
+    "event": "MEDI",
+    "label": "Standard Event",
+    "en": "Medical Condition",
+    "fr": "Medical Condition"
+  },
+  {
+    "ref": "400511MEDI",
+    "event": "MEDI",
+    "label": "Sentence1",
+    "en": "%N had a medical condition %D p{at} %P m{of} %M.",
+    "fr": "%N had a medical condition %D p{at} %P m{of} %M."
+  },
+  {
+    "ref": "400512MEDI",
+    "event": "MEDI",
+    "label": "Sentence2",
+    "en": "%W witnessed that %N had a medical condition %D p{at} %P m{of} %M.",
+    "fr": "%W witnessed that %N had a medical condition %D p{at} %P m{of} %M."
+  },
+  {
+    "ref": "400513MEDI",
+    "event": "MEDI",
+    "label": "sentence3",
+    "en": "%N had a medical condition %D p{at} %P m{of} %M.",
+    "fr": "%N had a medical condition %D p{at} %P m{of} %M."
+  },
+  {
+    "ref": "400514MEDI",
+    "event": "MEDI",
+    "label": "sentence4",
+    "en": "%W witnessed that %N had a medical condition %D p{at} %P m{of} %M.",
+    "fr": "%W witnessed that %N had a medical condition %D p{at} %P m{of} %M."
+  },
+  {
+    "ref": "400515MEDI",
+    "event": "MEDI",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400516MEDI",
+    "event": "MEDI",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400520MILI Standard",
+    "event": "MILI",
+    "label": "Event",
+    "en": "Military",
+    "fr": "Military"
+  },
+  {
+    "ref": "400521MILI Sentence1",
+    "event": "MILI",
+    "label": "",
+    "en": "%N was in the %M %D p{at} %P.",
+    "fr": "%N was in the %M %D p{at} %P."
+  },
+  {
+    "ref": "400522MILI Sentence2",
+    "event": "MILI",
+    "label": "",
+    "en": "%W witnessed that %N was in the %M %D p{at} %P.",
+    "fr": "%W witnessed that %N was in the %M %D p{at} %P."
+  },
+  {
+    "ref": "400523MILI sentence3",
+    "event": "MILI",
+    "label": "",
+    "en": "%N was in the %M %D p{at} %P.",
+    "fr": "%N was in the %M %D p{at} %P."
+  },
+  {
+    "ref": "400524MILI sentence4",
+    "event": "MILI",
+    "label": "",
+    "en": "%W witnessed that %N was in the %M %D p{at} %P.",
+    "fr": "%W witnessed that %N was in the %M %D p{at} %P."
+  },
+  {
+    "ref": "400525MILI sentence5",
+    "event": "MILI",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400526MILI sentence6",
+    "event": "MILI",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400530MSRD",
+    "event": "MSRD",
+    "label": "Standard Event",
+    "en": "Military Service Discharge",
+    "fr": "Military Service Discharge"
+  },
+  {
+    "ref": "400531MSRD",
+    "event": "MSRD",
+    "label": "Sentence1",
+    "en": "%N was discharged from the %M %D p{at} %P. Language Report for French",
+    "fr": "%N was discharged from the %M %D p{at} %P."
+  },
+  {
+    "ref": "400532MSRD",
+    "event": "MSRD",
+    "label": "Sentence2",
+    "en": "%W witnessed %N discharged from the %M %D p{at} %P.",
+    "fr": "%W witnessed %N discharged from the %M %D p{at} %P."
+  },
+  {
+    "ref": "400533MSRD",
+    "event": "MSRD",
+    "label": "sentence3",
+    "en": "%N was discharged from the %M %D p{at} %P.",
+    "fr": "%N was discharged from the %M %D p{at} %P."
+  },
+  {
+    "ref": "400534MSRD",
+    "event": "MSRD",
+    "label": "sentence4",
+    "en": "%W witnessed %N discharged from the %M %D p{at} %P.",
+    "fr": "%W witnessed %N discharged from the %M %D p{at} %P."
+  },
+  {
+    "ref": "400535MSRD",
+    "event": "MSRD",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400536MSRD",
+    "event": "MSRD",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400540MSRV",
+    "event": "MSRV",
+    "label": "Standard Event",
+    "en": "Military Service Entered",
+    "fr": "Military Service Entered"
+  },
+  {
+    "ref": "400541MSRV",
+    "event": "MSRV",
+    "label": "Sentence1",
+    "en": "%N entered the %M %D p{at} %P.",
+    "fr": "%N entered the %M %D p{at} %P."
+  },
+  {
+    "ref": "400542MSRV",
+    "event": "MSRV",
+    "label": "Sentence2",
+    "en": "%W witnessed %N enter the %M %D p{at} %P.",
+    "fr": "%W witnessed %N enter the %M %D p{at} %P."
+  },
+  {
+    "ref": "400543MSRV",
+    "event": "MSRV",
+    "label": "sentence3",
+    "en": "%N entered the %M %D p{at} %P.",
+    "fr": "%N entered the %M %D p{at} %P."
+  },
+  {
+    "ref": "400544MSRV",
+    "event": "MSRV",
+    "label": "sentence4",
+    "en": "%W witnessed %N enter the %M %D p{at} %P.",
+    "fr": "%W witnessed %N enter the %M %D p{at} %P."
+  },
+  {
+    "ref": "400545MSRV",
+    "event": "MSRV",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400546MSRV",
+    "event": "MSRV",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400550MISS",
+    "event": "MISS",
+    "label": "Standard Event",
+    "en": "Mission",
+    "fr": "Mission"
+  },
+  {
+    "ref": "400551MISS",
+    "event": "MISS",
+    "label": "Sentence1",
+    "en": "%N went on a mission %D p{to the} %P.",
+    "fr": "%N went on a mission %D p{to the} %P."
+  },
+  {
+    "ref": "400552MISS",
+    "event": "MISS",
+    "label": "Sentence2",
+    "en": "%W witnessed %N go on a mission %D p {to the} %P.",
+    "fr": "%W witnessed %N go on a mission %D p {to the} %P."
+  },
+  {
+    "ref": "400553MISS",
+    "event": "MISS",
+    "label": "sentence3",
+    "en": "%N went on a mission %D p{to the} %P.",
+    "fr": "%N went on a mission %D p{to the} %P."
+  },
+  {
+    "ref": "400554MISS",
+    "event": "MISS",
+    "label": "sentence4",
+    "en": "%W witnessed %N go on a mission %D p {to the} %P.",
+    "fr": "%W witnessed %N go on a mission %D p {to the} %P."
+  },
+  {
+    "ref": "400555MISS",
+    "event": "MISS",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400556MISS",
+    "event": "MISS",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400560MOVE",
+    "event": "MOVE",
+    "label": "Standard Event",
+    "en": "Moved",
+    "fr": "Déménagement"
+  },
+  {
+    "ref": "400561MOVE",
+    "event": "MOVE",
+    "label": "Sentence1",
+    "en": "%N moved %D p{to} %P.",
+    "fr": "%N a déménagé %D p{à} %P."
+  },
+  {
+    "ref": "400562MOVE",
+    "event": "MOVE",
+    "label": "Sentence2",
+    "en": "%W witnessed that %N moved %D p{to} %P.",
+    "fr": "%W a été témoin du déménagement de %N %D p{vers} %P."
+  },
+  {
+    "ref": "400563MOVE",
+    "event": "MOVE",
+    "label": "sentence3",
+    "en": "%N moved %D p{to} %P.",
+    "fr": "%N a déménagé %D p{à} %P."
+  },
+  {
+    "ref": "400564MOVE",
+    "event": "MOVE",
+    "label": "sentence4",
+    "en": "%W witnessed that %N moved %D p{to} %P.",
+    "fr": "%W a été témoin du déménagement de %N %D p{vers} %P."
+  },
+  {
+    "ref": "400565MOVE",
+    "event": "MOVE",
+    "label": "sentence5",
+    "en": "%N s{and} %S moved %D p{to} %P.",
+    "fr": "%N s{et} %S ont déménagé %D p{à} %P."
+  },
+  {
+    "ref": "400566MOVE",
+    "event": "MOVE",
+    "label": "sentence6",
+    "en": "%W witnessed that %N s{and} %S moved %D p{to} %P.",
+    "fr": "%W a été témoin du déménagement de %N et %S %D p{vers} %P."
+  },
+  {
+    "ref": "400570NMCH",
+    "event": "NMCH",
+    "label": "Standard Event",
+    "en": "Name Change (Legal or Official)",
+    "fr": "Name Change (Legal or Official)"
+  },
+  {
+    "ref": "400571NMCH",
+    "event": "NMCH",
+    "label": "Sentence1",
+    "en": "%N had his name changed %D p{at} %P m{to} %M.",
+    "fr": "%N had his name changed %D p{at} %P m{to} %M."
+  },
+  {
+    "ref": "400572NMCH",
+    "event": "NMCH",
+    "label": "Sentence2",
+    "en": "%W witnessed the name change of %N %D p{at} %P m{to} %M.",
+    "fr": "%N had her name changed %D p{at} %P m{to} %M."
+  },
+  {
+    "ref": "400573NMCH",
+    "event": "NMCH",
+    "label": "sentence3",
+    "en": "%N had her name changed %D p{at} %P m{to} %M.",
+    "fr": "%W witnessed the name change of %N %D p{at} %P m{to} %M."
+  },
+  {
+    "ref": "400574NMCH",
+    "event": "NMCH",
+    "label": "sentence4",
+    "en": "%W witnessed the name change of %N %D p{at} %P m{to} %M.",
+    "fr": "%W witnessed the name change of %N %D p{at} %P m{to} %M."
+  },
+  {
+    "ref": "400575NMCH",
+    "event": "NMCH",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400576NMCH",
+    "event": "NMCH",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400580NATI Standard",
+    "event": "NATI",
+    "label": "Event",
+    "en": "Nationality",
+    "fr": "Nationality"
+  },
+  {
+    "ref": "400581NATI Sentence1",
+    "event": "NATI",
+    "label": "",
+    "en": "%N had a nationality of %M p{(%D)}. Language Report for French",
+    "fr": "%N était de nationalité %M p{(%D)}."
+  },
+  {
+    "ref": "400582NATI Sentence2",
+    "event": "NATI",
+    "label": "",
+    "en": "%W witnessed that %N had a nationality of %M p{(%D)}.",
+    "fr": "%W witnessed that %N had a nationality of %M p{(%D)}."
+  },
+  {
+    "ref": "400583NATI sentence3",
+    "event": "NATI",
+    "label": "",
+    "en": "%N had a nationality of %M p{(%D)}.",
+    "fr": "%N était de nationalité %M p{(%D)}."
+  },
+  {
+    "ref": "400584NATI sentence4",
+    "event": "NATI",
+    "label": "",
+    "en": "%W witnessed that %N had a nationality of %M p{(%D)}.",
+    "fr": "%W witnessed that %N had a nationality of %M p{(%D)}."
+  },
+  {
+    "ref": "400585NATI sentence5",
+    "event": "NATI",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400586NATI sentence6",
+    "event": "NATI",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400590NATU",
+    "event": "NATU",
+    "label": "Standard Event",
+    "en": "Naturalization",
+    "fr": "Naturalization"
+  },
+  {
+    "ref": "400591NATU",
+    "event": "NATU",
+    "label": "Sentence1",
+    "en": "%N was naturalized %D p{at} %P.",
+    "fr": "%N a été naturalisé %D p{à} %P."
+  },
+  {
+    "ref": "400592NATU",
+    "event": "NATU",
+    "label": "Sentence2",
+    "en": "%W witnessed the naturalization of %N %D p{at} %P.",
+    "fr": "%W witnessed the naturalization of %N %D p{at} %P."
+  },
+  {
+    "ref": "400593NATU",
+    "event": "NATU",
+    "label": "sentence3",
+    "en": "%N was naturalized %D p{at} %P.",
+    "fr": "%N a été naturalisée %D p{à} %P."
+  },
+  {
+    "ref": "400594NATU",
+    "event": "NATU",
+    "label": "sentence4",
+    "en": "%W witnessed the naturalization of %N %D p{at} %P.",
+    "fr": "%W witnessed the naturalization of %N %D p{at} %P."
+  },
+  {
+    "ref": "400595NATU",
+    "event": "NATU",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400596NATU",
+    "event": "NATU",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400600NOTM",
+    "event": "NOTM",
+    "label": "Standard Event",
+    "en": "Not Married",
+    "fr": "Non marié"
+  },
+  {
+    "ref": "400601NOTM",
+    "event": "NOTM",
+    "label": "Sentence1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400602NOTM",
+    "event": "NOTM",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400603NOTM",
+    "event": "NOTM",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400604NOTM",
+    "event": "NOTM",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400605NOTM",
+    "event": "NOTM",
+    "label": "sentence5",
+    "en": "%N and %S were not married %D p{at} %P.",
+    "fr": "%N et %S n'étaient pas marié %D p{à} %P."
+  },
+  {
+    "ref": "400606NOTM",
+    "event": "NOTM",
+    "label": "sentence6",
+    "en": "%W witnessed that %N and %S were not married %D p{at} %P.",
+    "fr": "%W witnessed that %N and %S were not married %D p{at} %P."
+  },
+  {
+    "ref": "400610NURS",
+    "event": "NURS",
+    "label": "Standard Event",
+    "en": "Nursery Record",
+    "fr": "Nursery Record"
+  },
+  {
+    "ref": "400611NURS",
+    "event": "NURS",
+    "label": "Sentence1",
+    "en": "%N had a nursery record %D p{at} %P.",
+    "fr": "%N had a nursery record %D p{at} %P."
+  },
+  {
+    "ref": "400612NURS",
+    "event": "NURS",
+    "label": "Sentence2",
+    "en": "%W witnessed %N's nursery record %D p {at} %P.",
+    "fr": "%W witnessed %N's nursery record %D p {at} %P."
+  },
+  {
+    "ref": "400613NURS",
+    "event": "NURS",
+    "label": "sentence3",
+    "en": "%N had a nursery record %D p{at} %P.",
+    "fr": "%N had a nursery record %D p{at} %P."
+  },
+  {
+    "ref": "400614NURS",
+    "event": "NURS",
+    "label": "sentence4",
+    "en": "%W witnessed %N's nursery record %D p {at} %P.",
+    "fr": "%W witnessed %N's nursery record %D p {at} %P."
+  },
+  {
+    "ref": "400615NURS",
+    "event": "NURS",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400616NURS",
+    "event": "NURS",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400620OCCU",
+    "event": "OCCU",
+    "label": "Standard Event",
+    "en": "Occupation",
+    "fr": "Profession"
+  },
+  {
+    "ref": "400621OCCU",
+    "event": "OCCU",
+    "label": "Sentence1",
+    "en": "%N's occupation was %M %D p{at} %P.",
+    "fr": "%N était %M p{à} %P %D."
+  },
+  {
+    "ref": "400622OCCU",
+    "event": "OCCU",
+    "label": "Sentence2",
+    "en": "%W witnessed %N's occupation of %M %D p{at} %P.",
+    "fr": "%W witnessed %N's occupation of %M %D p{at} %P."
+  },
+  {
+    "ref": "400623OCCU",
+    "event": "OCCU",
+    "label": "sentence3",
+    "en": "%N's occupation was %M %D p{at} %P.",
+    "fr": "%N était %M p{à} %P %D."
+  },
+  {
+    "ref": "400624OCCU",
+    "event": "OCCU",
+    "label": "sentence4",
+    "en": "%W witnessed %N's occupation of %M %D p{at} %P.",
+    "fr": "%W witnessed %N's occupation of %M %D p{at} %P."
+  },
+  {
+    "ref": "400625OCCU",
+    "event": "OCCU",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400626OCCU",
+    "event": "OCCU",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400630ODEA",
+    "event": "ODEA",
+    "label": "Standard Event",
+    "en": "Ordained Deacon (LDS)",
+    "fr": "Ordained Deacon (LDS)"
+  },
+  {
+    "ref": "400631ODEA",
+    "event": "ODEA",
+    "label": "Sentence1",
+    "en": "%N was ordained a Deacon in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%N was ordained a Deacon in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400632ODEA",
+    "event": "ODEA",
+    "label": "Sentence2",
+    "en": "%W witnessed %N ordained a Deacon in the LDS Church %D p{at} %P m{by} %M. Language Report for French",
+    "fr": "%W witnessed %N ordained a Deacon in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400633ODEA",
+    "event": "ODEA",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400634ODEA",
+    "event": "ODEA",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400635ODEA",
+    "event": "ODEA",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400636ODEA",
+    "event": "ODEA",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400640OTEA",
+    "event": "OTEA",
+    "label": "Standard Event",
+    "en": "Ordained Teacher (LDS)",
+    "fr": "Ordained Teacher (LDS)"
+  },
+  {
+    "ref": "400641OTEA",
+    "event": "OTEA",
+    "label": "Sentence1",
+    "en": "%N was ordained a Teacher in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%N was ordained a Teacher in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400642OTEA",
+    "event": "OTEA",
+    "label": "Sentence2",
+    "en": "%W witnessed %N being ordained a Teacher in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed %N being ordained a Teacher in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400643OTEA",
+    "event": "OTEA",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400644OTEA",
+    "event": "OTEA",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400645OTEA",
+    "event": "OTEA",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400646OTEA",
+    "event": "OTEA",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400650OPRI",
+    "event": "OPRI",
+    "label": "Standard Event",
+    "en": "Ordained Priest (LDS)",
+    "fr": "Ordained Priest (LDS)"
+  },
+  {
+    "ref": "400651OPRI",
+    "event": "OPRI",
+    "label": "Sentence1",
+    "en": "%N was ordained a Priest in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%N was ordained a Priest in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400652OPRI",
+    "event": "OPRI",
+    "label": "Sentence2",
+    "en": "%W witnessed %N ordained a Priest in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed %N ordained a Priest in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400653OPRI",
+    "event": "OPRI",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400654OPRI",
+    "event": "OPRI",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400655OPRI",
+    "event": "OPRI",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400656OPRI",
+    "event": "OPRI",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400660OELD",
+    "event": "OELD",
+    "label": "Standard Event",
+    "en": "Ordained Elder (LDS)",
+    "fr": "Ordained Elder (LDS)"
+  },
+  {
+    "ref": "400661OELD",
+    "event": "OELD",
+    "label": "Sentence1",
+    "en": "%N was ordained an Elder in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%N was ordained an Elder in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400662OELD",
+    "event": "OELD",
+    "label": "Sentence2",
+    "en": "%W witnessed %N ordained an Elder in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed %N ordained an Elder in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400663OELD",
+    "event": "OELD",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400664OELD",
+    "event": "OELD",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400665OELD",
+    "event": "OELD",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400666OELD",
+    "event": "OELD",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400670OSEV",
+    "event": "OSEV",
+    "label": "Standard Event",
+    "en": "Ordained Seventy (LDS)",
+    "fr": "Ordained Seventy (LDS)"
+  },
+  {
+    "ref": "400671OSEV",
+    "event": "OSEV",
+    "label": "Sentence1",
+    "en": "%N was ordained a Seventy in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%N was ordained a Seventy in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400672OSEV",
+    "event": "OSEV",
+    "label": "Sentence2",
+    "en": "%W witnessed %N ordained a Seventy in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed %N ordained a Seventy in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400673OSEV",
+    "event": "OSEV",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400674OSEV",
+    "event": "OSEV",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400675OSEV",
+    "event": "OSEV",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400676OSEV",
+    "event": "OSEV",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400680OHPR",
+    "event": "OHPR",
+    "label": "Standard Event",
+    "en": "Ordained High Priest (LDS)",
+    "fr": "Ordained High Priest (LDS)"
+  },
+  {
+    "ref": "400681OHPR",
+    "event": "OHPR",
+    "label": "Sentence1",
+    "en": "%N was ordained a High Priest in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%N was ordained a High Priest in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400682OHPR",
+    "event": "OHPR",
+    "label": "Sentence2",
+    "en": "%W witnessed %N ordained a High Priest in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed %N ordained a High Priest in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400683OHPR",
+    "event": "OHPR",
+    "label": "sentence3",
+    "en": "Language Report for French",
+    "fr": ""
+  },
+  {
+    "ref": "400684OHPR",
+    "event": "OHPR",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400685OHPR",
+    "event": "OHPR",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400686OHPR",
+    "event": "OHPR",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400690ORDN",
+    "event": "ORDN",
+    "label": "Standard Event",
+    "en": "Ordination",
+    "fr": "Ordination"
+  },
+  {
+    "ref": "400691ORDN",
+    "event": "ORDN",
+    "label": "Sentence1",
+    "en": "%N was ordained %D p{at} %P m{by} %M.",
+    "fr": "%N a été ordonné %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400692ORDN",
+    "event": "ORDN",
+    "label": "Sentence2",
+    "en": "%W witnessed the ordination of %N %D p {at} %P m{by} %M.",
+    "fr": "%W a été témoin de l'ordination de %N %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400693ORDN",
+    "event": "ORDN",
+    "label": "sentence3",
+    "en": "%N was ordained %D p{at} %P m{by} %M.",
+    "fr": "%N a été ordonnée %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400694ORDN",
+    "event": "ORDN",
+    "label": "sentence4",
+    "en": "%W witnessed the ordination of %N %D p {at} %P m{by} %M.",
+    "fr": "%W a été témoin de l'ordination de %N %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400695ORDN",
+    "event": "ORDN",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400696ORDN",
+    "event": "ORDN",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400700ORDL",
+    "event": "ORDL",
+    "label": "Standard Event",
+    "en": "Ordination (LDS)",
+    "fr": "Ordination (LDS)"
+  },
+  {
+    "ref": "400701ORDL",
+    "event": "ORDL",
+    "label": "Sentence1",
+    "en": "%N was ordained in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%N was ordained in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400702ORDL",
+    "event": "ORDL",
+    "label": "Sentence2",
+    "en": "%W witnessed the ordination of %N in the LDS Church %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the ordination of %N in the LDS Church %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400703ORDL",
+    "event": "ORDL",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400704ORDL",
+    "event": "ORDL",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400705ORDL",
+    "event": "ORDL",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400706ORDL",
+    "event": "ORDL",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400710RFN",
+    "event": "RFN",
+    "label": "Standard Event",
+    "en": "Permanent Record File Number",
+    "fr": "Permanent Record File Number"
+  },
+  {
+    "ref": "400711RFN",
+    "event": "RFN",
+    "label": "Sentence1",
+    "en": "%N has a permanent record file number m{of} %M d{(%D)}.",
+    "fr": "%N has a permanent record file number m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400712RFN",
+    "event": "RFN",
+    "label": "Sentence2",
+    "en": "%W witnessed that %N has a permanent record file number m{of} %M d{(%D)}.",
+    "fr": "%W witnessed that %N has a permanent record file number m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400713RFN",
+    "event": "RFN",
+    "label": "sentence3",
+    "en": "%N has a permanent record file number m{of} %M d{(%D)}.",
+    "fr": "%N has a permanent record file number m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400714RFN",
+    "event": "RFN",
+    "label": "sentence4",
+    "en": "%W witnessed that %N has a permanent record file number m{of} %M d{(%D)}.",
+    "fr": "%W witnessed that %N has a permanent record file number m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400715RFN",
+    "event": "RFN",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400716RFN",
+    "event": "RFN",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400720PROB",
+    "event": "PROB",
+    "label": "Standard Event",
+    "en": "Probation of Will",
+    "fr": "Probation of Will"
+  },
+  {
+    "ref": "400721PROB",
+    "event": "PROB",
+    "label": "Sentence1",
+    "en": "%N had a will that was probated %D p{at} %P.",
+    "fr": "%N had a will that was probated %D p{at} %P."
+  },
+  {
+    "ref": "400722PROB",
+    "event": "PROB",
+    "label": "Sentence2",
+    "en": "%W witnessed the will probation of %N %D p{at} %P.",
+    "fr": "%W witnessed the will probation of %N %D p{at} %P."
+  },
+  {
+    "ref": "400723PROB",
+    "event": "PROB",
+    "label": "sentence3",
+    "en": "%N had a will that was probated %D p{at} %P.",
+    "fr": "%N had a will that was probated %D p{at} %P."
+  },
+  {
+    "ref": "400724PROB",
+    "event": "PROB",
+    "label": "sentence4",
+    "en": "%W witnessed the will probation of %N %D p{at} %P.",
+    "fr": "%W witnessed the will probation of %N %D p{at} %P."
+  },
+  {
+    "ref": "400725PROB",
+    "event": "PROB",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400726PROB",
+    "event": "PROB",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400730PROP",
+    "event": "PROP",
+    "label": "Standard Event",
+    "en": "Property",
+    "fr": "Propriété"
+  },
+  {
+    "ref": "400731PROP",
+    "event": "PROP",
+    "label": "Sentence1",
+    "en": "%N owned property %D p{at} %P.",
+    "fr": "%N était propriétaire %D p{à} %P."
+  },
+  {
+    "ref": "400732PROP",
+    "event": "PROP",
+    "label": "Sentence2",
+    "en": "%W witnessed the property ownership of %N %D p{at} %P. Language Report for French",
+    "fr": "%W witnessed the property ownership of %N %D p{at} %P."
+  },
+  {
+    "ref": "400733PROP",
+    "event": "PROP",
+    "label": "sentence3",
+    "en": "%N owned property %D p{at} %P.",
+    "fr": "%N était propriétaire %D p{à} %P."
+  },
+  {
+    "ref": "400734PROP",
+    "event": "PROP",
+    "label": "sentence4",
+    "en": "%W witnessed the property ownership of %N %D p{at} %P.",
+    "fr": "%W witnessed the property ownership of %N %D p{at} %P."
+  },
+  {
+    "ref": "400735PROP",
+    "event": "PROP",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400736PROP",
+    "event": "PROP",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400740PURC",
+    "event": "PURC",
+    "label": "Standard Event",
+    "en": "Purchased",
+    "fr": "Achat"
+  },
+  {
+    "ref": "400741PURC",
+    "event": "PURC",
+    "label": "Sentence1",
+    "en": "%N purchased %M %D p{at} %P.",
+    "fr": "%N a acheté %M %D p{à} %P."
+  },
+  {
+    "ref": "400742PURC",
+    "event": "PURC",
+    "label": "Sentence2",
+    "en": "%W witnessed %N purchase %M %D p {at} %P.",
+    "fr": "%W witnessed %N purchase %M %D p {at} %P."
+  },
+  {
+    "ref": "400743PURC",
+    "event": "PURC",
+    "label": "sentence3",
+    "en": "%N purchased %M %D p{at} %P.",
+    "fr": "%N a acheté %M %D p{à} %P."
+  },
+  {
+    "ref": "400744PURC",
+    "event": "PURC",
+    "label": "sentence4",
+    "en": "%W witnessed %N purchase %M %D p {at} %P.",
+    "fr": "%W witnessed %N purchase %M %D p {at} %P."
+  },
+  {
+    "ref": "400745PURC",
+    "event": "PURC",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400746PURC",
+    "event": "PURC",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400750RELI Standard",
+    "event": "RELI",
+    "label": "Event",
+    "en": "Religion",
+    "fr": "Religion"
+  },
+  {
+    "ref": "400751RELI Sentence1",
+    "event": "RELI",
+    "label": "",
+    "en": "%N was a member of %M p{at} %P d {(%D)}.",
+    "fr": "%N était de religion %M p{à} %P m{(%D)}."
+  },
+  {
+    "ref": "400752RELI Sentence2",
+    "event": "RELI",
+    "label": "",
+    "en": "%W witnessed that %N was a member of %M p{at} %P d{(%D)}.",
+    "fr": "%W a été témoin de l'appartenance de %N à %M p{at} %P m{(%D)}."
+  },
+  {
+    "ref": "400753RELI sentence3",
+    "event": "RELI",
+    "label": "",
+    "en": "%N was a member of %M p{at} %P d {(%D)}.",
+    "fr": "%N was a member of %M p{at} %P m {(%D)}."
+  },
+  {
+    "ref": "400754RELI sentence4",
+    "event": "RELI",
+    "label": "",
+    "en": "%W witnessed that %N was a member of %M p{at} %P d{(%D)}.",
+    "fr": "%W a été témoin de l'appartenance de %N à %M p{at} %P m{(%D)}."
+  },
+  {
+    "ref": "400755RELI sentence5",
+    "event": "RELI",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400756RELI sentence6",
+    "event": "RELI",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400760RESE",
+    "event": "RESE",
+    "label": "Standard Event",
+    "en": "Resealed (LDS ordinance)",
+    "fr": "Resealed (LDS ordinance)"
+  },
+  {
+    "ref": "400761RESE",
+    "event": "RESE",
+    "label": "Sentence1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400762RESE",
+    "event": "RESE",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400763RESE",
+    "event": "RESE",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400764RESE",
+    "event": "RESE",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400765RESE",
+    "event": "RESE",
+    "label": "sentence5",
+    "en": "%N and %S were resealed %D p{at} %P.",
+    "fr": "%N and %S were resealed %D p{at} %P."
+  },
+  {
+    "ref": "400766RESE",
+    "event": "RESE",
+    "label": "sentence6",
+    "en": "%W witnessed %N and %S resealed %D p{at} %P.",
+    "fr": "%W witnessed %N and %S resealed %D p{at} %P."
+  },
+  {
+    "ref": "400770RESI",
+    "event": "RESI",
+    "label": "Standard Event",
+    "en": "Residence",
+    "fr": "Residence"
+  },
+  {
+    "ref": "400771RESI",
+    "event": "RESI",
+    "label": "Sentence1",
+    "en": "%N resided %D p{at} %P.",
+    "fr": "%N residait %D p{à} %P."
+  },
+  {
+    "ref": "400772RESI",
+    "event": "RESI",
+    "label": "Sentence2",
+    "en": "%W witnessed that %N resided %D p{at} %P.",
+    "fr": "%W a été temoin que %N résidait %D p{à} %P."
+  },
+  {
+    "ref": "400773RESI",
+    "event": "RESI",
+    "label": "sentence3",
+    "en": "%N resided %D p{at} %P.",
+    "fr": "%N résidait %D p{à} %P."
+  },
+  {
+    "ref": "400774RESI",
+    "event": "RESI",
+    "label": "sentence4",
+    "en": "%W witnessed that %N resided %D p{at} %P.",
+    "fr": "%W a été témoin que %N résidait %D p{à} %P."
+  },
+  {
+    "ref": "400775RESI",
+    "event": "RESI",
+    "label": "sentence5",
+    "en": "%N s{and} %S resided %D p{at} %P.",
+    "fr": "%N s{et} %S résidaient %D p{à} %P."
+  },
+  {
+    "ref": "400776RESI",
+    "event": "RESI",
+    "label": "sentence6",
+    "en": "%W witnessed that %N s{and} %S resided %D p{at} %P.",
+    "fr": "%W a été témoin que %N s{et} %S résidaient %D p{à} %P."
+  },
+  {
+    "ref": "400780RETI Standard",
+    "event": "RETI",
+    "label": "Event",
+    "en": "Retirement",
+    "fr": "Retraite"
+  },
+  {
+    "ref": "400781RETI Sentence1",
+    "event": "RETI",
+    "label": "",
+    "en": "%N retired %D p{at} %P.",
+    "fr": "%N est parti en retraite %D p{à} %P."
+  },
+  {
+    "ref": "400782RETI Sentence2",
+    "event": "RETI",
+    "label": "",
+    "en": "%W witnessed the retirement of %N %D p{at} %P.",
+    "fr": "%W a été témoin du départ en retraite de %N %D p{à} %P."
+  },
+  {
+    "ref": "400783RETI sentence3",
+    "event": "RETI",
+    "label": "",
+    "en": "%N retired %D p{at} %P. Language Report for French",
+    "fr": "%N est partie en retraite %D p{à} %P."
+  },
+  {
+    "ref": "400784RETI sentence4",
+    "event": "RETI",
+    "label": "",
+    "en": "%W witnessed the retirement of %N %D p{at} %P.",
+    "fr": "%W a été témoin du départ en retraite de %N %D p{à} %P."
+  },
+  {
+    "ref": "400785RETI sentence5",
+    "event": "RETI",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400786RETI sentence6",
+    "event": "RETI",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400790SCHL",
+    "event": "SCHL",
+    "label": "Standard Event",
+    "en": "School Attendance",
+    "fr": "Ecole"
+  },
+  {
+    "ref": "400791SCHL",
+    "event": "SCHL",
+    "label": "Sentence1",
+    "en": "%N attended school %D p{at} %P.",
+    "fr": "%N est allé à l'école %D p{à} %P."
+  },
+  {
+    "ref": "400792SCHL",
+    "event": "SCHL",
+    "label": "Sentence2",
+    "en": "%W witnessed %N attend school %D p{at} %P.",
+    "fr": "%W a été témoin que %N est allé à l'écolel %D p{à} %P."
+  },
+  {
+    "ref": "400793SCHL",
+    "event": "SCHL",
+    "label": "sentence3",
+    "en": "%N attended school %D p{at} %P.",
+    "fr": "%N est allé à l'école %D p{à} %P."
+  },
+  {
+    "ref": "400794SCHL",
+    "event": "SCHL",
+    "label": "sentence4",
+    "en": "%W witnessed %N attend school %D p{at} %P.",
+    "fr": "%W witnessed %N attend school %D p{at} %P."
+  },
+  {
+    "ref": "400795SCHL",
+    "event": "SCHL",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400796SCHL",
+    "event": "SCHL",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400800SLGC",
+    "event": "SLGC",
+    "label": "Standard Event",
+    "en": "Sealed to Parents (LDS)",
+    "fr": "Sealed to Parents (LDS)"
+  },
+  {
+    "ref": "400801SLGC",
+    "event": "SLGC",
+    "label": "Sentence1",
+    "en": "%N was sealed to his parents %D p{at} %P.",
+    "fr": "%N was sealed to his parents %D p{at} %P."
+  },
+  {
+    "ref": "400802SLGC",
+    "event": "SLGC",
+    "label": "Sentence2",
+    "en": "%W witnessed %N get sealed to his parents %D p{at} %P.",
+    "fr": "%W witnessed %N get sealed to his parents %D p{at} %P."
+  },
+  {
+    "ref": "400803SLGC",
+    "event": "SLGC",
+    "label": "sentence3",
+    "en": "%N was sealed to her parents %D p{at} %P.",
+    "fr": "%N was sealed to her parents %D p{at} %P."
+  },
+  {
+    "ref": "400804SLGC",
+    "event": "SLGC",
+    "label": "sentence4",
+    "en": "%W witnessed %N get sealed to her parents %D p{at} %P.",
+    "fr": "%W witnessed %N get sealed to her parents %D p{at} %P."
+  },
+  {
+    "ref": "400805SLGC",
+    "event": "SLGC",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400806SLGC",
+    "event": "SLGC",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400810SLGS",
+    "event": "SLGS",
+    "label": "Standard Event",
+    "en": "Sealed to Spouse (LDS)",
+    "fr": "Sealed to Spouse (LDS)"
+  },
+  {
+    "ref": "400811SLGS",
+    "event": "SLGS",
+    "label": "Sentence1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400812SLGS",
+    "event": "SLGS",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400813SLGS",
+    "event": "SLGS",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400814SLGS",
+    "event": "SLGS",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400815SLGS",
+    "event": "SLGS",
+    "label": "sentence5",
+    "en": "%N and %S were sealed together %D p {at} %P.",
+    "fr": "%N and %S were sealed together %D p {at} %P."
+  },
+  {
+    "ref": "400816SLGS",
+    "event": "SLGS",
+    "label": "sentence6",
+    "en": "%W witnessed %N and %S sealed together %D p{at} %P.",
+    "fr": "%W witnessed %N and %S sealed together %D p{at} %P."
+  },
+  {
+    "ref": "400820SEPA",
+    "event": "SEPA",
+    "label": "Standard Event",
+    "en": "Seperation (of Husband and Wife)",
+    "fr": "Seperation (d'un couple marié)"
+  },
+  {
+    "ref": "400821SEPA",
+    "event": "SEPA",
+    "label": "Sentence1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400822SEPA",
+    "event": "SEPA",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400823SEPA",
+    "event": "SEPA",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400824SEPA",
+    "event": "SEPA",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400825SEPA",
+    "event": "SEPA",
+    "label": "sentence5",
+    "en": "%N and %S were seperated %D p{at} %P.",
+    "fr": "%N et %S se sont séparés %D p{à} %P."
+  },
+  {
+    "ref": "400826SEPA",
+    "event": "SEPA",
+    "label": "sentence6",
+    "en": "%W witnessed the seperation of %N and %S %D p{at} %P.",
+    "fr": "%W a été témoin de la séparation de %N et %S %D p{à} %P."
+  },
+  {
+    "ref": "400830SOCS",
+    "event": "SOCS",
+    "label": "Standard Event",
+    "en": "Social Security Number (CFT-Win)",
+    "fr": "Social Security Number (CFT-Win)"
+  },
+  {
+    "ref": "400831SOCS",
+    "event": "SOCS",
+    "label": "Sentence1",
+    "en": "%N had a Social Security Number m{of} %M d{(%D)}.",
+    "fr": "%N had a Social Security Number m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400832SOCS",
+    "event": "SOCS",
+    "label": "Sentence2",
+    "en": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}.",
+    "fr": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400833SOCS",
+    "event": "SOCS",
+    "label": "sentence3",
+    "en": "%N had a Social Security Number m{of} %M d{(%D)}. Language Report for French",
+    "fr": "%N had a Social Security Number m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400834SOCS",
+    "event": "SOCS",
+    "label": "sentence4",
+    "en": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}.",
+    "fr": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400835SOCS",
+    "event": "SOCS",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400836SOCS",
+    "event": "SOCS",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400840SSN",
+    "event": "SSN",
+    "label": "Standard Event",
+    "en": "Social Security Number (GED Std)",
+    "fr": "Social Security Number (GED Std)"
+  },
+  {
+    "ref": "400841SSN",
+    "event": "SSN",
+    "label": "Sentence1",
+    "en": "%N had a Social Security Number m{of} %M d{(%D)}.",
+    "fr": "%N had a Social Security Number m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400842SSN",
+    "event": "SSN",
+    "label": "Sentence2",
+    "en": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}.",
+    "fr": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400843SSN",
+    "event": "SSN",
+    "label": "sentence3",
+    "en": "%N had a Social Security Number m{of} %M d{(%D)}.",
+    "fr": "%N had a Social Security Number m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400844SSN",
+    "event": "SSN",
+    "label": "sentence4",
+    "en": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}.",
+    "fr": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400845SSN",
+    "event": "SSN",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400846SSN",
+    "event": "SSN",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400850TXPY",
+    "event": "TXPY",
+    "label": "Standard Event",
+    "en": "Taxpayer",
+    "fr": "Taxpayer"
+  },
+  {
+    "ref": "400851TXPY",
+    "event": "TXPY",
+    "label": "Sentence1",
+    "en": "%N paid taxes %D p{at} %P.",
+    "fr": "%N paid taxes %D p{at} %P."
+  },
+  {
+    "ref": "400852TXPY",
+    "event": "TXPY",
+    "label": "Sentence2",
+    "en": "%W witnessed %N pay taxes %D p{at} %P.",
+    "fr": "%W witnessed %N pay taxes %D p{at} %P."
+  },
+  {
+    "ref": "400853TXPY",
+    "event": "TXPY",
+    "label": "sentence3",
+    "en": "%N paid taxes %D p{at} %P.",
+    "fr": "%N paid taxes %D p{at} %P."
+  },
+  {
+    "ref": "400854TXPY",
+    "event": "TXPY",
+    "label": "sentence4",
+    "en": "%W witnessed %N pay taxes %D p{at} %P.",
+    "fr": "%W witnessed %N pay taxes %D p{at} %P."
+  },
+  {
+    "ref": "400855TXPY",
+    "event": "TXPY",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400856TXPY",
+    "event": "TXPY",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400860PHON",
+    "event": "PHON",
+    "label": "Standard Event",
+    "en": "Telephone Number",
+    "fr": "Telephone Number"
+  },
+  {
+    "ref": "400861PHON",
+    "event": "PHON",
+    "label": "Sentence1",
+    "en": "%N had a telephone number m{of} %M p {at} %P d{(%D)}.",
+    "fr": "%N had a telephone number m{of} %M p {at} %P d{(%D)"
+  },
+  {
+    "ref": "400862PHON",
+    "event": "PHON",
+    "label": "Sentence2",
+    "en": "%W witnessed the telephone number of %N m{of} %M p{at} %P d{(%D)}.",
+    "fr": "%W witnessed the telephone number of %N m{of} %M p{at} %P d{(%D)"
+  },
+  {
+    "ref": "400863PHON",
+    "event": "PHON",
+    "label": "sentence3",
+    "en": "%N had a telephone number m{of} %M p {at} %P d{(%D)}.",
+    "fr": "%N had a telephone number m{of} %M p {at} %P d{(%D)"
+  },
+  {
+    "ref": "400864PHON",
+    "event": "PHON",
+    "label": "sentence4",
+    "en": "%W witnessed the telephone number of %N m{of} %M p{at} %P d{(%D)}.",
+    "fr": "%W witnessed the telephone number of %N m{of} %M p{at} %P d{(%D)"
+  },
+  {
+    "ref": "400865PHON",
+    "event": "PHON",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400866PHON",
+    "event": "PHON",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400870TRIP Standard",
+    "event": "TRIP",
+    "label": "Event",
+    "en": "Trip or Vacation",
+    "fr": "Trip or Vacation"
+  },
+  {
+    "ref": "400871TRIP Sentence1",
+    "event": "TRIP",
+    "label": "",
+    "en": "%N went on a trip %D p{to} %P.",
+    "fr": "%N went on a trip %D p{to} %P."
+  },
+  {
+    "ref": "400872TRIP Sentence2",
+    "event": "TRIP",
+    "label": "",
+    "en": "%W witnessed the trip of %D p{to} %P.",
+    "fr": "%W witnessed the trip of %D p{to} %P."
+  },
+  {
+    "ref": "400873TRIP sentence3",
+    "event": "TRIP",
+    "label": "",
+    "en": "%N went on a trip %D p{to} %P.",
+    "fr": "%N went on a trip %D p{to} %P."
+  },
+  {
+    "ref": "400874TRIP sentence4",
+    "event": "TRIP",
+    "label": "",
+    "en": "%W witnessed the trip of %D p{to} %P.",
+    "fr": "%W witnessed the trip of %D p{to} %P."
+  },
+  {
+    "ref": "400875TRIP sentence5",
+    "event": "TRIP",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400876TRIP sentence6",
+    "event": "TRIP",
+    "label": "",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400880REFN",
+    "event": "REFN",
+    "label": "Standard Event",
+    "en": "User Reference Number",
+    "fr": "User Reference Number"
+  },
+  {
+    "ref": "400881REFN",
+    "event": "REFN",
+    "label": "Sentence1",
+    "en": "%N had a User Reference Number m{of} %M d{(%D)}.",
+    "fr": "%N had a User Reference Number m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400882REFN",
+    "event": "REFN",
+    "label": "Sentence2",
+    "en": "%W witnessed the User Reference Number of %N m{of} %M d{(%D)}.",
+    "fr": "%W witnessed the User Reference Number of %N m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400883REFN",
+    "event": "REFN",
+    "label": "sentence3",
+    "en": "%N had a User Reference Number m{of} %M d{(%D)}. Language Report for French",
+    "fr": "%N had a User Reference Number m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400884REFN",
+    "event": "REFN",
+    "label": "sentence4",
+    "en": "%W witnessed the User Reference Number of %N m{of} %M d{(%D)}.",
+    "fr": "%W witnessed the User Reference Number of %N m{of} %M d{(%D)}."
+  },
+  {
+    "ref": "400885REFN",
+    "event": "REFN",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400886REFN",
+    "event": "REFN",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400890ANIV",
+    "event": "ANIV",
+    "label": "Standard Event",
+    "en": "Wedding Anniversary",
+    "fr": "Wedding Anniversary"
+  },
+  {
+    "ref": "400891ANIV",
+    "event": "ANIV",
+    "label": "Sentence1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400892ANIV",
+    "event": "ANIV",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400893ANIV",
+    "event": "ANIV",
+    "label": "sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400894ANIV",
+    "event": "ANIV",
+    "label": "sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400895ANIV",
+    "event": "ANIV",
+    "label": "sentence5",
+    "en": "%N and %S had a wedding anniversary %D p{at} %P.",
+    "fr": "%N and %S had a wedding anniversary %D p{at} %P."
+  },
+  {
+    "ref": "400896ANIV",
+    "event": "ANIV",
+    "label": "sentence6",
+    "en": "%W witnessed the wedding anniversary of %N and %S %D p{at} %P.",
+    "fr": "%W witnessed the wedding anniversary of %N and %S %D p{at} %P."
+  },
+  {
+    "ref": "400900WILL",
+    "event": "WILL",
+    "label": "Standard Event",
+    "en": "Will",
+    "fr": "Testament"
+  },
+  {
+    "ref": "400901WILL",
+    "event": "WILL",
+    "label": "Sentence1",
+    "en": "%N signed a will %D p{at} %P.",
+    "fr": "%N a établi un testament %D p{at} %P."
+  },
+  {
+    "ref": "400902WILL",
+    "event": "WILL",
+    "label": "Sentence2",
+    "en": "%W witnessed the signing of a will by %N %D p{at} %P.",
+    "fr": "%W a été témoin lors de l'établissement du testament de %N %D p{à} %P."
+  },
+  {
+    "ref": "400903WILL",
+    "event": "WILL",
+    "label": "sentence3",
+    "en": "%N signed a will %D p{at} %P.",
+    "fr": "%N a établi un testament %D p{at} %P."
+  },
+  {
+    "ref": "400904WILL",
+    "event": "WILL",
+    "label": "sentence4",
+    "en": "%W witnessed the signing of a will by %N %D p{at} %P.",
+    "fr": "%W a été témoin lors de l'établissement du testament de %N %D p{à} %P."
+  },
+  {
+    "ref": "400905WILL",
+    "event": "WILL",
+    "label": "sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400906WILL",
+    "event": "WILL",
+    "label": "sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400910WITN",
+    "event": "WITN",
+    "label": "Standard Event",
+    "en": "Witness",
+    "fr": "Témoin"
+  },
+  {
+    "ref": "400911WITN",
+    "event": "WITN",
+    "label": "Sentence1",
+    "en": "[Witness is a special event. No sentences are created here. There are special \"witness\" sentences in every other standard event.]",
+    "fr": "[Cet événement est spécifique. Aucune phrase ne doit être saisie ici. On trouve des phrases spécifiques aux témoins dans chaque événement.]"
+  },
+  {
+    "ref": "400912WITN",
+    "event": "WITN",
+    "label": "Sentence2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400913WITN",
+    "event": "WITN",
+    "label": "Sentence3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400914WITN",
+    "event": "WITN",
+    "label": "Sentence4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400915WITN",
+    "event": "WITN",
+    "label": "Sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400916WITN",
+    "event": "WITN",
+    "label": "Sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400920PATB",
+    "event": "PATB",
+    "label": "Standard Event",
+    "en": "Patriarchal Blessing (LDS)",
+    "fr": "Patriarchal Blessing (LDS)"
+  },
+  {
+    "ref": "400921PATB",
+    "event": "PATB",
+    "label": "Sentence1",
+    "en": "%N was given a patriarchal blessing %D p{at} %P m{by} %M.",
+    "fr": "%N was given a patriarchal blessing %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400922PATB",
+    "event": "PATB",
+    "label": "Sentence2",
+    "en": "%W witnessed the patriarchal blessing given to %N %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the patriarchal blessing given to %N %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400923PATB",
+    "event": "PATB",
+    "label": "Sentence3",
+    "en": "%N was given a patriarchal blessing %D p{at} %P m{by} %M.",
+    "fr": "%N was given a patriarchal blessing %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400924PATB",
+    "event": "PATB",
+    "label": "Sentence4",
+    "en": "%W witnessed the patriarchal blessing given to %N %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the patriarchal blessing given to %N %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400925PATB",
+    "event": "PATB",
+    "label": "Sentence5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400926PATB",
+    "event": "PATB",
+    "label": "Sentence6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400930IDNO",
+    "event": "IDNO",
+    "label": "Standard Event",
+    "en": "Identification Number",
+    "fr": "Identification Number"
+  },
+  {
+    "ref": "400931IDNO",
+    "event": "IDNO",
+    "label": "sentence 1",
+    "en": "%N has an Identification Number %D p{of} %P.",
+    "fr": "%N has an Identification Number %D p{of} %P."
+  },
+  {
+    "ref": "400932IDNO",
+    "event": "IDNO",
+    "label": "sentence 2",
+    "en": "%W witnessed that %N has an Identification Number %D p{of} %P. Language Report for French",
+    "fr": "%W witnessed that %N has an Identification Number %D p{of} %P."
+  },
+  {
+    "ref": "400933IDNO",
+    "event": "IDNO",
+    "label": "sentence 3",
+    "en": "%N has an Identification Number %D p{of} %P.",
+    "fr": "%N has an Identification Number %D p{of} %P."
+  },
+  {
+    "ref": "400934IDNO",
+    "event": "IDNO",
+    "label": "sentence 4",
+    "en": "%W witnessed that %N has an Identification Number %D p{of} %P.",
+    "fr": "%W witnessed that %N has an Identification Number %D p{of} %P."
+  },
+  {
+    "ref": "400935IDNO",
+    "event": "IDNO",
+    "label": "sentence 5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400936IDNO",
+    "event": "IDNO",
+    "label": "sentence 6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400940CLM",
+    "event": "CLM",
+    "label": "Standard Event",
+    "en": "Common Law Marriage",
+    "fr": "Common Law Marriage"
+  },
+  {
+    "ref": "400941CLM",
+    "event": "CLM",
+    "label": "sentence 1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400942CLM",
+    "event": "CLM",
+    "label": "sentence 2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400943CLM",
+    "event": "CLM",
+    "label": "sentence 3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400944CLM",
+    "event": "CLM",
+    "label": "sentence 4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400945CLM",
+    "event": "CLM",
+    "label": "sentence 5",
+    "en": "%N and %S were married by common law %D p{at} %P m{by} %M.",
+    "fr": "%N and %S were married by common law %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400946CLM",
+    "event": "CLM",
+    "label": "sentence 6",
+    "en": "%W witnessed the common law marriage of %N and %S %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed the common law marriage of %N and %S %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400950ASHS",
+    "event": "ASHS",
+    "label": "Standard Event",
+    "en": "Ashes Scattered",
+    "fr": "Dispersion des cendres"
+  },
+  {
+    "ref": "400951ASHS",
+    "event": "ASHS",
+    "label": "sentence 1",
+    "en": "%N's ashes were scattered %D p{at} %P m{by} %M.",
+    "fr": "Les cendres de %N ont été dispersées %D p{à} %P m{by} %M."
+  },
+  {
+    "ref": "400952ASHS",
+    "event": "ASHS",
+    "label": "sentence 2",
+    "en": "%W witnessed %N's ashes scattered %D p{at} %P m{by} %M.",
+    "fr": "%W a été témoin de la dispersion des cendres de %N %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400953ASHS",
+    "event": "ASHS",
+    "label": "sentence 3",
+    "en": "%N's ashes were scattered %D p{at} %P m{by} %M.",
+    "fr": "Les cendres de %N ont été dispersées %D p{à} %P m{by} %M."
+  },
+  {
+    "ref": "400954ASHS",
+    "event": "ASHS",
+    "label": "sentence 4",
+    "en": "%W witnessed %N's ashes scattered %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed %N's ashes scattered %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400955ASHS",
+    "event": "ASHS",
+    "label": "sentence 5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400956ASHS",
+    "event": "ASHS",
+    "label": "sentence 6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400960FUNL",
+    "event": "FUNL",
+    "label": "Standard Event",
+    "en": "Funeral",
+    "fr": "Funeral"
+  },
+  {
+    "ref": "400961FUNL",
+    "event": "FUNL",
+    "label": "sentence 1",
+    "en": "%N's funeral was arranged %D p{at} %P m{by} %M.",
+    "fr": "%N's funeral was arranged %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400962FUNL",
+    "event": "FUNL",
+    "label": "sentence 2",
+    "en": "%W witnessed %N's funeral arranged %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed %N's funeral arranged %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400963FUNL",
+    "event": "FUNL",
+    "label": "sentence 3",
+    "en": "%N's funeral was arranged %D p{at} %P m{by} %M.",
+    "fr": "%N's funeral was arranged %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400964FUNL",
+    "event": "FUNL",
+    "label": "sentence 4",
+    "en": "%W witnessed %N's funeral arranged %D p{at} %P m{by} %M.",
+    "fr": "%W witnessed %N's funeral arranged %D p{at} %P m{by} %M."
+  },
+  {
+    "ref": "400965FUNL",
+    "event": "FUNL",
+    "label": "sentence 5",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400966FUNL",
+    "event": "FUNL",
+    "label": "sentence 6",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400970RMC",
+    "event": "RMC",
+    "label": "Standard Event",
+    "en": "Religious Marriage Ceremony",
+    "fr": "Cérémonie Religieuse de marriage"
+  },
+  {
+    "ref": "400971RMC",
+    "event": "RMC",
+    "label": "sentence 1",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400972RMC",
+    "event": "RMC",
+    "label": "sentence 2",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400973RMC",
+    "event": "RMC",
+    "label": "sentence 3",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400974RMC",
+    "event": "RMC",
+    "label": "sentence 4",
+    "en": "",
+    "fr": ""
+  },
+  {
+    "ref": "400975RMC",
+    "event": "RMC",
+    "label": "sentence 5",
+    "en": "%N and %S were married in a religious ceremony %D p{at} %P m{by} %M.",
+    "fr": "%N et %S se sont mariés au cours d'une cérémonie religieuse %D p{à} %P m{par} %M."
+  },
+  {
+    "ref": "400976RMC",
+    "event": "RMC",
+    "label": "sentence 6",
+    "en": "%W witnessed %N and %S get married in a religious ceremony %D p{at} %P m{by} %M.",
+    "fr": "%W a été témoin de la cérémonie religieuse du mariage de %N et %S %D p{à} %P m{par} %M."
+  }
+]

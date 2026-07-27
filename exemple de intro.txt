@@ -1,0 +1,41 @@
+exemple de intro
+═══════════════════════════════════════
+JEAN DUPONT
+═══════════════════════════════════════
+
+LES PARENTS DE Jean SONT :
+
+Père : Pierre DUPONT
+       Né le 15 janvier 1895 à Paris
+       Décédé le 10 mars 1965 à Lyon
+
+Mère : Marie MARTIN
+       Née le 20 février 1900 à Marseille
+       Décédée le 5 mai 1980 à Marseille
+
+═══════════════════════════════════════
+
+Jean DUPONT A EU LES ENFANTS SUIVANTS :
+
+- François DUPONT
+  Né le 12 mai 1925 à Lyon
+  Décédé le 3 août 1995 à Paris
+
+- Isabelle DUPONT
+  Née le 8 juillet 1928 à Lyon
+
+- Paul DUPONT
+  Né le 14 septembre 1930 à Lyon
+  Décédé le 22 novembre 2005 à Marseille
+
+═══════════════════════════════════════
+
+ÉVÉNEMENTS DE Jean DUPONT :
+
+- Baptême : 25 janvier 1920 à Paris
+- Mariage : 18 juin 1924 à Lyon avec Marie BERNARD
+- Occupation : Agriculteur (1924-1960)
+- Résidence : 42 rue de la Paix, 69000 Lyon
+- Décès : 10 mars 1965 à Paris
+
+═══════════════════════════════════════

@@ -1,0 +1,10 @@
+BEGIN { OFS = "," }
+NR == 1 { print $0
+           next}
+$21 == "''" && $17 ~/REP/ {$21 = "'TRACE CONTROLE'"}
+$21 == "''" && $17 ~/ART/ {$21 = "'TRACE CONTROLE'"}
+# $15 == "''" && $5 == "'P'" { $15 = "'A'" }
+# $17 ~/REP/ {$27 = "'PUBLIC'"}
+$22 == "''" {$22 = "'DEV'"}
+$21 == "''" && $17 ~/DTA/ {$21 = "'TRACE CONTROLE'"}
+{print $0}

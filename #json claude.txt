@@ -1,0 +1,22 @@
+#json claude
+{
+  "BIRT": {
+    "M": "%N est né d{le} %D p{à} %P.",
+    "F": "%N est née d{le} %D p{à} %P."
+  },
+  
+  "life_summary": {
+    "M": "%N est né d{le} %BIRTH_DATE p{à} %BIRTH_PLACE. %HE a vécu %LIFESPAN s{et a épousé %SPOUSE}. %HE exerçait o{le métier de %OCCUPATION}. %HE est décédé d{le} %DEATH_DATE p{à} %DEATH_PLACE.",
+    
+    "F": "%N est née d{le} %BIRTH_DATE p{à} %BIRTH_PLACE. %HE a vécu %LIFESPAN s{et a épousé %SPOUSE}. %HE exerçait o{le métier de %OCCUPATION}. %HE est décédée d{le} %DEATH_DATE p{à} %DEATH_PLACE."
+  },
+  
+  "family_intro": {
+    "M": "%N, fils de %FATHER s{et de %MOTHER}, est né d{le} %BIRTH_DATE p{à} %BIRTH_PLACE.",
+    "F": "%N, fille de %FATHER s{et de %MOTHER}, est née d{le} %BIRTH_DATE p{à} %BIRTH_PLACE."
+  },
+  
+  "marriage_children": {
+    "default": "%HE a épousé %SPOUSE d{le} %MARRIAGE_DATE p{à} %MARRIAGE_PLACE. c{De cette union sont nés %CHILDREN_COUNT enfants : %CHILDREN_LIST}."
+  }
+}

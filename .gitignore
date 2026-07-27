@@ -1,0 +1,4 @@
+pycache/ *.py[cod] *$py.class *.pyo *.pyd .mypy_cache/ .pytest_cache/ pip-wheel-metadata/ *.egg-info/ venv/ env/ ENV/ build/ dist/
+*.db *.sqlite *.sqlite3 CAM/bases/
+Dev/.mypy_cache/ Dev/pycache/ Dev/locals/
+.vscode/ .idea/ *.suo *.user *.sln.user *.log .DS_Store Thumbs.db *~ *.bak *.tmp

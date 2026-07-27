@@ -1,0 +1,13162 @@
+[
+  [
+    "400000",
+    "BIRT Standard Event",
+    ""
+  ],
+  [
+    "400001",
+    "BIRT sentence1",
+    ""
+  ],
+  [
+    "400002",
+    "BIRT Sentence2",
+    ""
+  ],
+  [
+    "400003",
+    "BIRT Sentence3",
+    ""
+  ],
+  [
+    "400004",
+    "BIRT sentence4",
+    ""
+  ],
+  [
+    "400005",
+    "BIRT sentence5",
+    ""
+  ],
+  [
+    "400006",
+    "BIRT sentence6",
+    ""
+  ],
+  [
+    "400010",
+    "DEAT Standard Event",
+    ""
+  ],
+  [
+    "400011",
+    "DEAT Sentence1",
+    ""
+  ],
+  [
+    "400012",
+    "DEAT Sentence2",
+    ""
+  ],
+  [
+    "Death",
+    "",
+    ""
+  ],
+  [
+    "%N died %D m{of} %M p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the death of %N %D m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N died %D m{of} %M p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the death of %N %D m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Décès",
+    "",
+    ""
+  ],
+  [
+    "%N est décédé %D m{de} %M p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin du décès de %N %D m",
+    "",
+    ""
+  ],
+  [
+    "{de} %M p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N est décédée %D m{de} %M p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin du décès de %N %D m",
+    "",
+    ""
+  ],
+  [
+    "{de} %M p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "400013",
+    "DEAT sentence3",
+    ""
+  ],
+  [
+    "400014",
+    "DEAT sentence4",
+    ""
+  ],
+  [
+    "400015",
+    "DEAT sentence5",
+    ""
+  ],
+  [
+    "400016",
+    "DEAT sentence6",
+    ""
+  ],
+  [
+    "400020",
+    "ADDR Standard Event",
+    ""
+  ],
+  [
+    "400021",
+    "ADDR Sentence1",
+    ""
+  ],
+  [
+    "400022",
+    "ADDR Sentence2",
+    ""
+  ],
+  [
+    "Address",
+    "",
+    ""
+  ],
+  [
+    "%N lived %D a{at} %A %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the address of %N who",
+    "",
+    ""
+  ],
+  [
+    "lived %D a{at} %A.",
+    "",
+    ""
+  ],
+  [
+    "%N lived %D a{at} %A %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the address of %N who",
+    "",
+    ""
+  ],
+  [
+    "lived %D a{at} %A.",
+    "",
+    ""
+  ],
+  [
+    "%N s{and} %S lived %D a{at} %A %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the address of %N s{and}",
+    "",
+    ""
+  ],
+  [
+    "%S who lived %D a{at} %A.",
+    "",
+    ""
+  ],
+  [
+    "Adoption",
+    "",
+    ""
+  ],
+  [
+    "%N was adopted %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the adoption of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was adopted %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the adoption of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Adresse",
+    "",
+    ""
+  ],
+  [
+    "%N habitait a{à} %A %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the address of %N who",
+    "",
+    ""
+  ],
+  [
+    "lived %D a{at} %A.",
+    "",
+    ""
+  ],
+  [
+    "%N habitait a{à} %A %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the address of %N who",
+    "",
+    ""
+  ],
+  [
+    "lived %D a{at} %A.",
+    "",
+    ""
+  ],
+  [
+    "%N s{et} %S habitaient a{à} %A %D .",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the address of %N s{and}",
+    "",
+    ""
+  ],
+  [
+    "%S who lived %D a{at} %A.",
+    "",
+    ""
+  ],
+  [
+    "Adoption",
+    "",
+    ""
+  ],
+  [
+    "%N a été adopté %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'adoption de %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a été adoptée %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'adoption de %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "400023",
+    "ADDR sentence3",
+    ""
+  ],
+  [
+    "400024",
+    "ADDR sentence4",
+    ""
+  ],
+  [
+    "400025",
+    "ADDR sentence5",
+    ""
+  ],
+  [
+    "400026",
+    "ADDR sentence6",
+    ""
+  ],
+  [
+    "400030",
+    "ADOP Standard Event",
+    ""
+  ],
+  [
+    "400031",
+    "ADOP Sentence1",
+    ""
+  ],
+  [
+    "400032",
+    "ADOP Sentence2",
+    ""
+  ],
+  [
+    "400033",
+    "ADOP sentence3",
+    ""
+  ],
+  [
+    "400034",
+    "ADOP sentence4",
+    ""
+  ],
+  [
+    "400035",
+    "ADOP sentence5",
+    ""
+  ],
+  [
+    "400036",
+    "ADOP sentence6",
+    ""
+  ],
+  [
+    "400040",
+    "NALT Standard Event",
+    ""
+  ],
+  [
+    "400041",
+    "NALT Sentence1",
+    ""
+  ],
+  [
+    "400042",
+    "NALT Sentence2",
+    ""
+  ],
+  [
+    "%N has an alternate name of %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the alternate name of %N",
+    "",
+    ""
+  ],
+  [
+    "which is %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N has an alternate name of %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the alternate name of %N",
+    "",
+    ""
+  ],
+  [
+    "which is %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N has an alternate name of %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the alternate name of %N",
+    "",
+    ""
+  ],
+  [
+    "which is %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N has an alternate name of %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the alternate name of %N",
+    "",
+    ""
+  ],
+  [
+    "which is %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400043",
+    "NALT sentence3",
+    ""
+  ],
+  [
+    "400044",
+    "NALT sentence4",
+    ""
+  ],
+  [
+    "400045",
+    "NALT sentence5",
+    ""
+  ],
+  [
+    "400046",
+    "NALT sentence6",
+    ""
+  ],
+  [
+    "400050",
+    "AFN Standard Event",
+    ""
+  ],
+  [
+    "400051",
+    "AFN Sentence1",
+    ""
+  ],
+  [
+    "Ancestral File Number",
+    "",
+    ""
+  ],
+  [
+    "%N has an Ancestral File Number (AFN)",
+    "",
+    ""
+  ],
+  [
+    "of %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Ancestral File Number",
+    "",
+    ""
+  ],
+  [
+    "(AFN) of %N which is %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N has an Ancestral File Number (AFN)",
+    "",
+    ""
+  ],
+  [
+    "of %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Ancestral File Number",
+    "",
+    ""
+  ],
+  [
+    "(AFN) of %N which is %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "Ancestral File Number",
+    "",
+    ""
+  ],
+  [
+    "%N has an Ancestral File Number (AFN)",
+    "",
+    ""
+  ],
+  [
+    "of %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Ancestral File Number",
+    "",
+    ""
+  ],
+  [
+    "(AFN) of %N which is %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N has an Ancestral File Number (AFN)",
+    "",
+    ""
+  ],
+  [
+    "of %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Ancestral File Number",
+    "",
+    ""
+  ],
+  [
+    "(AFN) of %N which is %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400052",
+    "AFN Sentence2",
+    ""
+  ],
+  [
+    "400053",
+    "AFN sentence3",
+    ""
+  ],
+  [
+    "400054",
+    "AFN sentence4",
+    ""
+  ],
+  [
+    "400055",
+    "AFN sentence5",
+    ""
+  ],
+  [
+    "400056",
+    "AFN sentence6",
+    ""
+  ],
+  [
+    "400060",
+    "ANUL Standard Event",
+    ""
+  ],
+  [
+    "400061",
+    "ANUL Sentence1",
+    ""
+  ],
+  [
+    "Annulment",
+    "",
+    ""
+  ],
+  [
+    "%N and %S had their marriage annuled",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Annulment",
+    "",
+    ""
+  ],
+  [
+    "%N and %S had their marriage annuled",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400062",
+    "ANUL Sentence2",
+    ""
+  ],
+  [
+    "400063",
+    "ANUL sentence3",
+    ""
+  ],
+  [
+    "400064",
+    "ANUL sentence4",
+    ""
+  ],
+  [
+    "400065",
+    "ANUL sentence5",
+    ""
+  ],
+  [
+    "%N and %S had their marriage annuled",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the marriage annulment of",
+    "",
+    ""
+  ],
+  [
+    "%N and %S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Arrival",
+    "",
+    ""
+  ],
+  [
+    "%N arrived %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the arrival of %N %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N arrived %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the arrival of %N %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{and} %S arrived %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the arrival of %N s{and}",
+    "",
+    ""
+  ],
+  [
+    "%S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Baptism (cannot substitute for Birth)",
+    "",
+    ""
+  ],
+  [
+    "%N was baptised %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the baptism of %N d{on}",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was baptised %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N and %S had their marriage annuled",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the marriage annulment of",
+    "",
+    ""
+  ],
+  [
+    "%N and %S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Arrivée",
+    "",
+    ""
+  ],
+  [
+    "%N est arrivé %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'arrivée de %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N est arrivée %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'arrivée de %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{and} %S sont arrivés %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'arrivée de %N et %S",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "Baptême (Ne peut remplacer la naissance)",
+    "",
+    ""
+  ],
+  [
+    "%N a été baptisé %D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the baptism of %N d{on}",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N a été baptisée %D p{à} %P m{par}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the baptism of %N d{on}",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400066",
+    "ANUL sentence6",
+    ""
+  ],
+  [
+    "400070",
+    "ARVL Standard Event",
+    ""
+  ],
+  [
+    "400071",
+    "ARVL Sentence1",
+    ""
+  ],
+  [
+    "400072",
+    "ARVL Sentence2",
+    ""
+  ],
+  [
+    "400073",
+    "ARVL sentence3",
+    ""
+  ],
+  [
+    "400074",
+    "ARVL sentence4",
+    ""
+  ],
+  [
+    "400075",
+    "ARVL sentence5",
+    ""
+  ],
+  [
+    "400076",
+    "ARVL sentence6",
+    ""
+  ],
+  [
+    "400080",
+    "BAPM Standard Event",
+    ""
+  ],
+  [
+    "400081",
+    "BAPM Sentence1",
+    ""
+  ],
+  [
+    "400082",
+    "BAPM Sentence2",
+    ""
+  ],
+  [
+    "400083",
+    "BAPM sentence3",
+    ""
+  ],
+  [
+    "400084",
+    "BAPM sentence4",
+    ""
+  ],
+  [
+    "%W witnessed the baptism of %N d{on}",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400085",
+    "BAPM sentence5",
+    ""
+  ],
+  [
+    "400086",
+    "BAPM sentence6",
+    ""
+  ],
+  [
+    "400090",
+    "BAPL Standard Event",
+    ""
+  ],
+  [
+    "400091",
+    "BAPL Sentence1",
+    ""
+  ],
+  [
+    "Baptism (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was baptised into the LDS Church %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the baptism of %N into the",
+    "",
+    ""
+  ],
+  [
+    "LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was baptised into the LDS Church %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the baptism of %N into the",
+    "",
+    ""
+  ],
+  [
+    "LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Baptism (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was baptised into the LDS Church %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the baptism of %N into the",
+    "",
+    ""
+  ],
+  [
+    "LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was baptised into the LDS Church %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the baptism of %N into the",
+    "",
+    ""
+  ],
+  [
+    "LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400092",
+    "BAPL Sentence2",
+    ""
+  ],
+  [
+    "400093",
+    "BAPL sentence3",
+    ""
+  ],
+  [
+    "400094",
+    "BAPL sentence4",
+    ""
+  ],
+  [
+    "400095",
+    "BAPL sentence5",
+    ""
+  ],
+  [
+    "400096",
+    "BAPL sentence6",
+    ""
+  ],
+  [
+    "400100",
+    "BARM Standard Event",
+    ""
+  ],
+  [
+    "400101",
+    "BARM Sentence1",
+    ""
+  ],
+  [
+    "400102",
+    "BARM Sentence2",
+    ""
+  ],
+  [
+    "Bar Mitzvah",
+    "",
+    ""
+  ],
+  [
+    "%N had a Bar Mitzvah %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Bar Mitzvah of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Bar Mitzvah",
+    "",
+    ""
+  ],
+  [
+    "%N had a Bar Mitzvah %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Bar Mitzvah of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400103",
+    "BARM sentence3",
+    ""
+  ],
+  [
+    "400104",
+    "BARM sentence4",
+    ""
+  ],
+  [
+    "400105",
+    "BARM sentence5",
+    ""
+  ],
+  [
+    "400106",
+    "BARM sentence6",
+    ""
+  ],
+  [
+    "400110",
+    "BASM Standard Event",
+    ""
+  ],
+  [
+    "400111",
+    "BASM Sentence1",
+    ""
+  ],
+  [
+    "400112",
+    "BASM Sentence2",
+    ""
+  ],
+  [
+    "400113",
+    "BASM sentence3",
+    ""
+  ],
+  [
+    "400114",
+    "BASM sentence4",
+    ""
+  ],
+  [
+    "%N had a Bas Mitzvah %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witness the Bas Mitzvah of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N had a Bas Mitzvah %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witness the Bas Mitzvah of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400115",
+    "BASM sentence5",
+    ""
+  ],
+  [
+    "400116",
+    "BASM sentence6",
+    ""
+  ],
+  [
+    "400120",
+    "BLES Standard Event",
+    ""
+  ],
+  [
+    "400121",
+    "BLES Sentence1",
+    ""
+  ],
+  [
+    "400122",
+    "BLES Sentence2",
+    ""
+  ],
+  [
+    "Blessing",
+    "",
+    ""
+  ],
+  [
+    "%N was blessed %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the blessing of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was blessed %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the blessing of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Bénédiction",
+    "",
+    ""
+  ],
+  [
+    "%N a été béni %D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de la bénédiction de %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N a été bénie %D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the blessing of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400123",
+    "BLES sentence3",
+    ""
+  ],
+  [
+    "400124",
+    "BLES sentence4",
+    ""
+  ],
+  [
+    "400125",
+    "BLES sentence5",
+    ""
+  ],
+  [
+    "400126",
+    "BLES sentence6",
+    ""
+  ],
+  [
+    "400130",
+    "BLSL Standard Event",
+    ""
+  ],
+  [
+    "400131",
+    "BLSL Sentence1",
+    ""
+  ],
+  [
+    "Blessing (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was blessed in the LDS Church %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the blessing of %N in the",
+    "",
+    ""
+  ],
+  [
+    "LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was blessed in the LDS Church %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the blessing of %N in the",
+    "",
+    ""
+  ],
+  [
+    "LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Blessing (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was blessed in the LDS Church %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the blessing of %N in the",
+    "",
+    ""
+  ],
+  [
+    "LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was blessed in the LDS Church %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the blessing of %N in the",
+    "",
+    ""
+  ],
+  [
+    "LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400132",
+    "BLSL Sentence2",
+    ""
+  ],
+  [
+    "400133",
+    "BLSL sentence3",
+    ""
+  ],
+  [
+    "400134",
+    "BLSL sentence4",
+    ""
+  ],
+  [
+    "400135",
+    "BLSL sentence5",
+    ""
+  ],
+  [
+    "400136",
+    "BLSL sentence6",
+    ""
+  ],
+  [
+    "400140",
+    "BURI Standard Event",
+    ""
+  ],
+  [
+    "400141",
+    "BURI Sentence1",
+    ""
+  ],
+  [
+    "400142",
+    "BURI Sentence2",
+    ""
+  ],
+  [
+    "%N was buried %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the burial of %N %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N was buried %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the burial of %N %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N a été inhumé %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'inhumation de %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a été inhumée %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'inhumation de %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "400143",
+    "BURI sentence3",
+    ""
+  ],
+  [
+    "400144",
+    "BURI sentence4",
+    ""
+  ],
+  [
+    "400145",
+    "BURI sentence5",
+    ""
+  ],
+  [
+    "400146",
+    "BURI sentence6",
+    ""
+  ],
+  [
+    "400150",
+    "BUSN Standard Event",
+    ""
+  ],
+  [
+    "400151",
+    "BUSN Sentence1",
+    ""
+  ],
+  [
+    "Business Startup",
+    "",
+    ""
+  ],
+  [
+    "%N started a business %D p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{called} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the business startup of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{(the business was called}",
+    "",
+    ""
+  ],
+  [
+    "%M m{)}.",
+    "",
+    ""
+  ],
+  [
+    "%N started a business %D p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{called} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the business startup of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{(the business was called}",
+    "",
+    ""
+  ],
+  [
+    "%M m{)}.",
+    "",
+    ""
+  ],
+  [
+    "Business Startup",
+    "",
+    ""
+  ],
+  [
+    "%N started a business %D p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{called} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the business startup of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{(the business was called}",
+    "",
+    ""
+  ],
+  [
+    "%M m{)}.",
+    "",
+    ""
+  ],
+  [
+    "%N started a business %D p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{called} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the business startup of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{(the business was called}",
+    "",
+    ""
+  ],
+  [
+    "%M m{)}.",
+    "",
+    ""
+  ],
+  [
+    "400152",
+    "BUSN Sentence2",
+    ""
+  ],
+  [
+    "400153",
+    "BUSN sentence3",
+    ""
+  ],
+  [
+    "400154",
+    "BUSN sentence4",
+    ""
+  ],
+  [
+    "400155",
+    "BUSN sentence5",
+    ""
+  ],
+  [
+    "400156",
+    "BUSN sentence6",
+    ""
+  ],
+  [
+    "400160",
+    "CANC Standard Event",
+    ""
+  ],
+  [
+    "400161",
+    "CANC Sentence1",
+    ""
+  ],
+  [
+    "Cancellation of Sealing",
+    "",
+    ""
+  ],
+  [
+    "%N and %S had their sealing cancelled",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Cancellation of Sealing",
+    "",
+    ""
+  ],
+  [
+    "%N and %S had their sealing cancelled",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400162",
+    "CANC Sentence2",
+    ""
+  ],
+  [
+    "400163",
+    "CANC sentence3",
+    ""
+  ],
+  [
+    "400164",
+    "CANC sentence4",
+    ""
+  ],
+  [
+    "400165",
+    "CANC sentence5",
+    ""
+  ],
+  [
+    "%N and %S had their sealing cancelled",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the cancellation of sealing",
+    "",
+    ""
+  ],
+  [
+    "for %N and %S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Caste",
+    "",
+    ""
+  ],
+  [
+    "%N belonged to the %M caste.",
+    "",
+    ""
+  ],
+  [
+    "%N belonged to the %M caste - as",
+    "",
+    ""
+  ],
+  [
+    "witnessed by %W.",
+    "",
+    ""
+  ],
+  [
+    "%N belonged to the %M caste.",
+    "",
+    ""
+  ],
+  [
+    "%N belonged to the %M caste - as",
+    "",
+    ""
+  ],
+  [
+    "witnessed by %W.",
+    "",
+    ""
+  ],
+  [
+    "%N and %S had their sealing cancelled",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the cancellation of sealing",
+    "",
+    ""
+  ],
+  [
+    "for %N and %S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Caste",
+    "",
+    ""
+  ],
+  [
+    "%N belonged to the %M caste.",
+    "",
+    ""
+  ],
+  [
+    "%N belonged to the %M caste - as",
+    "",
+    ""
+  ],
+  [
+    "witnessed by %W.",
+    "",
+    ""
+  ],
+  [
+    "%N belonged to the %M caste.",
+    "",
+    ""
+  ],
+  [
+    "%N belonged to the %M caste - as",
+    "",
+    ""
+  ],
+  [
+    "witnessed by %W.",
+    "",
+    ""
+  ],
+  [
+    "400166",
+    "CANC sentence6",
+    ""
+  ],
+  [
+    "400170",
+    "CAST Standard Event",
+    ""
+  ],
+  [
+    "400171",
+    "CAST Sentence1",
+    ""
+  ],
+  [
+    "400172",
+    "CAST Sentence2",
+    ""
+  ],
+  [
+    "400173",
+    "CAST sentence3",
+    ""
+  ],
+  [
+    "400174",
+    "CAST sentence4",
+    ""
+  ],
+  [
+    "400175",
+    "CAST sentence5",
+    ""
+  ],
+  [
+    "400176",
+    "CAST sentence6",
+    ""
+  ],
+  [
+    "400180",
+    "CENS Standard Event",
+    ""
+  ],
+  [
+    "400181",
+    "CENS Sentence1",
+    ""
+  ],
+  [
+    "Census",
+    "",
+    ""
+  ],
+  [
+    "%N was recorded in the census %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the recording in the census",
+    "",
+    ""
+  ],
+  [
+    "of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was recorded in the census %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the recording in the census",
+    "",
+    ""
+  ],
+  [
+    "of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Recensement",
+    "",
+    ""
+  ],
+  [
+    "%N a été recensé %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "400182",
+    "CENS Sentence2",
+    ""
+  ],
+  [
+    "%W witnessed the recording in the census",
+    "",
+    ""
+  ],
+  [
+    "of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a été recensée %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "400183",
+    "CENS sentence3",
+    ""
+  ],
+  [
+    "400184",
+    "CENS sentence4",
+    ""
+  ],
+  [
+    "%W witnessed the recording in the census",
+    "",
+    ""
+  ],
+  [
+    "of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400185",
+    "CENS sentence5",
+    ""
+  ],
+  [
+    "400186",
+    "CENS sentence6",
+    ""
+  ],
+  [
+    "400190",
+    "CHRA Standard Event",
+    ""
+  ],
+  [
+    "400191",
+    "CHRA Sentence1",
+    ""
+  ],
+  [
+    "Christening (Adult Baptism)",
+    "",
+    ""
+  ],
+  [
+    "%N was christened (as an adult) %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the christening of %N (as",
+    "",
+    ""
+  ],
+  [
+    "an adult) %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was christened (as an adult) %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the christening of %N (as",
+    "",
+    ""
+  ],
+  [
+    "an adult) %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Baptême (d'un adulte)",
+    "",
+    ""
+  ],
+  [
+    "%N a été baptisé (à l'age adulte) %D p{à}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the christening of %N (as",
+    "",
+    ""
+  ],
+  [
+    "an adult) %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a été baptisée (à l'age adulte) %D p{à}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the christening of %N (as",
+    "",
+    ""
+  ],
+  [
+    "an adult) %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400192",
+    "CHRA Sentence2",
+    ""
+  ],
+  [
+    "400193",
+    "CHRA sentence3",
+    ""
+  ],
+  [
+    "400194",
+    "CHRA sentence4",
+    ""
+  ],
+  [
+    "400195",
+    "CHRA sentence5",
+    ""
+  ],
+  [
+    "400196",
+    "CHRA sentence6",
+    ""
+  ],
+  [
+    "400200",
+    "CHR Standard Event",
+    ""
+  ],
+  [
+    "Christening (Infant, may substitute for",
+    "",
+    ""
+  ],
+  [
+    "birth)",
+    "",
+    ""
+  ],
+  [
+    "%N was christened %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the christening of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was christened %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the christening of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Baptême (d'un nouveau-né, peut",
+    "",
+    ""
+  ],
+  [
+    "remplacer la naissance)",
+    "",
+    ""
+  ],
+  [
+    "%N a été baptisé %D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "400201",
+    "CHR Sentence1",
+    ""
+  ],
+  [
+    "400202",
+    "CHR Sentence2",
+    ""
+  ],
+  [
+    "%W a été témoin lors du baptême de %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N a été baptisée %D p{à} %P m{par}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin lors du baptême de %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "400203",
+    "CHR sentence3",
+    ""
+  ],
+  [
+    "400204",
+    "CHR sentence4",
+    ""
+  ],
+  [
+    "400205",
+    "CHR sentence5",
+    ""
+  ],
+  [
+    "400206",
+    "CHR sentence6",
+    ""
+  ],
+  [
+    "400210",
+    "COLL Standard Event",
+    ""
+  ],
+  [
+    "400211",
+    "COLL Sentence1",
+    ""
+  ],
+  [
+    "College",
+    "",
+    ""
+  ],
+  [
+    "%N attended college %D p{at} %P m{and",
+    "",
+    ""
+  ],
+  [
+    "majored in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the college attendance of",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{at} %P m{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N attended college %D p{at} %P m{and",
+    "",
+    ""
+  ],
+  [
+    "majored in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the college attendance of",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{at} %P m{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "College",
+    "",
+    ""
+  ],
+  [
+    "%N attended college %D p{at} %P m{and",
+    "",
+    ""
+  ],
+  [
+    "majored in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the college attendance of",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{at} %P m{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N attended college %D p{at} %P m{and",
+    "",
+    ""
+  ],
+  [
+    "majored in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the college attendance of",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{at} %P m{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "400212",
+    "COLL Sentence2",
+    ""
+  ],
+  [
+    "400213",
+    "COLL sentence3",
+    ""
+  ],
+  [
+    "400214",
+    "COLL sentence4",
+    ""
+  ],
+  [
+    "400215",
+    "COLL sentence5",
+    ""
+  ],
+  [
+    "400216",
+    "COLL sentence6",
+    ""
+  ],
+  [
+    "400220",
+    "CONF Standard Event",
+    ""
+  ],
+  [
+    "400221",
+    "CONF Sentence1",
+    ""
+  ],
+  [
+    "Confirmation",
+    "",
+    ""
+  ],
+  [
+    "%N was confirmed %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the confirmation of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was confirmed %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the confirmation of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Confirmation",
+    "",
+    ""
+  ],
+  [
+    "%N a été confirmé %D p{à} %P m{par}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de la confirmation de",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was confirmed %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de la confirmation de",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "400222",
+    "CONF Sentence2",
+    ""
+  ],
+  [
+    "400223",
+    "CONF sentence3",
+    ""
+  ],
+  [
+    "400224",
+    "CONF sentence4",
+    ""
+  ],
+  [
+    "400225",
+    "CONF sentence5",
+    ""
+  ],
+  [
+    "400226",
+    "CONF sentence6",
+    ""
+  ],
+  [
+    "400230",
+    "CONL Standard Event",
+    ""
+  ],
+  [
+    "400231",
+    "CONL Sentence1",
+    ""
+  ],
+  [
+    "Confirmation (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was confirmed into the LDS Church",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Confirmation (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was confirmed into the LDS Church",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400232",
+    "CONL Sentence2",
+    ""
+  ],
+  [
+    "%W witnessed the confirmation of %N",
+    "",
+    ""
+  ],
+  [
+    "into the LDS Church %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%N was confirmed into the LDS Church",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the confirmation of %N",
+    "",
+    ""
+  ],
+  [
+    "into the LDS Church %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the confirmation of %N",
+    "",
+    ""
+  ],
+  [
+    "into the LDS Church %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%N was confirmed into the LDS Church",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the confirmation of %N",
+    "",
+    ""
+  ],
+  [
+    "into the LDS Church %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "400233",
+    "CONL sentence3",
+    ""
+  ],
+  [
+    "400234",
+    "CONL sentence4",
+    ""
+  ],
+  [
+    "400235",
+    "CONL sentence5",
+    ""
+  ],
+  [
+    "400236",
+    "CONL sentence6",
+    ""
+  ],
+  [
+    "400240",
+    "CREM Standard Event",
+    ""
+  ],
+  [
+    "400241",
+    "CREM Sentence1",
+    ""
+  ],
+  [
+    "400242",
+    "CREM Sentence2",
+    ""
+  ],
+  [
+    "Cremation",
+    "",
+    ""
+  ],
+  [
+    "%N was cremated %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the cremation of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was cremated %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the cremation of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Incinération",
+    "",
+    ""
+  ],
+  [
+    "%N a été incinéré %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'incinération de %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a été incinérée %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the cremation of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400243",
+    "CREM sentence3",
+    ""
+  ],
+  [
+    "400244",
+    "CREM sentence4",
+    ""
+  ],
+  [
+    "400245",
+    "CREM sentence5",
+    ""
+  ],
+  [
+    "400246",
+    "CREM sentence6",
+    ""
+  ],
+  [
+    "400250",
+    "DPRT Standard Event",
+    ""
+  ],
+  [
+    "400251",
+    "DPRT Sentence1",
+    ""
+  ],
+  [
+    "400252",
+    "DPRT Sentence2",
+    ""
+  ],
+  [
+    "Departure",
+    "",
+    ""
+  ],
+  [
+    "%N departed %D p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the departure of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N departed %D p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the departure of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{and} %S departed %D p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the departure of %N s{and}",
+    "",
+    ""
+  ],
+  [
+    "%S %D p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "Description",
+    "",
+    ""
+  ],
+  [
+    "%N was described as %M d{on} %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the description of %N as",
+    "",
+    ""
+  ],
+  [
+    "%M d{on} %D.",
+    "",
+    ""
+  ],
+  [
+    "%N was described as %M d{on} %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the description of %N as",
+    "",
+    ""
+  ],
+  [
+    "%M d{on} %D.",
+    "",
+    ""
+  ],
+  [
+    "Embarquement",
+    "",
+    ""
+  ],
+  [
+    "%N a embarqué %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'embarquement de",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a embarqué %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the departure of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N ont embarqué %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the departure of %N s{and}",
+    "",
+    ""
+  ],
+  [
+    "%S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Description",
+    "",
+    ""
+  ],
+  [
+    "%N était décrit comme %M %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the description of %N as",
+    "",
+    ""
+  ],
+  [
+    "%M d{on} %D.",
+    "",
+    ""
+  ],
+  [
+    "%N était décrite comme %M %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the description of %N as",
+    "",
+    ""
+  ],
+  [
+    "%M d{on} %D.",
+    "",
+    ""
+  ],
+  [
+    "400253",
+    "DPRT sentence3",
+    ""
+  ],
+  [
+    "400254",
+    "DPRT sentence4",
+    ""
+  ],
+  [
+    "400255",
+    "DPRT sentence5",
+    ""
+  ],
+  [
+    "400256",
+    "DPRT sentence6",
+    ""
+  ],
+  [
+    "400260",
+    "DESC Standard Event",
+    ""
+  ],
+  [
+    "400261",
+    "DESC Sentence1",
+    ""
+  ],
+  [
+    "400262",
+    "DESC Sentence2",
+    ""
+  ],
+  [
+    "400263",
+    "DESC sentence3",
+    ""
+  ],
+  [
+    "400264",
+    "DESC sentence4",
+    ""
+  ],
+  [
+    "400265",
+    "DESC sentence5",
+    ""
+  ],
+  [
+    "400266",
+    "DESC sentence6",
+    ""
+  ],
+  [
+    "400270",
+    "DIV Standard Event",
+    ""
+  ],
+  [
+    "400271",
+    "DIV Sentence1",
+    ""
+  ],
+  [
+    "400272",
+    "DIV Sentence2",
+    ""
+  ],
+  [
+    "400273",
+    "DIV sentence3",
+    ""
+  ],
+  [
+    "400274",
+    "DIV sentence4",
+    ""
+  ],
+  [
+    "400275",
+    "DIV sentence5",
+    ""
+  ],
+  [
+    "400276",
+    "DIV sentence6",
+    ""
+  ],
+  [
+    "Divorce",
+    "",
+    ""
+  ],
+  [
+    "%N and %S were divorced %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Divorce",
+    "",
+    ""
+  ],
+  [
+    "%N et %S ont divorcé %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N and %S were divorced %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the divorce of %N and %S",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Divorce Filing",
+    "",
+    ""
+  ],
+  [
+    "%N and %S filed for divorce %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N et %S ont divorcé %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin du divorce de %N et %S",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "Divorce Filing",
+    "",
+    ""
+  ],
+  [
+    "%N and %S filed for divorce %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400280",
+    "DIVF Standard Event",
+    ""
+  ],
+  [
+    "400281",
+    "DIVF Sentence1",
+    ""
+  ],
+  [
+    "400282",
+    "DIVF Sentence2",
+    ""
+  ],
+  [
+    "400283",
+    "DIVF sentence3",
+    ""
+  ],
+  [
+    "400284",
+    "DIVF sentence4",
+    ""
+  ],
+  [
+    "400285",
+    "DIVF sentence5",
+    ""
+  ],
+  [
+    "%N et %S ont entamé une procédure de",
+    "",
+    ""
+  ],
+  [
+    "divorce %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "400286",
+    "DIVF sentence6",
+    ""
+  ],
+  [
+    "400290",
+    "EDUC Standard Event",
+    ""
+  ],
+  [
+    "400291",
+    "EDUC Sentence1",
+    ""
+  ],
+  [
+    "Education",
+    "",
+    ""
+  ],
+  [
+    "%N was educated %D p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the education of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was educated %D p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the education of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "Education",
+    "",
+    ""
+  ],
+  [
+    "%N was educated %D p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the education of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was educated %D p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the education of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{majoring in} %M.",
+    "",
+    ""
+  ],
+  [
+    "400292",
+    "EDUC Sentence2",
+    ""
+  ],
+  [
+    "400293",
+    "EDUC sentence3",
+    ""
+  ],
+  [
+    "400294",
+    "EDUC sentence4",
+    ""
+  ],
+  [
+    "400295",
+    "EDUC sentence5",
+    ""
+  ],
+  [
+    "400296",
+    "EDUC sentence6",
+    ""
+  ],
+  [
+    "400300",
+    "ELEM Standard Event",
+    ""
+  ],
+  [
+    "400301",
+    "ELEM Sentence1",
+    ""
+  ],
+  [
+    "Elementary School Attendance",
+    "",
+    ""
+  ],
+  [
+    "%N attended Elementary School %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Elementary School",
+    "",
+    ""
+  ],
+  [
+    "attendance of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N attended Elementary School %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Elementary School",
+    "",
+    ""
+  ],
+  [
+    "attendance of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Elementary School Attendance",
+    "",
+    ""
+  ],
+  [
+    "%N attended Elementary School %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Elementary School",
+    "",
+    ""
+  ],
+  [
+    "attendance of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N attended Elementary School %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Elementary School",
+    "",
+    ""
+  ],
+  [
+    "attendance of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400302",
+    "ELEM Sentence2",
+    ""
+  ],
+  [
+    "400303",
+    "ELEM sentence3",
+    ""
+  ],
+  [
+    "400304",
+    "ELEM sentence4",
+    ""
+  ],
+  [
+    "400305",
+    "ELEM sentence5",
+    ""
+  ],
+  [
+    "400306",
+    "ELEM sentence6",
+    ""
+  ],
+  [
+    "400310",
+    "EMIG Standard Event",
+    ""
+  ],
+  [
+    "400311",
+    "EMIG Sentence1",
+    ""
+  ],
+  [
+    "400312",
+    "EMIG Sentence2",
+    ""
+  ],
+  [
+    "Emigration",
+    "",
+    ""
+  ],
+  [
+    "%N emigrated %D p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the emigration of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N emigrated %D p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the emigration of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{and} %S emigrated %D p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the emigration of %N s",
+    "",
+    ""
+  ],
+  [
+    "{and} %S %D p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "Employment",
+    "",
+    ""
+  ],
+  [
+    "%N was employed %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the employment of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was employed %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the employment of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Emigration",
+    "",
+    ""
+  ],
+  [
+    "%N a émigré %D p{vers} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'émigration de %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{vers} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N %S a émigré %D p{vers} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'émigration de %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{vers} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{et} %S ont émigré %D p{vers} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'émigration de %N s",
+    "",
+    ""
+  ],
+  [
+    "{et} %S %D p{vers} %P.",
+    "",
+    ""
+  ],
+  [
+    "Emploi",
+    "",
+    ""
+  ],
+  [
+    "%N était employé m{par} %M p{à} %P",
+    "",
+    ""
+  ],
+  [
+    "%D.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin que %N était employé",
+    "",
+    ""
+  ],
+  [
+    "m{by} %M p{at} %P %D.",
+    "",
+    ""
+  ],
+  [
+    "%N était employée m{par} %M p{à} %P",
+    "",
+    ""
+  ],
+  [
+    "%D.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin que %N était employé",
+    "",
+    ""
+  ],
+  [
+    "m{by} %M p{at} %P %D.",
+    "",
+    ""
+  ],
+  [
+    "400313",
+    "EMIG sentence3",
+    ""
+  ],
+  [
+    "400314",
+    "EMIG sentence4",
+    ""
+  ],
+  [
+    "400315",
+    "EMIG sentence5",
+    ""
+  ],
+  [
+    "400316",
+    "EMIG sentence6",
+    ""
+  ],
+  [
+    "400320",
+    "EMPL Standard Event",
+    ""
+  ],
+  [
+    "400321",
+    "EMPL Sentence1",
+    ""
+  ],
+  [
+    "400322",
+    "EMPL Sentence2",
+    ""
+  ],
+  [
+    "400323",
+    "EMPL sentence3",
+    ""
+  ],
+  [
+    "400324",
+    "EMPL sentence4",
+    ""
+  ],
+  [
+    "400325",
+    "EMPL sentence5",
+    ""
+  ],
+  [
+    "400326",
+    "EMPL sentence6",
+    ""
+  ],
+  [
+    "400330",
+    "ENDL Standard Event",
+    ""
+  ],
+  [
+    "400331",
+    "ENDL Sentence1",
+    ""
+  ],
+  [
+    "400332",
+    "ENDL Sentence2",
+    ""
+  ],
+  [
+    "%N was endowed %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the endowment of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was endowed %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the endowment of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was endowed %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the endowment of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was endowed %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the endowment of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400333",
+    "ENDL sentence3",
+    ""
+  ],
+  [
+    "400334",
+    "ENDL sentence4",
+    ""
+  ],
+  [
+    "400335",
+    "ENDL sentence5",
+    ""
+  ],
+  [
+    "400336",
+    "ENDL sentence6",
+    ""
+  ],
+  [
+    "400340",
+    "ENGA Standard Event",
+    ""
+  ],
+  [
+    "400341",
+    "ENGA Sentence1",
+    ""
+  ],
+  [
+    "Engagement of Marriage",
+    "",
+    ""
+  ],
+  [
+    "%N and %S were engaged to be married",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Fiançailles",
+    "",
+    ""
+  ],
+  [
+    "%N et %S se sont fillancés le %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "400342",
+    "ENGA Sentence2",
+    ""
+  ],
+  [
+    "400343",
+    "ENGA sentence3",
+    ""
+  ],
+  [
+    "400344",
+    "ENGA sentence4",
+    ""
+  ],
+  [
+    "400345",
+    "ENGA sentence5",
+    ""
+  ],
+  [
+    "%N and %S were engaged to be married",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the marriage engagement",
+    "",
+    ""
+  ],
+  [
+    "of %N and %S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Estate Inventory Proceedings",
+    "",
+    ""
+  ],
+  [
+    "%N had an estate inventory %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the estate inventory of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N had an estate inventory %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the estate inventory of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400346",
+    "ENGA sentence6",
+    ""
+  ],
+  [
+    "%W a été témoin des fiançailles de %N et",
+    "",
+    ""
+  ],
+  [
+    "%S %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "Estate Inventory Proceedings",
+    "",
+    ""
+  ],
+  [
+    "%N had an estate inventory %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the estate inventory of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N had an estate inventory %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the estate inventory of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400350",
+    "BOUP Standard Event",
+    ""
+  ],
+  [
+    "400351",
+    "BOUP Sentence1",
+    ""
+  ],
+  [
+    "400352",
+    "BOUP Sentence2",
+    ""
+  ],
+  [
+    "400353",
+    "BOUP sentence3",
+    ""
+  ],
+  [
+    "400354",
+    "BOUP sentence4",
+    ""
+  ],
+  [
+    "400355",
+    "BOUP sentence5",
+    ""
+  ],
+  [
+    "400356",
+    "BOUP sentence6",
+    ""
+  ],
+  [
+    "400360",
+    "EXCO Standard Event",
+    ""
+  ],
+  [
+    "400361",
+    "EXCO Sentence1",
+    ""
+  ],
+  [
+    "400362",
+    "EXCO Sentence2",
+    ""
+  ],
+  [
+    "Excommunication",
+    "",
+    ""
+  ],
+  [
+    "%N was excommunicated %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the excommunication of",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was excommunicated %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the excommunication of",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Excommunication",
+    "",
+    ""
+  ],
+  [
+    "%N a été excomunié %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'excommunication de",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a été excomuniée %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'excommunication de",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "400363",
+    "EXCO sentence3",
+    ""
+  ],
+  [
+    "400364",
+    "EXCO sentence4",
+    ""
+  ],
+  [
+    "400365",
+    "EXCO sentence5",
+    ""
+  ],
+  [
+    "400366",
+    "EXCO sentence6",
+    ""
+  ],
+  [
+    "400370",
+    "FCOM Standard Event",
+    ""
+  ],
+  [
+    "400371",
+    "FCOM Sentence1",
+    ""
+  ],
+  [
+    "First Communion",
+    "",
+    ""
+  ],
+  [
+    "%N received first communion %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the first communion of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N received first communion %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the first communion of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Première communion",
+    "",
+    ""
+  ],
+  [
+    "%N a reçu sa première communion %D p",
+    "",
+    ""
+  ],
+  [
+    "{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de la première",
+    "",
+    ""
+  ],
+  [
+    "communion de %N %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a reçu sa première communion %D p",
+    "",
+    ""
+  ],
+  [
+    "{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the first communion of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400372",
+    "FCOM Sentence2",
+    ""
+  ],
+  [
+    "400373",
+    "FCOM sentence3",
+    ""
+  ],
+  [
+    "400374",
+    "FCOM sentence4",
+    ""
+  ],
+  [
+    "400375",
+    "FCOM sentence5",
+    ""
+  ],
+  [
+    "400376",
+    "FCOM sentence6",
+    ""
+  ],
+  [
+    "400380",
+    "FDAT Standard Event",
+    ""
+  ],
+  [
+    "400381",
+    "FDAT Sentence1",
+    ""
+  ],
+  [
+    "400382",
+    "FDAT Sentence2",
+    ""
+  ],
+  [
+    "400383",
+    "FDAT sentence3",
+    ""
+  ],
+  [
+    "400384",
+    "FDAT sentence4",
+    ""
+  ],
+  [
+    "400385",
+    "FDAT sentence5",
+    ""
+  ],
+  [
+    "%N and %S had their first date %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the first date of %N and",
+    "",
+    ""
+  ],
+  [
+    "%S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Graduation",
+    "",
+    ""
+  ],
+  [
+    "%N graduated %D p{from} %P m{with a",
+    "",
+    ""
+  ],
+  [
+    "degree in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the graduation of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{from} %P m{with a degree in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N graduated %D p{from} %P m{with a",
+    "",
+    ""
+  ],
+  [
+    "degree in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the graduation of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{from} %P m{with a degree in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N and %S had their first date %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the first date of %N and",
+    "",
+    ""
+  ],
+  [
+    "%S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Graduation",
+    "",
+    ""
+  ],
+  [
+    "%N graduated %D p{from} %P m{with a",
+    "",
+    ""
+  ],
+  [
+    "degree in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the graduation of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{from} %P m{with a degree in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N graduated %D p{from} %P m{with a",
+    "",
+    ""
+  ],
+  [
+    "degree in} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the graduation of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{from} %P m{with a degree in} %M.",
+    "",
+    ""
+  ],
+  [
+    "400386",
+    "FDAT sentence6",
+    ""
+  ],
+  [
+    "400390",
+    "GRAD Standard Event",
+    ""
+  ],
+  [
+    "400391",
+    "GRAD Sentence1",
+    ""
+  ],
+  [
+    "400392",
+    "GRAD Sentence2",
+    ""
+  ],
+  [
+    "400393",
+    "GRAD sentence3",
+    ""
+  ],
+  [
+    "400394",
+    "GRAD sentence4",
+    ""
+  ],
+  [
+    "400395",
+    "GRAD sentence5",
+    ""
+  ],
+  [
+    "400396",
+    "GRAD sentence6",
+    ""
+  ],
+  [
+    "400400",
+    "HSCH Standard Event",
+    ""
+  ],
+  [
+    "400401",
+    "HSCH Sentence1",
+    ""
+  ],
+  [
+    "400402",
+    "HSCH Sentence2",
+    ""
+  ],
+  [
+    "High School Attendance",
+    "",
+    ""
+  ],
+  [
+    "%N attended High School %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the High School",
+    "",
+    ""
+  ],
+  [
+    "attendance of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N attended High School %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the High School",
+    "",
+    ""
+  ],
+  [
+    "attendance of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "High School Attendance",
+    "",
+    ""
+  ],
+  [
+    "%N attended High School %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the High School",
+    "",
+    ""
+  ],
+  [
+    "attendance of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N attended High School %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the High School",
+    "",
+    ""
+  ],
+  [
+    "attendance of %N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400403",
+    "HSCH sentence3",
+    ""
+  ],
+  [
+    "400404",
+    "HSCH sentence4",
+    ""
+  ],
+  [
+    "400405",
+    "HSCH sentence5",
+    ""
+  ],
+  [
+    "400406",
+    "HSCH sentence6",
+    ""
+  ],
+  [
+    "400410",
+    "HREL Standard Event",
+    ""
+  ],
+  [
+    "400411",
+    "HREL Sentence1",
+    ""
+  ],
+  [
+    "Hospital Release",
+    "",
+    ""
+  ],
+  [
+    "%N was released from the hospital %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnesssed %N released from the",
+    "",
+    ""
+  ],
+  [
+    "hospital %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was released from the hospital %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnesssed %N released from the",
+    "",
+    ""
+  ],
+  [
+    "hospital %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Hospital Release",
+    "",
+    ""
+  ],
+  [
+    "%N was released from the hospital %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnesssed %N released from the",
+    "",
+    ""
+  ],
+  [
+    "hospital %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was released from the hospital %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnesssed %N released from the",
+    "",
+    ""
+  ],
+  [
+    "hospital %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400412",
+    "HREL Sentence2",
+    ""
+  ],
+  [
+    "400413",
+    "HREL sentence3",
+    ""
+  ],
+  [
+    "400414",
+    "HREL sentence4",
+    ""
+  ],
+  [
+    "400415",
+    "HREL sentence5",
+    ""
+  ],
+  [
+    "400416",
+    "HREL sentence6",
+    ""
+  ],
+  [
+    "400420",
+    "IDA Standard Event",
+    ""
+  ],
+  [
+    "400421",
+    "IDA Sentence1",
+    ""
+  ],
+  [
+    "Identification Tag A",
+    "",
+    ""
+  ],
+  [
+    "%N has an Identification Number %D p{of}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has an",
+    "",
+    ""
+  ],
+  [
+    "Identification Number %D p{of} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N has an Identification Number %D p{of}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has an",
+    "",
+    ""
+  ],
+  [
+    "Identification Number %D p{of} %P.",
+    "",
+    ""
+  ],
+  [
+    "Identification Tag A",
+    "",
+    ""
+  ],
+  [
+    "%N has an Identification Number %D p{of}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has an",
+    "",
+    ""
+  ],
+  [
+    "Identification Number %D p{of} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N has an Identification Number %D p{of}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has an",
+    "",
+    ""
+  ],
+  [
+    "Identification Number %D p{of} %P.",
+    "",
+    ""
+  ],
+  [
+    "400422",
+    "IDA Sentence2",
+    ""
+  ],
+  [
+    "400423",
+    "IDA sentence3",
+    ""
+  ],
+  [
+    "400424",
+    "IDA sentence4",
+    ""
+  ],
+  [
+    "400425",
+    "IDA sentence5",
+    ""
+  ],
+  [
+    "400426",
+    "IDA sentence6",
+    ""
+  ],
+  [
+    "400430",
+    "IMMI Standard Event",
+    ""
+  ],
+  [
+    "400431",
+    "IMMI Sentence1",
+    ""
+  ],
+  [
+    "400432",
+    "IMMI Sentence2",
+    ""
+  ],
+  [
+    "%N immigrated %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the immigration of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N immigrated %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the immigration of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{and} %S immigrated %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a immigré %D p{de} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the immigration of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a immigré %D p{de} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the immigration of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{and} %S immigrated %D p{from}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the immigration of %N s",
+    "",
+    ""
+  ],
+  [
+    "{and} %S %D p{from} %P.",
+    "",
+    ""
+  ],
+  [
+    "Immunization",
+    "",
+    ""
+  ],
+  [
+    "%N recieved immunizations %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N recieved",
+    "",
+    ""
+  ],
+  [
+    "immunizations %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N recieved immunizations %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N recieved",
+    "",
+    ""
+  ],
+  [
+    "immunizations %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400433",
+    "IMMI sentence3",
+    ""
+  ],
+  [
+    "400434",
+    "IMMI sentence4",
+    ""
+  ],
+  [
+    "400435",
+    "IMMI sentence5",
+    ""
+  ],
+  [
+    "400436",
+    "IMMI sentence6",
+    ""
+  ],
+  [
+    "%W witnessed the immigration of %N s",
+    "",
+    ""
+  ],
+  [
+    "{and} %S %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "Immunization",
+    "",
+    ""
+  ],
+  [
+    "%N recieved immunizations %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N recieved",
+    "",
+    ""
+  ],
+  [
+    "immunizations %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N recieved immunizations %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N recieved",
+    "",
+    ""
+  ],
+  [
+    "immunizations %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400440",
+    "IMMU Standard Event",
+    ""
+  ],
+  [
+    "400441",
+    "IMMU Sentence1",
+    ""
+  ],
+  [
+    "400442",
+    "IMMU Sentence2",
+    ""
+  ],
+  [
+    "400443",
+    "IMMU sentence3",
+    ""
+  ],
+  [
+    "400444",
+    "IMMU sentence4",
+    ""
+  ],
+  [
+    "400445",
+    "IMMU sentence5",
+    ""
+  ],
+  [
+    "400446",
+    "IMMU sentence6",
+    ""
+  ],
+  [
+    "400450",
+    "LIVD Standard Event",
+    ""
+  ],
+  [
+    "400451",
+    "LIVD Sentence1",
+    ""
+  ],
+  [
+    "400452",
+    "LIVD Sentence2",
+    ""
+  ],
+  [
+    "Lived",
+    "",
+    ""
+  ],
+  [
+    "%N lived %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%w witnessed that %N lived %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Habitait",
+    "",
+    ""
+  ],
+  [
+    "%N habitait %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%w a été témoin que %N habitait %D p{à}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N habitait %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%w a été témoin que %N habitait %D p{à}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{et} %S habitaient %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%w a été témoin que %N et %S habitaient",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "Concubinage",
+    "",
+    ""
+  ],
+  [
+    "400453",
+    "LIVD sentence3",
+    ""
+  ],
+  [
+    "400454",
+    "LIVD sentence4",
+    ""
+  ],
+  [
+    "%N lived %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%w witnessed that %N lived %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400455",
+    "LIVD sentence5",
+    ""
+  ],
+  [
+    "400456",
+    "LIVD sentence6",
+    ""
+  ],
+  [
+    "%N s{and} %S lived %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%w witnessed that %N s{and} %S lived",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Lived Together (unmarried)",
+    "",
+    ""
+  ],
+  [
+    "400460",
+    "LTOG Standard Event",
+    ""
+  ],
+  [
+    "400461",
+    "LTOG Sentence1",
+    ""
+  ],
+  [
+    "400462",
+    "LTOG Sentence2",
+    ""
+  ],
+  [
+    "400463",
+    "LTOG sentence3",
+    ""
+  ],
+  [
+    "400464",
+    "LTOG sentence4",
+    ""
+  ],
+  [
+    "400465",
+    "LTOG sentence5",
+    ""
+  ],
+  [
+    "%N et %S vivaient en concubinage %D p",
+    "",
+    ""
+  ],
+  [
+    "{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N and %S lived",
+    "",
+    ""
+  ],
+  [
+    "together %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Mariage",
+    "",
+    ""
+  ],
+  [
+    "400466",
+    "LTOG sentence6",
+    ""
+  ],
+  [
+    "%W witnessed that %N and %S lived",
+    "",
+    ""
+  ],
+  [
+    "together %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Marriage",
+    "",
+    ""
+  ],
+  [
+    "400470",
+    "MARR Standard Event",
+    ""
+  ],
+  [
+    "400471",
+    "MARR Sentence1",
+    ""
+  ],
+  [
+    "400472",
+    "MARR Sentence2",
+    ""
+  ],
+  [
+    "400473",
+    "MARR sentence3",
+    ""
+  ],
+  [
+    "400474",
+    "MARR sentence4",
+    ""
+  ],
+  [
+    "400475",
+    "MARR sentence5",
+    ""
+  ],
+  [
+    "%N and %S were married %D p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N and %S get married",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Marriage Bann",
+    "",
+    ""
+  ],
+  [
+    "%N et %S se sont mariés %D p{à} %P m",
+    "",
+    ""
+  ],
+  [
+    "{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin du mariage de %N et",
+    "",
+    ""
+  ],
+  [
+    "%S, %D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "Marriage Bann",
+    "",
+    ""
+  ],
+  [
+    "400476",
+    "MARR sentence6",
+    ""
+  ],
+  [
+    "400480",
+    "MARB Standard Event",
+    ""
+  ],
+  [
+    "400481",
+    "MARB Sentence1",
+    ""
+  ],
+  [
+    "400482",
+    "MARB Sentence2",
+    ""
+  ],
+  [
+    "400483",
+    "MARB sentence3",
+    ""
+  ],
+  [
+    "400484",
+    "MARB sentence4",
+    ""
+  ],
+  [
+    "400485",
+    "MARB sentence5",
+    ""
+  ],
+  [
+    "%N and %S had their marriage bann %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N and %S had their",
+    "",
+    ""
+  ],
+  [
+    "marriage bann %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Marriage Contract",
+    "",
+    ""
+  ],
+  [
+    "Les bans du mariage de %N et %S ont été",
+    "",
+    ""
+  ],
+  [
+    "publiés %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N and %S had their",
+    "",
+    ""
+  ],
+  [
+    "marriage bann %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Contrat de mariage",
+    "",
+    ""
+  ],
+  [
+    "400486",
+    "MARB sentence6",
+    ""
+  ],
+  [
+    "400490",
+    "MARC Standard Event",
+    ""
+  ],
+  [
+    "400491",
+    "MARC Sentence1",
+    ""
+  ],
+  [
+    "400492",
+    "MARC Sentence2",
+    ""
+  ],
+  [
+    "400493",
+    "MARC sentence3",
+    ""
+  ],
+  [
+    "400494",
+    "MARC sentence4",
+    ""
+  ],
+  [
+    "400495",
+    "MARC sentence5",
+    ""
+  ],
+  [
+    "%N and %S entered into a marriage",
+    "",
+    ""
+  ],
+  [
+    "contract %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N and %S entered",
+    "",
+    ""
+  ],
+  [
+    "into a marriage contract %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Marriage Settlement",
+    "",
+    ""
+  ],
+  [
+    "%N et %S ont conclu un contrat de",
+    "",
+    ""
+  ],
+  [
+    "mariage %D p{à} %P m{devant} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin du contrat de mariage",
+    "",
+    ""
+  ],
+  [
+    "conclu entre %N et %S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Marriage Settlement",
+    "",
+    ""
+  ],
+  [
+    "400496",
+    "MARC sentence6",
+    ""
+  ],
+  [
+    "400500",
+    "MARS Standard Event",
+    ""
+  ],
+  [
+    "400501",
+    "MARS Sentence1",
+    ""
+  ],
+  [
+    "400502",
+    "MARS Sentence2",
+    ""
+  ],
+  [
+    "400503",
+    "MARS sentence3",
+    ""
+  ],
+  [
+    "400504",
+    "MARS sentence4",
+    ""
+  ],
+  [
+    "400505",
+    "MARS sentence5",
+    ""
+  ],
+  [
+    "%N and %S had a marriage settlement",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the marriage settlement of",
+    "",
+    ""
+  ],
+  [
+    "%N and %S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Medical Condition",
+    "",
+    ""
+  ],
+  [
+    "%N had a medical condition %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{of} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N had a medical",
+    "",
+    ""
+  ],
+  [
+    "condition %D p{at} %P m{of} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N had a medical condition %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{of} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N had a medical",
+    "",
+    ""
+  ],
+  [
+    "condition %D p{at} %P m{of} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N and %S had a marriage settlement",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the marriage settlement of",
+    "",
+    ""
+  ],
+  [
+    "%N and %S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Medical Condition",
+    "",
+    ""
+  ],
+  [
+    "%N had a medical condition %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{of} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N had a medical",
+    "",
+    ""
+  ],
+  [
+    "condition %D p{at} %P m{of} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N had a medical condition %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{of} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N had a medical",
+    "",
+    ""
+  ],
+  [
+    "condition %D p{at} %P m{of} %M.",
+    "",
+    ""
+  ],
+  [
+    "400506",
+    "MARS sentence6",
+    ""
+  ],
+  [
+    "400510",
+    "MEDI Standard Event",
+    ""
+  ],
+  [
+    "400511",
+    "MEDI Sentence1",
+    ""
+  ],
+  [
+    "400512",
+    "MEDI Sentence2",
+    ""
+  ],
+  [
+    "400513",
+    "MEDI sentence3",
+    ""
+  ],
+  [
+    "400514",
+    "MEDI sentence4",
+    ""
+  ],
+  [
+    "400515",
+    "MEDI sentence5",
+    ""
+  ],
+  [
+    "400516",
+    "MEDI sentence6",
+    ""
+  ],
+  [
+    "400520",
+    "MILI Standard Event",
+    ""
+  ],
+  [
+    "400521",
+    "MILI Sentence1",
+    ""
+  ],
+  [
+    "400522",
+    "MILI Sentence2",
+    ""
+  ],
+  [
+    "Military",
+    "",
+    ""
+  ],
+  [
+    "%N was in the %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N was in the %M",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was in the %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N was in the %M",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Military",
+    "",
+    ""
+  ],
+  [
+    "%N was in the %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N was in the %M",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was in the %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N was in the %M",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400523",
+    "MILI sentence3",
+    ""
+  ],
+  [
+    "400524",
+    "MILI sentence4",
+    ""
+  ],
+  [
+    "400525",
+    "MILI sentence5",
+    ""
+  ],
+  [
+    "400526",
+    "MILI sentence6",
+    ""
+  ],
+  [
+    "400530",
+    "MSRD Standard Event",
+    ""
+  ],
+  [
+    "400531",
+    "MSRD Sentence1",
+    ""
+  ],
+  [
+    "Military Service Discharge",
+    "",
+    ""
+  ],
+  [
+    "%N was discharged from the %M %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "Military Service Discharge",
+    "",
+    ""
+  ],
+  [
+    "%N was discharged from the %M %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "400532",
+    "MSRD Sentence2",
+    ""
+  ],
+  [
+    "%W witnessed %N discharged from the",
+    "",
+    ""
+  ],
+  [
+    "%M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was discharged from the %M %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N discharged from the",
+    "",
+    ""
+  ],
+  [
+    "%M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N discharged from the",
+    "",
+    ""
+  ],
+  [
+    "%M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was discharged from the %M %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N discharged from the",
+    "",
+    ""
+  ],
+  [
+    "%M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400533",
+    "MSRD sentence3",
+    ""
+  ],
+  [
+    "400534",
+    "MSRD sentence4",
+    ""
+  ],
+  [
+    "400535",
+    "MSRD sentence5",
+    ""
+  ],
+  [
+    "400536",
+    "MSRD sentence6",
+    ""
+  ],
+  [
+    "400540",
+    "MSRV Standard Event",
+    ""
+  ],
+  [
+    "400541",
+    "MSRV Sentence1",
+    ""
+  ],
+  [
+    "400542",
+    "MSRV Sentence2",
+    ""
+  ],
+  [
+    "Military Service Entered",
+    "",
+    ""
+  ],
+  [
+    "%N entered the %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N enter the %M %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N entered the %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N enter the %M %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "Military Service Entered",
+    "",
+    ""
+  ],
+  [
+    "%N entered the %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N enter the %M %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N entered the %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N enter the %M %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "400543",
+    "MSRV sentence3",
+    ""
+  ],
+  [
+    "400544",
+    "MSRV sentence4",
+    ""
+  ],
+  [
+    "400545",
+    "MSRV sentence5",
+    ""
+  ],
+  [
+    "400546",
+    "MSRV sentence6",
+    ""
+  ],
+  [
+    "400550",
+    "MISS Standard Event",
+    ""
+  ],
+  [
+    "400551",
+    "MISS Sentence1",
+    ""
+  ],
+  [
+    "400552",
+    "MISS Sentence2",
+    ""
+  ],
+  [
+    "Mission",
+    "",
+    ""
+  ],
+  [
+    "%N went on a mission %D p{to the} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N go on a mission %D p",
+    "",
+    ""
+  ],
+  [
+    "{to the} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N went on a mission %D p{to the} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N go on a mission %D p",
+    "",
+    ""
+  ],
+  [
+    "{to the} %P.",
+    "",
+    ""
+  ],
+  [
+    "Mission",
+    "",
+    ""
+  ],
+  [
+    "%N went on a mission %D p{to the} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N go on a mission %D p",
+    "",
+    ""
+  ],
+  [
+    "{to the} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N went on a mission %D p{to the} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N go on a mission %D p",
+    "",
+    ""
+  ],
+  [
+    "{to the} %P.",
+    "",
+    ""
+  ],
+  [
+    "400553",
+    "MISS sentence3",
+    ""
+  ],
+  [
+    "400554",
+    "MISS sentence4",
+    ""
+  ],
+  [
+    "400555",
+    "MISS sentence5",
+    ""
+  ],
+  [
+    "400556",
+    "MISS sentence6",
+    ""
+  ],
+  [
+    "400560",
+    "MOVE Standard Event",
+    ""
+  ],
+  [
+    "400561",
+    "MOVE Sentence1",
+    ""
+  ],
+  [
+    "400562",
+    "MOVE Sentence2",
+    ""
+  ],
+  [
+    "Moved",
+    "",
+    ""
+  ],
+  [
+    "%N moved %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N moved %D p{to}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N moved %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N moved %D p{to}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{and} %S moved %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N s{and} %S moved",
+    "",
+    ""
+  ],
+  [
+    "%D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "Name Change (Legal or Official)",
+    "",
+    ""
+  ],
+  [
+    "%N had his name changed %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{to} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the name change of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{to} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N had her name changed %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{to} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the name change of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{to} %M.",
+    "",
+    ""
+  ],
+  [
+    "Déménagement",
+    "",
+    ""
+  ],
+  [
+    "%N a déménagé %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin du déménagement de",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{vers} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a déménagé %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin du déménagement de",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{vers} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{et} %S ont déménagé %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin du déménagement de",
+    "",
+    ""
+  ],
+  [
+    "%N et %S %D p{vers} %P.",
+    "",
+    ""
+  ],
+  [
+    "Name Change (Legal or Official)",
+    "",
+    ""
+  ],
+  [
+    "%N had his name changed %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{to} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N had her name changed %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{to} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the name change of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{to} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the name change of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{to} %M.",
+    "",
+    ""
+  ],
+  [
+    "400563",
+    "MOVE sentence3",
+    ""
+  ],
+  [
+    "400564",
+    "MOVE sentence4",
+    ""
+  ],
+  [
+    "400565",
+    "MOVE sentence5",
+    ""
+  ],
+  [
+    "400566",
+    "MOVE sentence6",
+    ""
+  ],
+  [
+    "400570",
+    "NMCH Standard Event",
+    ""
+  ],
+  [
+    "400571",
+    "NMCH Sentence1",
+    ""
+  ],
+  [
+    "400572",
+    "NMCH Sentence2",
+    ""
+  ],
+  [
+    "400573",
+    "NMCH sentence3",
+    ""
+  ],
+  [
+    "400574",
+    "NMCH sentence4",
+    ""
+  ],
+  [
+    "400575",
+    "NMCH sentence5",
+    ""
+  ],
+  [
+    "400576",
+    "NMCH sentence6",
+    ""
+  ],
+  [
+    "400580",
+    "NATI Standard Event",
+    ""
+  ],
+  [
+    "400581",
+    "NATI Sentence1",
+    ""
+  ],
+  [
+    "Nationality",
+    "",
+    ""
+  ],
+  [
+    "%N had a nationality of %M p{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "Nationality",
+    "",
+    ""
+  ],
+  [
+    "%N était de nationalité %M p{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400582",
+    "NATI Sentence2",
+    ""
+  ],
+  [
+    "%W witnessed that %N had a nationality",
+    "",
+    ""
+  ],
+  [
+    "of %M p{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N had a nationality of %M p{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N had a nationality",
+    "",
+    ""
+  ],
+  [
+    "of %M p{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N had a nationality",
+    "",
+    ""
+  ],
+  [
+    "of %M p{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N était de nationalité %M p{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N had a nationality",
+    "",
+    ""
+  ],
+  [
+    "of %M p{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400583",
+    "NATI sentence3",
+    ""
+  ],
+  [
+    "400584",
+    "NATI sentence4",
+    ""
+  ],
+  [
+    "400585",
+    "NATI sentence5",
+    ""
+  ],
+  [
+    "400586",
+    "NATI sentence6",
+    ""
+  ],
+  [
+    "400590",
+    "NATU Standard Event",
+    ""
+  ],
+  [
+    "400591",
+    "NATU Sentence1",
+    ""
+  ],
+  [
+    "400592",
+    "NATU Sentence2",
+    ""
+  ],
+  [
+    "Naturalization",
+    "",
+    ""
+  ],
+  [
+    "%N was naturalized %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the naturalization of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was naturalized %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the naturalization of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Naturalization",
+    "",
+    ""
+  ],
+  [
+    "%N a été naturalisé %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the naturalization of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a été naturalisée %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the naturalization of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400593",
+    "NATU sentence3",
+    ""
+  ],
+  [
+    "400594",
+    "NATU sentence4",
+    ""
+  ],
+  [
+    "400595",
+    "NATU sentence5",
+    ""
+  ],
+  [
+    "400596",
+    "NATU sentence6",
+    ""
+  ],
+  [
+    "400600",
+    "NOTM Standard Event",
+    ""
+  ],
+  [
+    "400601",
+    "NOTM Sentence1",
+    ""
+  ],
+  [
+    "400602",
+    "NOTM Sentence2",
+    ""
+  ],
+  [
+    "400603",
+    "NOTM sentence3",
+    ""
+  ],
+  [
+    "400604",
+    "NOTM sentence4",
+    ""
+  ],
+  [
+    "400605",
+    "NOTM sentence5",
+    ""
+  ],
+  [
+    "%N and %S were not married %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N and %S were not",
+    "",
+    ""
+  ],
+  [
+    "married %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Nursery Record",
+    "",
+    ""
+  ],
+  [
+    "%N had a nursery record %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's nursery record %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N had a nursery record %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's nursery record %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N et %S n'étaient pas marié %D p{à}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N and %S were not",
+    "",
+    ""
+  ],
+  [
+    "married %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Nursery Record",
+    "",
+    ""
+  ],
+  [
+    "%N had a nursery record %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's nursery record %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N had a nursery record %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's nursery record %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400606",
+    "NOTM sentence6",
+    ""
+  ],
+  [
+    "400610",
+    "NURS Standard Event",
+    ""
+  ],
+  [
+    "400611",
+    "NURS Sentence1",
+    ""
+  ],
+  [
+    "400612",
+    "NURS Sentence2",
+    ""
+  ],
+  [
+    "400613",
+    "NURS sentence3",
+    ""
+  ],
+  [
+    "400614",
+    "NURS sentence4",
+    ""
+  ],
+  [
+    "400615",
+    "NURS sentence5",
+    ""
+  ],
+  [
+    "400616",
+    "NURS sentence6",
+    ""
+  ],
+  [
+    "400620",
+    "OCCU Standard Event",
+    ""
+  ],
+  [
+    "400621",
+    "OCCU Sentence1",
+    ""
+  ],
+  [
+    "400622",
+    "OCCU Sentence2",
+    ""
+  ],
+  [
+    "Occupation",
+    "",
+    ""
+  ],
+  [
+    "%N's occupation was %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's occupation of %M",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N's occupation was %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's occupation of %M",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Profession",
+    "",
+    ""
+  ],
+  [
+    "%N était %M p{à} %P %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's occupation of %M",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N était %M p{à} %P %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's occupation of %M",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400623",
+    "OCCU sentence3",
+    ""
+  ],
+  [
+    "400624",
+    "OCCU sentence4",
+    ""
+  ],
+  [
+    "400625",
+    "OCCU sentence5",
+    ""
+  ],
+  [
+    "400626",
+    "OCCU sentence6",
+    ""
+  ],
+  [
+    "400630",
+    "ODEA Standard Event",
+    ""
+  ],
+  [
+    "400631",
+    "ODEA Sentence1",
+    ""
+  ],
+  [
+    "Ordained Deacon (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained a Deacon in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N ordained a Deacon in",
+    "",
+    ""
+  ],
+  [
+    "the LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Ordained Deacon (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained a Deacon in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N ordained a Deacon in",
+    "",
+    ""
+  ],
+  [
+    "the LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400632",
+    "ODEA Sentence2",
+    ""
+  ],
+  [
+    "400633",
+    "ODEA sentence3",
+    ""
+  ],
+  [
+    "400634",
+    "ODEA sentence4",
+    ""
+  ],
+  [
+    "400635",
+    "ODEA sentence5",
+    ""
+  ],
+  [
+    "400636",
+    "ODEA sentence6",
+    ""
+  ],
+  [
+    "400640",
+    "OTEA Standard Event",
+    ""
+  ],
+  [
+    "400641",
+    "OTEA Sentence1",
+    ""
+  ],
+  [
+    "Ordained Teacher (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained a Teacher in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N being ordained a",
+    "",
+    ""
+  ],
+  [
+    "Teacher in the LDS Church %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Ordained Teacher (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained a Teacher in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N being ordained a",
+    "",
+    ""
+  ],
+  [
+    "Teacher in the LDS Church %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400642",
+    "OTEA Sentence2",
+    ""
+  ],
+  [
+    "400643",
+    "OTEA sentence3",
+    ""
+  ],
+  [
+    "400644",
+    "OTEA sentence4",
+    ""
+  ],
+  [
+    "400645",
+    "OTEA sentence5",
+    ""
+  ],
+  [
+    "400646",
+    "OTEA sentence6",
+    ""
+  ],
+  [
+    "400650",
+    "OPRI Standard Event",
+    ""
+  ],
+  [
+    "400651",
+    "OPRI Sentence1",
+    ""
+  ],
+  [
+    "Ordained Priest (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained a Priest in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N ordained a Priest in",
+    "",
+    ""
+  ],
+  [
+    "the LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Ordained Priest (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained a Priest in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N ordained a Priest in",
+    "",
+    ""
+  ],
+  [
+    "the LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400652",
+    "OPRI Sentence2",
+    ""
+  ],
+  [
+    "400653",
+    "OPRI sentence3",
+    ""
+  ],
+  [
+    "400654",
+    "OPRI sentence4",
+    ""
+  ],
+  [
+    "400655",
+    "OPRI sentence5",
+    ""
+  ],
+  [
+    "400656",
+    "OPRI sentence6",
+    ""
+  ],
+  [
+    "400660",
+    "OELD Standard Event",
+    ""
+  ],
+  [
+    "400661",
+    "OELD Sentence1",
+    ""
+  ],
+  [
+    "Ordained Elder (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained an Elder in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N ordained an Elder in",
+    "",
+    ""
+  ],
+  [
+    "the LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Ordained Elder (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained an Elder in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N ordained an Elder in",
+    "",
+    ""
+  ],
+  [
+    "the LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400662",
+    "OELD Sentence2",
+    ""
+  ],
+  [
+    "400663",
+    "OELD sentence3",
+    ""
+  ],
+  [
+    "400664",
+    "OELD sentence4",
+    ""
+  ],
+  [
+    "400665",
+    "OELD sentence5",
+    ""
+  ],
+  [
+    "400666",
+    "OELD sentence6",
+    ""
+  ],
+  [
+    "400670",
+    "OSEV Standard Event",
+    ""
+  ],
+  [
+    "400671",
+    "OSEV Sentence1",
+    ""
+  ],
+  [
+    "Ordained Seventy (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained a Seventy in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N ordained a Seventy in",
+    "",
+    ""
+  ],
+  [
+    "the LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Ordained Seventy (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained a Seventy in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N ordained a Seventy in",
+    "",
+    ""
+  ],
+  [
+    "the LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400672",
+    "OSEV Sentence2",
+    ""
+  ],
+  [
+    "400673",
+    "OSEV sentence3",
+    ""
+  ],
+  [
+    "400674",
+    "OSEV sentence4",
+    ""
+  ],
+  [
+    "400675",
+    "OSEV sentence5",
+    ""
+  ],
+  [
+    "400676",
+    "OSEV sentence6",
+    ""
+  ],
+  [
+    "400680",
+    "OHPR Standard Event",
+    ""
+  ],
+  [
+    "400681",
+    "OHPR Sentence1",
+    ""
+  ],
+  [
+    "Ordained High Priest (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained a High Priest in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N ordained a High Priest",
+    "",
+    ""
+  ],
+  [
+    "in the LDS Church %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "Ordained High Priest (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained a High Priest in the LDS",
+    "",
+    ""
+  ],
+  [
+    "Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N ordained a High Priest",
+    "",
+    ""
+  ],
+  [
+    "in the LDS Church %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "400682",
+    "OHPR Sentence2",
+    ""
+  ],
+  [
+    "400683",
+    "OHPR sentence3",
+    ""
+  ],
+  [
+    "400684",
+    "OHPR sentence4",
+    ""
+  ],
+  [
+    "400685",
+    "OHPR sentence5",
+    ""
+  ],
+  [
+    "400686",
+    "OHPR sentence6",
+    ""
+  ],
+  [
+    "400690",
+    "ORDN Standard Event",
+    ""
+  ],
+  [
+    "400691",
+    "ORDN Sentence1",
+    ""
+  ],
+  [
+    "Ordination",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Ordination",
+    "",
+    ""
+  ],
+  [
+    "%N a été ordonné %D p{à} %P m{par}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'ordination de %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N a été ordonnée %D p{à} %P m{par}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'ordination de %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "400692",
+    "ORDN Sentence2",
+    ""
+  ],
+  [
+    "%W witnessed the ordination of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400693",
+    "ORDN sentence3",
+    ""
+  ],
+  [
+    "400694",
+    "ORDN sentence4",
+    ""
+  ],
+  [
+    "%W witnessed the ordination of %N %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400695",
+    "ORDN sentence5",
+    ""
+  ],
+  [
+    "400696",
+    "ORDN sentence6",
+    ""
+  ],
+  [
+    "400700",
+    "ORDL Standard Event",
+    ""
+  ],
+  [
+    "400701",
+    "ORDL Sentence1",
+    ""
+  ],
+  [
+    "Ordination (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained in the LDS Church %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the ordination of %N in the",
+    "",
+    ""
+  ],
+  [
+    "LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Ordination (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was ordained in the LDS Church %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the ordination of %N in the",
+    "",
+    ""
+  ],
+  [
+    "LDS Church %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400702",
+    "ORDL Sentence2",
+    ""
+  ],
+  [
+    "400703",
+    "ORDL sentence3",
+    ""
+  ],
+  [
+    "400704",
+    "ORDL sentence4",
+    ""
+  ],
+  [
+    "400705",
+    "ORDL sentence5",
+    ""
+  ],
+  [
+    "400706",
+    "ORDL sentence6",
+    ""
+  ],
+  [
+    "400710",
+    "RFN Standard Event",
+    ""
+  ],
+  [
+    "400711",
+    "RFN Sentence1",
+    ""
+  ],
+  [
+    "Permanent Record File Number",
+    "",
+    ""
+  ],
+  [
+    "%N has a permanent record file number",
+    "",
+    ""
+  ],
+  [
+    "m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has a permanent",
+    "",
+    ""
+  ],
+  [
+    "record file number m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N has a permanent record file number",
+    "",
+    ""
+  ],
+  [
+    "m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has a permanent",
+    "",
+    ""
+  ],
+  [
+    "record file number m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "Permanent Record File Number",
+    "",
+    ""
+  ],
+  [
+    "%N has a permanent record file number",
+    "",
+    ""
+  ],
+  [
+    "m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has a permanent",
+    "",
+    ""
+  ],
+  [
+    "record file number m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N has a permanent record file number",
+    "",
+    ""
+  ],
+  [
+    "m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has a permanent",
+    "",
+    ""
+  ],
+  [
+    "record file number m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400712",
+    "RFN Sentence2",
+    ""
+  ],
+  [
+    "400713",
+    "RFN sentence3",
+    ""
+  ],
+  [
+    "400714",
+    "RFN sentence4",
+    ""
+  ],
+  [
+    "400715",
+    "RFN sentence5",
+    ""
+  ],
+  [
+    "400716",
+    "RFN sentence6",
+    ""
+  ],
+  [
+    "400720",
+    "PROB Standard Event",
+    ""
+  ],
+  [
+    "400721",
+    "PROB Sentence1",
+    ""
+  ],
+  [
+    "Probation of Will",
+    "",
+    ""
+  ],
+  [
+    "%N had a will that was probated %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the will probation of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N had a will that was probated %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the will probation of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Probation of Will",
+    "",
+    ""
+  ],
+  [
+    "%N had a will that was probated %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the will probation of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N had a will that was probated %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the will probation of %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400722",
+    "PROB Sentence2",
+    ""
+  ],
+  [
+    "400723",
+    "PROB sentence3",
+    ""
+  ],
+  [
+    "400724",
+    "PROB sentence4",
+    ""
+  ],
+  [
+    "400725",
+    "PROB sentence5",
+    ""
+  ],
+  [
+    "400726",
+    "PROB sentence6",
+    ""
+  ],
+  [
+    "400730",
+    "PROP Standard Event",
+    ""
+  ],
+  [
+    "400731",
+    "PROP Sentence1",
+    ""
+  ],
+  [
+    "400732",
+    "PROP Sentence2",
+    ""
+  ],
+  [
+    "Property",
+    "",
+    ""
+  ],
+  [
+    "%N owned property %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the property ownership of",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Propriété",
+    "",
+    ""
+  ],
+  [
+    "%N était propriétaire %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the property ownership of",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400733",
+    "PROP sentence3",
+    ""
+  ],
+  [
+    "400734",
+    "PROP sentence4",
+    ""
+  ],
+  [
+    "%N owned property %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the property ownership of",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N était propriétaire %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the property ownership of",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400735",
+    "PROP sentence5",
+    ""
+  ],
+  [
+    "400736",
+    "PROP sentence6",
+    ""
+  ],
+  [
+    "400740",
+    "PURC Standard Event",
+    ""
+  ],
+  [
+    "400741",
+    "PURC Sentence1",
+    ""
+  ],
+  [
+    "400742",
+    "PURC Sentence2",
+    ""
+  ],
+  [
+    "Purchased",
+    "",
+    ""
+  ],
+  [
+    "%N purchased %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N purchase %M %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N purchased %M %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N purchase %M %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Achat",
+    "",
+    ""
+  ],
+  [
+    "%N a acheté %M %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N purchase %M %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a acheté %M %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N purchase %M %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400743",
+    "PURC sentence3",
+    ""
+  ],
+  [
+    "400744",
+    "PURC sentence4",
+    ""
+  ],
+  [
+    "400745",
+    "PURC sentence5",
+    ""
+  ],
+  [
+    "400746",
+    "PURC sentence6",
+    ""
+  ],
+  [
+    "400750",
+    "RELI Standard Event",
+    ""
+  ],
+  [
+    "400751",
+    "RELI Sentence1",
+    ""
+  ],
+  [
+    "Religion",
+    "",
+    ""
+  ],
+  [
+    "%N was a member of %M p{at} %P d",
+    "",
+    ""
+  ],
+  [
+    "{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N was a member of",
+    "",
+    ""
+  ],
+  [
+    "%M p{at} %P d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N was a member of %M p{at} %P d",
+    "",
+    ""
+  ],
+  [
+    "{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N was a member of",
+    "",
+    ""
+  ],
+  [
+    "%M p{at} %P d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "Religion",
+    "",
+    ""
+  ],
+  [
+    "%N était de religion %M p{à} %P m{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400752",
+    "RELI Sentence2",
+    ""
+  ],
+  [
+    "%W a été témoin de l'appartenance de",
+    "",
+    ""
+  ],
+  [
+    "%N à %M p{at} %P m{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N was a member of %M p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'appartenance de",
+    "",
+    ""
+  ],
+  [
+    "%N à %M p{at} %P m{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400753",
+    "RELI sentence3",
+    ""
+  ],
+  [
+    "400754",
+    "RELI sentence4",
+    ""
+  ],
+  [
+    "400755",
+    "RELI sentence5",
+    ""
+  ],
+  [
+    "400756",
+    "RELI sentence6",
+    ""
+  ],
+  [
+    "400760",
+    "RESE Standard Event",
+    ""
+  ],
+  [
+    "400761",
+    "RESE Sentence1",
+    ""
+  ],
+  [
+    "400762",
+    "RESE Sentence2",
+    ""
+  ],
+  [
+    "400763",
+    "RESE sentence3",
+    ""
+  ],
+  [
+    "400764",
+    "RESE sentence4",
+    ""
+  ],
+  [
+    "400765",
+    "RESE sentence5",
+    ""
+  ],
+  [
+    "400766",
+    "RESE sentence6",
+    ""
+  ],
+  [
+    "",
+    "",
+    ""
+  ],
+  [
+    "%N and %S were resealed %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N and %S resealed %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Residence",
+    "",
+    ""
+  ],
+  [
+    "%N residait %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été temoin que %N résidait %D p{à}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N résidait %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin que %N résidait %D p{à}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{et} %S résidaient %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin que %N s{et} %S",
+    "",
+    ""
+  ],
+  [
+    "résidaient %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "Retraite",
+    "",
+    ""
+  ],
+  [
+    "%N est parti en retraite %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin du départ en retraite de",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N est partie en retraite %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N and %S were resealed %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N and %S resealed %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Residence",
+    "",
+    ""
+  ],
+  [
+    "%N resided %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N resided %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N resided %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N resided %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{and} %S resided %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N s{and} %S resided",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Retirement",
+    "",
+    ""
+  ],
+  [
+    "%N retired %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the retirement of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N retired %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400770",
+    "RESI Standard Event",
+    ""
+  ],
+  [
+    "400771",
+    "RESI Sentence1",
+    ""
+  ],
+  [
+    "400772",
+    "RESI Sentence2",
+    ""
+  ],
+  [
+    "400773",
+    "RESI sentence3",
+    ""
+  ],
+  [
+    "400774",
+    "RESI sentence4",
+    ""
+  ],
+  [
+    "400775",
+    "RESI sentence5",
+    ""
+  ],
+  [
+    "400776",
+    "RESI sentence6",
+    ""
+  ],
+  [
+    "400780",
+    "RETI Standard Event",
+    ""
+  ],
+  [
+    "400781",
+    "RETI Sentence1",
+    ""
+  ],
+  [
+    "400782",
+    "RETI Sentence2",
+    ""
+  ],
+  [
+    "400783",
+    "RETI sentence3",
+    ""
+  ],
+  [
+    "400784",
+    "RETI sentence4",
+    ""
+  ],
+  [
+    "%W witnessed the retirement of %N %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin du départ en retraite de",
+    "",
+    ""
+  ],
+  [
+    "%N %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "400785",
+    "RETI sentence5",
+    ""
+  ],
+  [
+    "400786",
+    "RETI sentence6",
+    ""
+  ],
+  [
+    "400790",
+    "SCHL Standard Event",
+    ""
+  ],
+  [
+    "400791",
+    "SCHL Sentence1",
+    ""
+  ],
+  [
+    "400792",
+    "SCHL Sentence2",
+    ""
+  ],
+  [
+    "School Attendance",
+    "",
+    ""
+  ],
+  [
+    "%N attended school %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N attend school %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N attended school %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N attend school %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "Ecole",
+    "",
+    ""
+  ],
+  [
+    "%N est allé à l'école %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin que %N est allé à",
+    "",
+    ""
+  ],
+  [
+    "l'écolel %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N est allé à l'école %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N attend school %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "400793",
+    "SCHL sentence3",
+    ""
+  ],
+  [
+    "400794",
+    "SCHL sentence4",
+    ""
+  ],
+  [
+    "400795",
+    "SCHL sentence5",
+    ""
+  ],
+  [
+    "400796",
+    "SCHL sentence6",
+    ""
+  ],
+  [
+    "400800",
+    "SLGC Standard Event",
+    ""
+  ],
+  [
+    "400801",
+    "SLGC Sentence1",
+    ""
+  ],
+  [
+    "Sealed to Parents (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was sealed to his parents %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N get sealed to his",
+    "",
+    ""
+  ],
+  [
+    "parents %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was sealed to her parents %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N get sealed to her",
+    "",
+    ""
+  ],
+  [
+    "parents %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Sealed to Parents (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was sealed to his parents %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N get sealed to his",
+    "",
+    ""
+  ],
+  [
+    "parents %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was sealed to her parents %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N get sealed to her",
+    "",
+    ""
+  ],
+  [
+    "parents %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "400802",
+    "SLGC Sentence2",
+    ""
+  ],
+  [
+    "400803",
+    "SLGC sentence3",
+    ""
+  ],
+  [
+    "400804",
+    "SLGC sentence4",
+    ""
+  ],
+  [
+    "400805",
+    "SLGC sentence5",
+    ""
+  ],
+  [
+    "400806",
+    "SLGC sentence6",
+    ""
+  ],
+  [
+    "400810",
+    "SLGS Standard Event",
+    ""
+  ],
+  [
+    "400811",
+    "SLGS Sentence1",
+    ""
+  ],
+  [
+    "400812",
+    "SLGS Sentence2",
+    ""
+  ],
+  [
+    "400813",
+    "SLGS sentence3",
+    ""
+  ],
+  [
+    "400814",
+    "SLGS sentence4",
+    ""
+  ],
+  [
+    "400815",
+    "SLGS sentence5",
+    ""
+  ],
+  [
+    "%N and %S were sealed together %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N and %S sealed",
+    "",
+    ""
+  ],
+  [
+    "together %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Seperation (of Husband and Wife)",
+    "",
+    ""
+  ],
+  [
+    "%N and %S were sealed together %D p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N and %S sealed",
+    "",
+    ""
+  ],
+  [
+    "together %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Seperation (d'un couple marié)",
+    "",
+    ""
+  ],
+  [
+    "400816",
+    "SLGS sentence6",
+    ""
+  ],
+  [
+    "400820",
+    "SEPA Standard Event",
+    ""
+  ],
+  [
+    "400821",
+    "SEPA Sentence1",
+    ""
+  ],
+  [
+    "400822",
+    "SEPA Sentence2",
+    ""
+  ],
+  [
+    "400823",
+    "SEPA sentence3",
+    ""
+  ],
+  [
+    "400824",
+    "SEPA sentence4",
+    ""
+  ],
+  [
+    "400825",
+    "SEPA sentence5",
+    ""
+  ],
+  [
+    "400826",
+    "SEPA sentence6",
+    ""
+  ],
+  [
+    "",
+    "",
+    ""
+  ],
+  [
+    "%N et %S se sont séparés %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de la séparation de %N",
+    "",
+    ""
+  ],
+  [
+    "et %S %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "Social Security Number (CFT-Win)",
+    "",
+    ""
+  ],
+  [
+    "%N had a Social Security Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Social Security Number",
+    "",
+    ""
+  ],
+  [
+    "of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N had a Social Security Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N and %S were seperated %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the seperation of %N and",
+    "",
+    ""
+  ],
+  [
+    "%S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Social Security Number (CFT-Win)",
+    "",
+    ""
+  ],
+  [
+    "%N had a Social Security Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Social Security Number",
+    "",
+    ""
+  ],
+  [
+    "of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N had a Social Security Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400830",
+    "SOCS Standard Event",
+    ""
+  ],
+  [
+    "400831",
+    "SOCS Sentence1",
+    ""
+  ],
+  [
+    "400832",
+    "SOCS Sentence2",
+    ""
+  ],
+  [
+    "400833",
+    "SOCS sentence3",
+    ""
+  ],
+  [
+    "400834",
+    "SOCS sentence4",
+    ""
+  ],
+  [
+    "%W witnessed the Social Security Number",
+    "",
+    ""
+  ],
+  [
+    "of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Social Security Number",
+    "",
+    ""
+  ],
+  [
+    "of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400835",
+    "SOCS sentence5",
+    ""
+  ],
+  [
+    "400836",
+    "SOCS sentence6",
+    ""
+  ],
+  [
+    "400840",
+    "SSN Standard Event",
+    ""
+  ],
+  [
+    "400841",
+    "SSN Sentence1",
+    ""
+  ],
+  [
+    "Social Security Number (GED Std)",
+    "",
+    ""
+  ],
+  [
+    "%N had a Social Security Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Social Security Number",
+    "",
+    ""
+  ],
+  [
+    "of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N had a Social Security Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Social Security Number",
+    "",
+    ""
+  ],
+  [
+    "of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "Social Security Number (GED Std)",
+    "",
+    ""
+  ],
+  [
+    "%N had a Social Security Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Social Security Number",
+    "",
+    ""
+  ],
+  [
+    "of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N had a Social Security Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the Social Security Number",
+    "",
+    ""
+  ],
+  [
+    "of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400842",
+    "SSN Sentence2",
+    ""
+  ],
+  [
+    "400843",
+    "SSN sentence3",
+    ""
+  ],
+  [
+    "400844",
+    "SSN sentence4",
+    ""
+  ],
+  [
+    "400845",
+    "SSN sentence5",
+    ""
+  ],
+  [
+    "400846",
+    "SSN sentence6",
+    ""
+  ],
+  [
+    "400850",
+    "TXPY Standard Event",
+    ""
+  ],
+  [
+    "400851",
+    "TXPY Sentence1",
+    ""
+  ],
+  [
+    "400852",
+    "TXPY Sentence2",
+    ""
+  ],
+  [
+    "Taxpayer",
+    "",
+    ""
+  ],
+  [
+    "%N paid taxes %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N pay taxes %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N paid taxes %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N pay taxes %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "Taxpayer",
+    "",
+    ""
+  ],
+  [
+    "%N paid taxes %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N pay taxes %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N paid taxes %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N pay taxes %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "400853",
+    "TXPY sentence3",
+    ""
+  ],
+  [
+    "400854",
+    "TXPY sentence4",
+    ""
+  ],
+  [
+    "400855",
+    "TXPY sentence5",
+    ""
+  ],
+  [
+    "400856",
+    "TXPY sentence6",
+    ""
+  ],
+  [
+    "400860",
+    "PHON Standard Event",
+    ""
+  ],
+  [
+    "400861",
+    "PHON Sentence1",
+    ""
+  ],
+  [
+    "Telephone Number",
+    "",
+    ""
+  ],
+  [
+    "%N had a telephone number m{of} %M p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the telephone number of",
+    "",
+    ""
+  ],
+  [
+    "%N m{of} %M p{at} %P d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N had a telephone number m{of} %M p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the telephone number of",
+    "",
+    ""
+  ],
+  [
+    "%N m{of} %M p{at} %P d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "Telephone Number",
+    "",
+    ""
+  ],
+  [
+    "%N had a telephone number m{of} %M p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P d{(%D)",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the telephone number of",
+    "",
+    ""
+  ],
+  [
+    "%N m{of} %M p{at} %P d{(%D)",
+    "",
+    ""
+  ],
+  [
+    "%N had a telephone number m{of} %M p",
+    "",
+    ""
+  ],
+  [
+    "{at} %P d{(%D)",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the telephone number of",
+    "",
+    ""
+  ],
+  [
+    "%N m{of} %M p{at} %P d{(%D)",
+    "",
+    ""
+  ],
+  [
+    "400862",
+    "PHON Sentence2",
+    ""
+  ],
+  [
+    "400863",
+    "PHON sentence3",
+    ""
+  ],
+  [
+    "400864",
+    "PHON sentence4",
+    ""
+  ],
+  [
+    "400865",
+    "PHON sentence5",
+    ""
+  ],
+  [
+    "400866",
+    "PHON sentence6",
+    ""
+  ],
+  [
+    "400870",
+    "TRIP Standard Event",
+    ""
+  ],
+  [
+    "400871",
+    "TRIP Sentence1",
+    ""
+  ],
+  [
+    "400872",
+    "TRIP Sentence2",
+    ""
+  ],
+  [
+    "400873",
+    "TRIP sentence3",
+    ""
+  ],
+  [
+    "400874",
+    "TRIP sentence4",
+    ""
+  ],
+  [
+    "400875",
+    "TRIP sentence5",
+    ""
+  ],
+  [
+    "400876",
+    "TRIP sentence6",
+    ""
+  ],
+  [
+    "400880",
+    "REFN Standard Event",
+    ""
+  ],
+  [
+    "400881",
+    "REFN Sentence1",
+    ""
+  ],
+  [
+    "Trip or Vacation",
+    "",
+    ""
+  ],
+  [
+    "%N went on a trip %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the trip of %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N went on a trip %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the trip of %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "Trip or Vacation",
+    "",
+    ""
+  ],
+  [
+    "%N went on a trip %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the trip of %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N went on a trip %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the trip of %D p{to} %P.",
+    "",
+    ""
+  ],
+  [
+    "User Reference Number",
+    "",
+    ""
+  ],
+  [
+    "%N had a User Reference Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the User Reference",
+    "",
+    ""
+  ],
+  [
+    "Number of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N had a User Reference Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "User Reference Number",
+    "",
+    ""
+  ],
+  [
+    "%N had a User Reference Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the User Reference",
+    "",
+    ""
+  ],
+  [
+    "Number of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%N had a User Reference Number m{of}",
+    "",
+    ""
+  ],
+  [
+    "%M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400882",
+    "REFN Sentence2",
+    ""
+  ],
+  [
+    "400883",
+    "REFN sentence3",
+    ""
+  ],
+  [
+    "400884",
+    "REFN sentence4",
+    ""
+  ],
+  [
+    "%W witnessed the User Reference",
+    "",
+    ""
+  ],
+  [
+    "Number of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the User Reference",
+    "",
+    ""
+  ],
+  [
+    "Number of %N m{of} %M d{(%D)}.",
+    "",
+    ""
+  ],
+  [
+    "400885",
+    "REFN sentence5",
+    ""
+  ],
+  [
+    "400886",
+    "REFN sentence6",
+    ""
+  ],
+  [
+    "400890",
+    "ANIV Standard Event",
+    ""
+  ],
+  [
+    "400891",
+    "ANIV Sentence1",
+    ""
+  ],
+  [
+    "400892",
+    "ANIV Sentence2",
+    ""
+  ],
+  [
+    "400893",
+    "ANIV sentence3",
+    ""
+  ],
+  [
+    "400894",
+    "ANIV sentence4",
+    ""
+  ],
+  [
+    "400895",
+    "ANIV sentence5",
+    ""
+  ],
+  [
+    "%N and %S had a wedding anniversary",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the wedding anniversary of",
+    "",
+    ""
+  ],
+  [
+    "%N and %S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Will",
+    "",
+    ""
+  ],
+  [
+    "%N signed a will %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the signing of a will by %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N signed a will %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the signing of a will by %N",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N and %S had a wedding anniversary",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the wedding anniversary of",
+    "",
+    ""
+  ],
+  [
+    "%N and %S %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Testament",
+    "",
+    ""
+  ],
+  [
+    "%N a établi un testament %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin lors de l'établissement",
+    "",
+    ""
+  ],
+  [
+    "du testament de %N %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a établi un testament %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin lors de l'établissement",
+    "",
+    ""
+  ],
+  [
+    "du testament de %N %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "400896",
+    "ANIV sentence6",
+    ""
+  ],
+  [
+    "400900",
+    "WILL Standard Event",
+    ""
+  ],
+  [
+    "400901",
+    "WILL Sentence1",
+    ""
+  ],
+  [
+    "400902",
+    "WILL Sentence2",
+    ""
+  ],
+  [
+    "400903",
+    "WILL sentence3",
+    ""
+  ],
+  [
+    "400904",
+    "WILL sentence4",
+    ""
+  ],
+  [
+    "400905",
+    "WILL sentence5",
+    ""
+  ],
+  [
+    "400906",
+    "WILL sentence6",
+    ""
+  ],
+  [
+    "400910",
+    "WITN Standard Event",
+    ""
+  ],
+  [
+    "400911",
+    "WITN Sentence1",
+    ""
+  ],
+  [
+    "Witness",
+    "",
+    ""
+  ],
+  [
+    "[Witness is a special event. No sentences",
+    "",
+    ""
+  ],
+  [
+    "are created here. There are special",
+    "",
+    ""
+  ],
+  [
+    "\"witness\" sentences in every other",
+    "",
+    ""
+  ],
+  [
+    "standard event.]",
+    "",
+    ""
+  ],
+  [
+    "Témoin",
+    "",
+    ""
+  ],
+  [
+    "[Cet événement est spécifique. Aucune",
+    "",
+    ""
+  ],
+  [
+    "phrase ne doit être saisie ici. On trouve",
+    "",
+    ""
+  ],
+  [
+    "des phrases spécifiques aux témoins dans",
+    "",
+    ""
+  ],
+  [
+    "chaque événement.]",
+    "",
+    ""
+  ],
+  [
+    "400912",
+    "WITN Sentence2",
+    ""
+  ],
+  [
+    "400913",
+    "WITN Sentence3",
+    ""
+  ],
+  [
+    "400914",
+    "WITN Sentence4",
+    ""
+  ],
+  [
+    "400915",
+    "WITN Sentence5",
+    ""
+  ],
+  [
+    "400916",
+    "WITN Sentence6",
+    ""
+  ],
+  [
+    "400920",
+    "PATB Standard Event",
+    ""
+  ],
+  [
+    "400921",
+    "PATB Sentence1",
+    ""
+  ],
+  [
+    "Patriarchal Blessing (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was given a patriarchal blessing %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the patriarchal blessing",
+    "",
+    ""
+  ],
+  [
+    "given to %N %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was given a patriarchal blessing %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the patriarchal blessing",
+    "",
+    ""
+  ],
+  [
+    "given to %N %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Patriarchal Blessing (LDS)",
+    "",
+    ""
+  ],
+  [
+    "%N was given a patriarchal blessing %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the patriarchal blessing",
+    "",
+    ""
+  ],
+  [
+    "given to %N %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was given a patriarchal blessing %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the patriarchal blessing",
+    "",
+    ""
+  ],
+  [
+    "given to %N %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400922",
+    "PATB Sentence2",
+    ""
+  ],
+  [
+    "400923",
+    "PATB Sentence3",
+    ""
+  ],
+  [
+    "400924",
+    "PATB Sentence4",
+    ""
+  ],
+  [
+    "400925",
+    "PATB Sentence5",
+    ""
+  ],
+  [
+    "400926",
+    "PATB Sentence6",
+    ""
+  ],
+  [
+    "400930",
+    "IDNO Standard Event",
+    ""
+  ],
+  [
+    "400931",
+    "IDNO sentence 1",
+    ""
+  ],
+  [
+    "Identification Number",
+    "",
+    ""
+  ],
+  [
+    "%N has an Identification Number %D p{of}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has an",
+    "",
+    ""
+  ],
+  [
+    "Identification Number %D p{of} %P.",
+    "",
+    ""
+  ],
+  [
+    "Identification Number",
+    "",
+    ""
+  ],
+  [
+    "%N has an Identification Number %D p{of}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has an",
+    "",
+    ""
+  ],
+  [
+    "Identification Number %D p{of} %P.",
+    "",
+    ""
+  ],
+  [
+    "400932",
+    "IDNO sentence 2",
+    ""
+  ],
+  [
+    "400933",
+    "IDNO sentence 3",
+    ""
+  ],
+  [
+    "%N has an Identification Number %D p{of}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has an",
+    "",
+    ""
+  ],
+  [
+    "Identification Number %D p{of} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N has an Identification Number %D p{of}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N has an",
+    "",
+    ""
+  ],
+  [
+    "Identification Number %D p{of} %P.",
+    "",
+    ""
+  ],
+  [
+    "400934",
+    "IDNO sentence 4",
+    ""
+  ],
+  [
+    "400935",
+    "IDNO sentence 5",
+    ""
+  ],
+  [
+    "400936",
+    "IDNO sentence 6",
+    ""
+  ],
+  [
+    "400940",
+    "CLM Standard Event",
+    ""
+  ],
+  [
+    "400941",
+    "CLM sentence 1",
+    ""
+  ],
+  [
+    "400942",
+    "CLM sentence 2",
+    ""
+  ],
+  [
+    "400943",
+    "CLM sentence 3",
+    ""
+  ],
+  [
+    "400944",
+    "CLM sentence 4",
+    ""
+  ],
+  [
+    "400945",
+    "CLM sentence 5",
+    ""
+  ],
+  [
+    "%N and %S were married by common law",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the common law marriage",
+    "",
+    ""
+  ],
+  [
+    "of %N and %S %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Ashes Scattered",
+    "",
+    ""
+  ],
+  [
+    "%N's ashes were scattered %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's ashes scattered %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N's ashes were scattered %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's ashes scattered %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N and %S were married by common law",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the common law marriage",
+    "",
+    ""
+  ],
+  [
+    "of %N and %S %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Dispersion des cendres",
+    "",
+    ""
+  ],
+  [
+    "Les cendres de %N ont été dispersées",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de la dispersion des",
+    "",
+    ""
+  ],
+  [
+    "cendres de %N %D p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "Les cendres de %N ont été dispersées",
+    "",
+    ""
+  ],
+  [
+    "%D p{à} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's ashes scattered %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400946",
+    "CLM sentence 6",
+    ""
+  ],
+  [
+    "400950",
+    "ASHS Standard Event",
+    ""
+  ],
+  [
+    "400951",
+    "ASHS sentence 1",
+    ""
+  ],
+  [
+    "400952",
+    "ASHS sentence 2",
+    ""
+  ],
+  [
+    "400953",
+    "ASHS sentence 3",
+    ""
+  ],
+  [
+    "400954",
+    "ASHS sentence 4",
+    ""
+  ],
+  [
+    "400955",
+    "ASHS sentence 5",
+    ""
+  ],
+  [
+    "400956",
+    "ASHS sentence 6",
+    ""
+  ],
+  [
+    "400960",
+    "FUNL Standard Event",
+    ""
+  ],
+  [
+    "400961",
+    "FUNL sentence 1",
+    ""
+  ],
+  [
+    "Funeral",
+    "",
+    ""
+  ],
+  [
+    "%N's funeral was arranged %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's funeral arranged %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N's funeral was arranged %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's funeral arranged %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Funeral",
+    "",
+    ""
+  ],
+  [
+    "%N's funeral was arranged %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's funeral arranged %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N's funeral was arranged %D p{at} %P",
+    "",
+    ""
+  ],
+  [
+    "m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N's funeral arranged %D",
+    "",
+    ""
+  ],
+  [
+    "p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "400962",
+    "FUNL sentence 2",
+    ""
+  ],
+  [
+    "400963",
+    "FUNL sentence 3",
+    ""
+  ],
+  [
+    "400964",
+    "FUNL sentence 4",
+    ""
+  ],
+  [
+    "400965",
+    "FUNL sentence 5",
+    ""
+  ],
+  [
+    "400966",
+    "FUNL sentence 6",
+    ""
+  ],
+  [
+    "400970",
+    "RMC Standard Event",
+    ""
+  ],
+  [
+    "400971",
+    "RMC sentence 1",
+    ""
+  ],
+  [
+    "400972",
+    "RMC sentence 2",
+    ""
+  ],
+  [
+    "400973",
+    "RMC sentence 3",
+    ""
+  ],
+  [
+    "400974",
+    "RMC sentence 4",
+    ""
+  ],
+  [
+    "400975",
+    "RMC sentence 5",
+    ""
+  ],
+  [
+    "%N and %S were married in a religious",
+    "",
+    ""
+  ],
+  [
+    "ceremony %D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%N et %S se sont mariés au cours d'une",
+    "",
+    ""
+  ],
+  [
+    "cérémonie religieuse %D p{à} %P m{par}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de la cérémonie",
+    "",
+    ""
+  ],
+  [
+    "religieuse du mariage de %N et %S %D",
+    "",
+    ""
+  ],
+  [
+    "p{à} %P m{par} %M.",
+    "",
+    ""
+  ],
+  [
+    "Hospitalisation",
+    "",
+    ""
+  ],
+  [
+    "400976",
+    "RMC sentence 6",
+    ""
+  ],
+  [
+    "%W witnessed %N and %S get married in",
+    "",
+    ""
+  ],
+  [
+    "a religious ceremony %D p{at} %P m{by}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "Hospitalised",
+    "",
+    ""
+  ],
+  [
+    "401090",
+    "HOSP Standard Event",
+    ""
+  ],
+  [
+    "401091",
+    "HOSP sentence 1",
+    ""
+  ],
+  [
+    "%N was hospitalised with %M, %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N a été hospitalisé m{pour} %M, %D p",
+    "",
+    ""
+  ],
+  [
+    "{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "401092",
+    "HOSP sentence 2",
+    ""
+  ],
+  [
+    "401093",
+    "HOSP sentence 3",
+    ""
+  ],
+  [
+    "%N was hospitalised with %M, %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N was hospitalised with %M, %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "401094",
+    "HOSP sentence 4",
+    ""
+  ],
+  [
+    "401095",
+    "HOSP sentence 5",
+    ""
+  ],
+  [
+    "401096",
+    "HOSP sentence 6",
+    ""
+  ],
+  [
+    "401100",
+    "HANY Standard Event",
+    ""
+  ],
+  [
+    "401101",
+    "HANY sentence 1",
+    ""
+  ],
+  [
+    "401102",
+    "HANY sentence 2",
+    ""
+  ],
+  [
+    "Hanyu - Chinese Name",
+    "",
+    ""
+  ],
+  [
+    "%N's Hanyu (Chinese) name is: %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N's Hanyu (Chinese)",
+    "",
+    ""
+  ],
+  [
+    "name is: %M.",
+    "",
+    ""
+  ],
+  [
+    "%N's Hanyu (Chinese) name is: %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N's Hanyu (Chinese)",
+    "",
+    ""
+  ],
+  [
+    "name is: %M.",
+    "",
+    ""
+  ],
+  [
+    "Appointed",
+    "",
+    ""
+  ],
+  [
+    "%N was appointed %M %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N's Hanyu (Chinese)",
+    "",
+    ""
+  ],
+  [
+    "name is: %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was appointed %M %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N's Hanyu (Chinese)",
+    "",
+    ""
+  ],
+  [
+    "name is: %M.",
+    "",
+    ""
+  ],
+  [
+    "401103",
+    "HANY sentence 3",
+    ""
+  ],
+  [
+    "401104",
+    "HANY sentence 4",
+    ""
+  ],
+  [
+    "401105",
+    "HANY sentence 5",
+    ""
+  ],
+  [
+    "401106",
+    "HANY sentence 6",
+    ""
+  ],
+  [
+    "401110",
+    "PROW Standard Event",
+    ""
+  ],
+  [
+    "401111",
+    "PROW sentence 1",
+    ""
+  ],
+  [
+    "Probate Mention",
+    "",
+    ""
+  ],
+  [
+    "%N was mentioned %D p{at} %P in the",
+    "",
+    ""
+  ],
+  [
+    "probate m{of } %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N was mentioned",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P in the probate m{of } %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was mentioned %D p{at} %P in the",
+    "",
+    ""
+  ],
+  [
+    "probate m{of } %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N was mentioned",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P in the probate m{of } %M.",
+    "",
+    ""
+  ],
+  [
+    "Emancipation",
+    "",
+    ""
+  ],
+  [
+    "%N a été émancipé %D p{à} %P m{par}",
+    "",
+    ""
+  ],
+  [
+    "%M.",
+    "",
+    ""
+  ],
+  [
+    "%W a été témoin de l'émancipation de %N",
+    "",
+    ""
+  ],
+  [
+    "m{par} %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N a été émancipée %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "401112",
+    "PROW sentence 2",
+    ""
+  ],
+  [
+    "401113",
+    "PROW sentence 3",
+    ""
+  ],
+  [
+    "401114",
+    "PROW sentence 4",
+    ""
+  ],
+  [
+    "%W a été témoin de l'émancipation de %N",
+    "",
+    ""
+  ],
+  [
+    "m{par} %D p{à} %P.",
+    "",
+    ""
+  ],
+  [
+    "401115",
+    "PROW sentence 5",
+    ""
+  ],
+  [
+    "401116",
+    "PROW sentence 6",
+    ""
+  ],
+  [
+    "401120",
+    "INTR Standard Event",
+    ""
+  ],
+  [
+    "401121",
+    "INTR sentence 1",
+    ""
+  ],
+  [
+    "401122",
+    "INTR sentence 2",
+    ""
+  ],
+  [
+    "Interests (Hobbies)",
+    "",
+    ""
+  ],
+  [
+    "%N is interested (hobbies) in %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N is interested",
+    "",
+    ""
+  ],
+  [
+    "(hobbies) in %M.",
+    "",
+    ""
+  ],
+  [
+    "%N is interested (hobbies) in %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N is interested",
+    "",
+    ""
+  ],
+  [
+    "(hobbies) in %M.",
+    "",
+    ""
+  ],
+  [
+    "Appointed",
+    "",
+    ""
+  ],
+  [
+    "%N was appointed %M %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N is interested",
+    "",
+    ""
+  ],
+  [
+    "(hobbies) in %M.",
+    "",
+    ""
+  ],
+  [
+    "%N was appointed %M %D.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N is interested",
+    "",
+    ""
+  ],
+  [
+    "(hobbies) in %M.",
+    "",
+    ""
+  ],
+  [
+    "401123",
+    "INTR sentence 3",
+    ""
+  ],
+  [
+    "401124",
+    "INTR sentence 4",
+    ""
+  ],
+  [
+    "401125",
+    "INTR sentence 5",
+    ""
+  ],
+  [
+    "401126",
+    "INTR sentence 6",
+    ""
+  ],
+  [
+    "401140",
+    "MENT Standard Event",
+    ""
+  ],
+  [
+    "401141",
+    "MENT sentence 1",
+    ""
+  ],
+  [
+    "401142",
+    "MENT sentence 2",
+    ""
+  ],
+  [
+    "Mentioned",
+    "",
+    ""
+  ],
+  [
+    "%N was mentioned in %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N was mentioned in",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%N was mentioned in %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N was mentioned in",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Appointed",
+    "",
+    ""
+  ],
+  [
+    "%N was appointed %M %D.",
+    "",
+    ""
+  ],
+  [
+    "401143",
+    "MENT sentence 3",
+    ""
+  ],
+  [
+    "401144",
+    "MENT sentence 4",
+    ""
+  ],
+  [
+    "401145",
+    "MENT sentence 5",
+    ""
+  ],
+  [
+    "401146",
+    "MENT sentence 6",
+    ""
+  ],
+  [
+    "401160",
+    "BLOD Standard Event",
+    ""
+  ],
+  [
+    "401161",
+    "BLOD sentence 1",
+    ""
+  ],
+  [
+    "Blood Group",
+    "",
+    ""
+  ],
+  [
+    "%N had the blood group %M.",
+    "",
+    ""
+  ],
+  [
+    "Blood Group",
+    "",
+    ""
+  ],
+  [
+    "%N had the blood group %M.",
+    "",
+    ""
+  ],
+  [
+    "401162",
+    "BLOD sentence 2",
+    ""
+  ],
+  [
+    "%N had the blood group %M - as",
+    "",
+    ""
+  ],
+  [
+    "witnessed by %W.",
+    "",
+    ""
+  ],
+  [
+    "%N had the blood group %M.",
+    "",
+    ""
+  ],
+  [
+    "%N had the blood group %M - as",
+    "",
+    ""
+  ],
+  [
+    "witnessed by %W.",
+    "",
+    ""
+  ],
+  [
+    "%N had the blood group %M - as",
+    "",
+    ""
+  ],
+  [
+    "witnessed by %W.",
+    "",
+    ""
+  ],
+  [
+    "%N had the blood group %M.",
+    "",
+    ""
+  ],
+  [
+    "%N had the blood group %M - as",
+    "",
+    ""
+  ],
+  [
+    "witnessed by %W.",
+    "",
+    ""
+  ],
+  [
+    "401163",
+    "BLOD sentence 3",
+    ""
+  ],
+  [
+    "401164",
+    "BLOD sentence 4",
+    ""
+  ],
+  [
+    "401165",
+    "BLOD sentence 5",
+    ""
+  ],
+  [
+    "401166",
+    "BLOD sentence 6",
+    ""
+  ],
+  [
+    "401190",
+    "MARL Standard Event",
+    ""
+  ],
+  [
+    "401191",
+    "MARL sentence 1",
+    ""
+  ],
+  [
+    "401192",
+    "MARL sentence 2",
+    ""
+  ],
+  [
+    "401193",
+    "MARL sentence 3",
+    ""
+  ],
+  [
+    "401194",
+    "MARL sentence 4",
+    ""
+  ],
+  [
+    "401195",
+    "MARL sentence 5",
+    ""
+  ],
+  [
+    "%N and %S received their marriage",
+    "",
+    ""
+  ],
+  [
+    "license %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed that %N and %S received",
+    "",
+    ""
+  ],
+  [
+    "their marriage license %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "E-mail Address",
+    "",
+    ""
+  ],
+  [
+    "%N was [verb] %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "401196",
+    "MARL sentence 6",
+    ""
+  ],
+  [
+    "401200",
+    "EMAI Standard Event",
+    ""
+  ],
+  [
+    "401201",
+    "EMAI sentence 1",
+    ""
+  ],
+  [
+    "E-mail Address",
+    "",
+    ""
+  ],
+  [
+    "L'adresse E-mail de %N est : %M p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the [verb] of %N %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "L'adresse E-mail de %N est : %M p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the [verb] of %N %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{and} %S [verb] %D a{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the [verb] of %N s{and} %S",
+    "",
+    ""
+  ],
+  [
+    "%D a{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Extra Notes",
+    "",
+    ""
+  ],
+  [
+    "Event only to add extra notes not wanted",
+    "",
+    ""
+  ],
+  [
+    "in the Individual Note so that it does not",
+    "",
+    ""
+  ],
+  [
+    "print on Lineage Report.",
+    "",
+    ""
+  ],
+  [
+    "401202",
+    "EMAI sentence 2",
+    ""
+  ],
+  [
+    "%W witnessed the [verb] of %N %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N was [verb] %D p{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "401203",
+    "EMAI sentence 3",
+    ""
+  ],
+  [
+    "401204",
+    "EMAI sentence 4",
+    ""
+  ],
+  [
+    "%W witnessed the [verb] of %N %D p{at}",
+    "",
+    ""
+  ],
+  [
+    "%P.",
+    "",
+    ""
+  ],
+  [
+    "%N s{and} %S [verb] %D a{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed the [verb] of %N s{and} %S",
+    "",
+    ""
+  ],
+  [
+    "%D a{at} %P.",
+    "",
+    ""
+  ],
+  [
+    "Extra Notes",
+    "",
+    ""
+  ],
+  [
+    "Event only to add extra notes not wanted",
+    "",
+    ""
+  ],
+  [
+    "in the Individual Note so that it does not",
+    "",
+    ""
+  ],
+  [
+    "print on Lineage Report.",
+    "",
+    ""
+  ],
+  [
+    "401205",
+    "EMAI sentence 5",
+    ""
+  ],
+  [
+    "401206",
+    "EMAI sentence 6",
+    ""
+  ],
+  [
+    "401210",
+    "EXTR Standard Event",
+    ""
+  ],
+  [
+    "401211",
+    "EXTR sentence 1",
+    ""
+  ],
+  [
+    "401212",
+    "EXTR sentence 2",
+    ""
+  ],
+  [
+    "401213",
+    "EXTR sentence 3",
+    ""
+  ],
+  [
+    "401214",
+    "EXTR sentence 4",
+    ""
+  ],
+  [
+    "401215",
+    "EXTR sentence 5",
+    ""
+  ],
+  [
+    "401216",
+    "EXTR sentence 6",
+    ""
+  ],
+  [
+    "401220",
+    "HON Standard Event",
+    ""
+  ],
+  [
+    "401221",
+    "HON sentence 1",
+    ""
+  ],
+  [
+    "401222",
+    "HON sentence 2",
+    ""
+  ],
+  [
+    "401223",
+    "HON sentence 3",
+    ""
+  ],
+  [
+    "401224",
+    "HON sentence 4",
+    ""
+  ],
+  [
+    "401225",
+    "HON sentence 5",
+    ""
+  ],
+  [
+    "401226",
+    "HON sentence 6",
+    ""
+  ],
+  [
+    "401230",
+    "NOTA Standard Event",
+    ""
+  ],
+  [
+    "401231",
+    "NOTA sentence 1",
+    ""
+  ],
+  [
+    "lat w dniu slubu",
+    "",
+    ""
+  ],
+  [
+    "W dniu œlubu, d{%D,} %N mia³ lat %M.",
+    "",
+    ""
+  ],
+  [
+    "Age au jour du mariage",
+    "",
+    ""
+  ],
+  [
+    "Le jour de son mariage, d{%D,} %N avait",
+    "",
+    ""
+  ],
+  [
+    "%M ans.",
+    "",
+    ""
+  ],
+  [
+    "401232",
+    "NOTA sentence 2",
+    ""
+  ],
+  [
+    "401233",
+    "NOTA sentence 3",
+    ""
+  ],
+  [
+    "Le jour de son mariage, d{%D,} %N avait",
+    "",
+    ""
+  ],
+  [
+    "%M ans.",
+    "",
+    ""
+  ],
+  [
+    "401234",
+    "NOTA sentence 4",
+    ""
+  ],
+  [
+    "401235",
+    "NOTA sentence 5",
+    ""
+  ],
+  [
+    "401236",
+    "NOTA sentence 6",
+    ""
+  ],
+  [
+    "401240",
+    "MARA Standard Event",
+    ""
+  ],
+  [
+    "401241",
+    "MARA sentence 1",
+    ""
+  ],
+  [
+    "401242",
+    "MARA sentence 2",
+    ""
+  ],
+  [
+    "%W est la marraine de %N d{lors de son",
+    "",
+    ""
+  ],
+  [
+    "baptême qui a eu lieu %D}.",
+    "",
+    ""
+  ],
+  [
+    "%W est la marraine de %N d{lors de son",
+    "",
+    ""
+  ],
+  [
+    "baptême qui a eu lieu %D}.",
+    "",
+    ""
+  ],
+  [
+    "401243",
+    "MARA sentence 3",
+    ""
+  ],
+  [
+    "401244",
+    "MARA sentence 4",
+    ""
+  ],
+  [
+    "%W est la marraine de %N d{lors de son",
+    "",
+    ""
+  ],
+  [
+    "baptême qui a eu lieu %D}.",
+    "",
+    ""
+  ],
+  [
+    "%N and %S were married %D p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N and %S get married",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Parrain/Marraine",
+    "",
+    ""
+  ],
+  [
+    "%W est la marraine de %N d{lors de son",
+    "",
+    ""
+  ],
+  [
+    "baptême qui a eu lieu %D}.",
+    "",
+    ""
+  ],
+  [
+    "%N and %S were married %D p{at} %P m",
+    "",
+    ""
+  ],
+  [
+    "{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "%W witnessed %N and %S get married",
+    "",
+    ""
+  ],
+  [
+    "%D p{at} %P m{by} %M.",
+    "",
+    ""
+  ],
+  [
+    "Parrain/Marraine",
+    "",
+    ""
+  ],
+  [
+    "401245",
+    "MARA sentence 5",
+    ""
+  ],
+  [
+    "401246",
+    "MARA sentence 6",
+    ""
+  ],
+  [
+    "401250",
+    "PARR Standard Event",
+    ""
+  ],
+  [
+    "401251",
+    "PARR sentence 1",
+    ""
+  ],
+  [
+    "401252",
+    "PARR sentence 2",
+    ""
+  ],
+  [
+    "%N est le parrain de %W d{lors de son",
+    "",
+    ""
+  ],
+  [
+    "baptême qui a eu lieu %D}.",
+    "",
+    ""
+  ],
+  [
+    "401253",
+    "PARR sentence 3",
+    ""
+  ],
+  [
+    "401254",
+    "PARR sentence 4",
+    ""
+  ],
+  [
+    "%N est la marraine de %W d{lors de son",
+    "",
+    ""
+  ],
+  [
+    "baptême qui a eu lieu %D}.",
+    "",
+    ""
+  ],
+  [
+    "401255",
+    "PARR sentence 5",
+    ""
+  ],
+  [
+    "401256",
+    "PARR sentence 6",
+    ""
+  ],
+  [
+    "401260",
+    "AGPN Standard Event",
+    ""
+  ],
+  [
+    "401261",
+    "AGPN sentence 1",
+    ""
+  ],
+  [
+    "Age Parents à la Naissance",
+    "",
+    ""
+  ],
+  [
+    "A sa naissance, ses père et mère étaient",
+    "",
+    ""
+  ],
+  [
+    "âgés de %M",
+    "",
+    ""
+  ],
+  [
+    "%P enfant de %W",
+    "",
+    ""
+  ],
+  [
+    "A sa naissance, ses père et mère étaient",
+    "",
+    ""
+  ],
+  [
+    "âgés de %M",
+    "",
+    ""
+  ],
+  [
+    "Age Parents à la Naissance",
+    "",
+    ""
+  ],
+  [
+    "A sa naissance, ses père et mère étaient",
+    "",
+    ""
+  ],
+  [
+    "âgés de %M",
+    "",
+    ""
+  ],
+  [
+    "%P enfant de %W",
+    "",
+    ""
+  ],
+  [
+    "A sa naissance, ses père et mère étaient",
+    "",
+    ""
+  ],
+  [
+    "âgés de %M",
+    "",
+    ""
+  ],
+  [
+    "401262",
+    "AGPN sentence 2",
+    ""
+  ],
+  [
+    "401263",
+    "AGPN sentence 3",
+    ""
+  ],
+  [
+    "401264",
+    "AGPN sentence 4",
+    ""
+  ],
+  [
+    "401265",
+    "AGPN sentence 5",
+    ""
+  ],
+  [
+    "401266",
+    "AGPN sentence 6",
+    ""
+  ],
+  [
+    "401270",
+    "AGEM Standard Event",
+    ""
+  ],
+  [
+    "401271",
+    "AGEM sentence 1",
+    ""
+  ],
+  [
+    "Age mariage",
+    "",
+    ""
+  ],
+  [
+    "Lors de son mariage,d{ %D,} %N était âgé",
+    "",
+    ""
+  ],
+  [
+    "de %M ans.",
+    "",
+    ""
+  ],
+  [
+    "Age mariage",
+    "",
+    ""
+  ],
+  [
+    "Lors de son mariage,d{ %D,} %N était âgé",
+    "",
+    ""
+  ],
+  [
+    "de %M ans.",
+    "",
+    ""
+  ],
+  [
+    "401272",
+    "AGEM sentence 2",
+    ""
+  ],
+  [
+    "401273",
+    "AGEM sentence 3",
+    ""
+  ],
+  [
+    "Lors de son mariage, d{ %D,} %N était",
+    "",
+    ""
+  ],
+  [
+    "âgée de %M ans.",
+    "",
+    ""
+  ],
+  [
+    "Lors de son mariage, d{ %D,} %N était",
+    "",
+    ""
+  ],
+  [
+    "âgée de %M ans.",
+    "",
+    ""
+  ],
+  [
+    "401274",
+    "AGEM sentence 4",
+    ""
+  ],
+  [
+    "401275",
+    "AGEM sentence 5",
+    ""
+  ],
+  [
+    "Lors de son mariage avec %S, le %D, %N",
+    "",
+    ""
+  ],
+  [
+    "était âgé de %M ans.",
+    "",
+    ""
+  ],
+  [
+    "Lors de son mariage avec %S, le %D, %N",
+    "",
+    ""
+  ],
+  [
+    "était âgé de %M ans.",
+    "",
+    ""
+  ],
+  [
+    "401276",
+    "AGEM sentence 6",
+    ""
+  ],
+  [
+    "401280",
+    "AGMN Standard Event",
+    ""
+  ],
+  [
+    "401281",
+    "AGMN sentence 1",
+    ""
+  ],
+  [
+    "Age Mère à la Naissance",
+    "",
+    ""
+  ],
+  [
+    "A sa naissance, sa mère était âgée de %M",
+    "",
+    ""
+  ],
+  [
+    "ans.",
+    "",
+    ""
+  ],
+  [
+    "Age Mère à la Naissance",
+    "",
+    ""
+  ],
+  [
+    "A sa naissance, sa mère était âgée de %M",
+    "",
+    ""
+  ],
+  [
+    "ans.",
+    "",
+    ""
+  ],
+  [
+    "401282",
+    "AGMN sentence 2",
+    ""
+  ],
+  [
+    "401283",
+    "AGMN sentence 3",
+    ""
+  ],
+  [
+    "A sa naissance, sa mère était âgée de %M",
+    "",
+    ""
+  ],
+  [
+    "ans.",
+    "",
+    ""
+  ],
+  [
+    "A sa naissance, sa mère était âgée de %M",
+    "",
+    ""
+  ],
+  [
+    "ans.",
+    "",
+    ""
+  ],
+  [
+    "401284",
+    "AGMN sentence 4",
+    ""
+  ],
+  [
+    "401285",
+    "AGMN sentence 5",
+    ""
+  ],
+  [
+    "401286",
+    "AGMN sentence 6",
+    ""
+  ],
+  [
+    "401290",
+    "AGFN Standard Event",
+    ""
+  ],
+  [
+    "401291",
+    "AGFN sentence 1",
+    ""
+  ],
+  [
+    "Age Père à la Naissance",
+    "",
+    ""
+  ],
+  [
+    "A sa naissance, son père était âgé de %M",
+    "",
+    ""
+  ],
+  [
+    "ans.",
+    "",
+    ""
+  ],
+  [
+    "Age Père à la Naissance",
+    "",
+    ""
+  ],
+  [
+    "A sa naissance, son père était âgé de %M",
+    "",
+    ""
+  ],
+  [
+    "ans.",
+    "",
+    ""
+  ],
+  [
+    "401292",
+    "AGFN sentence 2",
+    ""
+  ],
+  [
+    "401293",
+    "AGFN sentence 3",
+    ""
+  ],
+  [
+    "A sa naissance, son père était âgé de %M",
+    "",
+    ""
+  ],
+  [
+    "ans.",
+    "",
+    ""
+  ],
+  [
+    "A sa naissance, son père était âgé de %M",
+    "",
+    ""
+  ],
+  [
+    "ans.",
+    "",
+    ""
+  ],
+  [
+    "401294",
+    "AGFN sentence 4",
+    ""
+  ],
+  [
+    "401295",
+    "AGFN sentence 5",
+    ""
+  ],
+  [
+    "401296",
+    "AGFN sentence 6",
+    ""
+  ],
+  [
+    "401300",
+    "AGED Standard Event",
+    ""
+  ],
+  [
+    "401301",
+    "AGED sentence 1",
+    ""
+  ],
+  [
+    "401302",
+    "AGED sentence 2",
+    ""
+  ],
+  [
+    "401303",
+    "AGED sentence 3",
+    ""
+  ],
+  [
+    "401304",
+    "AGED sentence 4",
+    ""
+  ],
+  [
+    "401305",
+    "AGED sentence 5",
+    ""
+  ],
+  [
+    "401306",
+    "AGED sentence 6",
+    ""
+  ],
+  [
+    "401310",
+    "JOUR Standard Event",
+    ""
+  ],
+  [
+    "401311",
+    "JOUR sentence 1",
+    ""
+  ],
+  [
+    "401312",
+    "JOUR sentence 2",
+    ""
+  ],
+  [
+    "401313",
+    "JOUR sentence 3",
+    ""
+  ],
+  [
+    "401314",
+    "JOUR sentence 4",
+    ""
+  ],
+  [
+    "401315",
+    "JOUR sentence 5",
+    ""
+  ],
+  [
+    "401316",
+    "JOUR sentence 6",
+    ""
+  ],
+  [
+    "401320",
+    "ENF1 Standard Event",
+    ""
+  ],
+  [
+    "401321",
+    "ENF1 sentence 1",
+    ""
+  ],
+  [
+    "401322",
+    "ENF1 sentence 2",
+    ""
+  ],
+  [
+    "401323",
+    "ENF1 sentence 3",
+    ""
+  ],
+  [
+    "401324",
+    "ENF1 sentence 4",
+    ""
+  ],
+  [
+    "401325",
+    "ENF1 sentence 5",
+    ""
+  ],
+  [
+    "401326",
+    "ENF1 sentence 6",
+    ""
+  ],
+  [
+    "Age décés",
+    "",
+    ""
+  ],
+  [
+    "Lors de son décés, %N avait %M ans.",
+    "",
+    ""
+  ],
+  [
+    "Age décés",
+    "",
+    ""
+  ],
+  [
+    "Lors de son décés, %N avait %M ans.",
+    "",
+    ""
+  ],
+  [
+    "nom du jour",
+    "",
+    ""
+  ],
+  [
+    "%D était un %M.",
+    "",
+    ""
+  ],
+  [
+    "nom du jour",
+    "",
+    ""
+  ],
+  [
+    "%D était un %M.",
+    "",
+    ""
+  ],
+  [
+    "%W est le premier enfant de %N s{ et de",
+    "",
+    ""
+  ],
+  [
+    "%S}",
+    "",
+    ""
+  ],
+  [
+    "2ième Enfant",
+    "",
+    ""
+  ],
+  [
+    "401330",
+    "ENF2 Standard Event",
+    ""
+  ],
+  [
+    "401331",
+    "ENF2 sentence 1",
+    ""
+  ],
+  [
+    "401332",
+    "ENF2 sentence 2",
+    ""
+  ],
+  [
+    "401333",
+    "ENF2 sentence 3",
+    ""
+  ],
+  [
+    "401334",
+    "ENF2 sentence 4",
+    ""
+  ],
+  [
+    "401335",
+    "ENF2 sentence 5",
+    ""
+  ],
+  [
+    "401336",
+    "ENF2 sentence 6",
+    ""
+  ],
+  [
+    "%W est le deuxième enfant de %N et de",
+    "",
+    ""
+  ],
+  [
+    "%S",
+    "",
+    ""
+  ],
+  [
+    "3ième Enfant",
+    "",
+    ""
+  ],
+  [
+    "%W est le deuxième enfant de %N s{et de",
+    "",
+    ""
+  ],
+  [
+    "%S}",
+    "",
+    ""
+  ],
+  [
+    "3ième Enfant",
+    "",
+    ""
+  ],
+  [
+    "401340",
+    "ENF3 Standard Event",
+    ""
+  ],
+  [
+    "401341",
+    "ENF3 sentence 1",
+    ""
+  ],
+  [
+    "401342",
+    "ENF3 sentence 2",
+    ""
+  ],
+  [
+    "401343",
+    "ENF3 sentence 3",
+    ""
+  ],
+  [
+    "401344",
+    "ENF3 sentence 4",
+    ""
+  ],
+  [
+    "401345",
+    "ENF3 sentence 5",
+    ""
+  ],
+  [
+    "401346",
+    "ENF3 sentence 6",
+    ""
+  ],
+  [
+    "%W est le troisième enfant de %N et de",
+    "",
+    ""
+  ],
+  [
+    "%S",
+    "",
+    ""
+  ],
+  [
+    "Filleul Parrain",
+    "",
+    ""
+  ],
+  [
+    "%W est le troisième enfant de %N et de",
+    "",
+    ""
+  ],
+  [
+    "%S",
+    "",
+    ""
+  ],
+  [
+    "Filleul Parrain",
+    "",
+    ""
+  ],
+  [
+    "401350",
+    "FILM Standard Event",
+    ""
+  ],
+  [
+    "401351",
+    "FILM sentence 1",
+    ""
+  ],
+  [
+    "401352",
+    "FILM sentence 2",
+    ""
+  ],
+  [
+    "%W est le parrain de %N d{lors de son",
+    "",
+    ""
+  ],
+  [
+    "baptême qui a eu lieu %D}.",
+    "",
+    ""
+  ],
+  [
+    "%W est le parrain de %N d{lors de son",
+    "",
+    ""
+  ],
+  [
+    "baptême qui a eu lieu %D}.",
+    "",
+    ""
+  ],
+  [
+    "401353",
+    "FILM sentence 3",
+    ""
+  ],
+  [
+    "401354",
+    "FILM sentence 4",
+    ""
+  ],
+  [
+    "%W est le parrain de %N d{lors de son",
+    "",
+    ""
+  ],
+  [
+    "baptême qui a eu lieu %D}.",
+    "",
+    ""
+  ],
+  [
+    "%W est le parrain de %N d{lors de son",
+    "",
+    ""
+  ],
+  [
+    "baptême qui a eu lieu %D}.",
+    "",
+    ""
+  ],
+  [
+    "401355",
+    "FILM sentence 5",
+    ""
+  ],
+  [
+    "401356",
+    "FILM sentence 6",
+    ""
+  ],
+  [
+    "401360",
+    "ENF4 Standard Event",
+    ""
+  ],
+  [
+    "401361",
+    "ENF4 sentence 1",
+    ""
+  ],
+  [
+    "401362",
+    "ENF4 sentence 2",
+    ""
+  ],
+  [
+    "401363",
+    "ENF4 sentence 3",
+    ""
+  ],
+  [
+    "401364",
+    "ENF4 sentence 4",
+    ""
+  ],
+  [
+    "401365",
+    "ENF4 sentence 5",
+    ""
+  ],
+  [
+    "401366",
+    "ENF4 sentence 6",
+    ""
+  ],
+  [
+    "%W est le quatrième enfant de %N et de",
+    "",
+    ""
+  ],
+  [
+    "%S",
+    "",
+    ""
+  ],
+  [
+    "5ième Enfant",
+    "",
+    ""
+  ],
+  [
+    "%W est le quatrième enfant de %N et de",
+    "",
+    ""
+  ],
+  [
+    "%S",
+    "",
+    ""
+  ],
+  [
+    "5ième Enfant",
+    "",
+    ""
+  ],
+  [
+    "401370",
+    "ENF5 Standard Event",
+    ""
+  ],
+  [
+    "401371",
+    "ENF5 sentence 1",
+    ""
+  ],
+  [
+    "401372",
+    "ENF5 sentence 2",
+    ""
+  ],
+  [
+    "401373",
+    "ENF5 sentence 3",
+    ""
+  ],
+  [
+    "401374",
+    "ENF5 sentence 4",
+    ""
+  ],
+  [
+    "401375",
+    "ENF5 sentence 5",
+    ""
+  ],
+  [
+    "401376",
+    "ENF5 sentence 6",
+    ""
+  ],
+  [
+    "%W est le cinquième enfant de %N et de",
+    "",
+    ""
+  ],
+  [
+    "%S",
+    "",
+    ""
+  ],
+  [
+    "6ième Enfant",
+    "",
+    ""
+  ],
+  [
+    "%W est le cinquième enfant de %N et de",
+    "",
+    ""
+  ],
+  [
+    "%S",
+    "",
+    ""
+  ],
+  [
+    "6ième Enfant",
+    "",
+    ""
+  ],
+  [
+    "401380",
+    "ENF6 Standard Event",
+    ""
+  ],
+  [
+    "401381",
+    "ENF6 sentence 1",
+    ""
+  ],
+  [
+    "401382",
+    "ENF6 sentence 2",
+    ""
+  ],
+  [
+    "401383",
+    "ENF6 sentence 3",
+    ""
+  ],
+  [
+    "401384",
+    "ENF6 sentence 4",
+    ""
+  ],
+  [
+    "401385",
+    "ENF6 sentence 5",
+    ""
+  ],
+  [
+    "401386",
+    "ENF6 sentence 6",
+    ""
+  ],
+  [
+    "401410",
+    "LUND Standard Event",
+    ""
+  ],
+  [
+    "401411",
+    "LUND sentence 1",
+    ""
+  ],
+  [
+    "401412",
+    "LUND sentence 2",
+    ""
+  ],
+  [
+    "401413",
+    "LUND sentence 3",
+    ""
+  ],
+  [
+    "401414",
+    "LUND sentence 4",
+    ""
+  ],
+  [
+    "401415",
+    "LUND sentence 5",
+    ""
+  ],
+  [
+    "%W est le sixième enfant de %N et de %S",
+    "",
+    ""
+  ],
+  [
+    "LUNDI",
+    "",
+    ""
+  ],
+  [
+    "Le %D était un lundi",
+    "",
+    ""
+  ],
+  [
+    "%W est le sixième enfant de %N et de %S",
+    "",
+    ""
+  ],
+  [
+    "LUNDI",
+    "",
+    ""
+  ],
+  [
+    "%D était un lundi",
+    "",
+    ""
+  ],
+  [
+    "401416",
+    "LUND sentence 6",
+    ""
+  ],
+  [
+    "401420",
+    "MARD Standard Event",
+    ""
+  ],
+  [
+    "401421",
+    "MARD sentence 1",
+    ""
+  ],
+  [
+    "401422",
+    "MARD sentence 2",
+    ""
+  ],
+  [
+    "401423",
+    "MARD sentence 3",
+    ""
+  ],
+  [
+    "401424",
+    "MARD sentence 4",
+    ""
+  ],
+  [
+    "401425",
+    "MARD sentence 5",
+    ""
+  ],
+  [
+    "401426",
+    "MARD sentence 6",
+    ""
+  ],
+  [
+    "401430",
+    "MERC Standard Event",
+    ""
+  ],
+  [
+    "401431",
+    "MERC sentence 1",
+    ""
+  ],
+  [
+    "401432",
+    "MERC sentence 2",
+    ""
+  ],
+  [
+    "401433",
+    "MERC sentence 3",
+    ""
+  ],
+  [
+    "401434",
+    "MERC sentence 4",
+    ""
+  ],
+  [
+    "401435",
+    "MERC sentence 5",
+    ""
+  ],
+  [
+    "401436",
+    "MERC sentence 6",
+    ""
+  ],
+  [
+    "401440",
+    "JEUD Standard Event",
+    ""
+  ],
+  [
+    "401441",
+    "JEUD sentence 1",
+    ""
+  ],
+  [
+    "401442",
+    "JEUD sentence 2",
+    ""
+  ],
+  [
+    "401443",
+    "JEUD sentence 3",
+    ""
+  ],
+  [
+    "401444",
+    "JEUD sentence 4",
+    ""
+  ],
+  [
+    "401445",
+    "JEUD sentence 5",
+    ""
+  ],
+  [
+    "401446",
+    "JEUD sentence 6",
+    ""
+  ],
+  [
+    "401450",
+    "VEND Standard Event",
+    ""
+  ],
+  [
+    "401451",
+    "VEND sentence 1",
+    ""
+  ],
+  [
+    "401452",
+    "VEND sentence 2",
+    ""
+  ],
+  [
+    "401453",
+    "VEND sentence 3",
+    ""
+  ],
+  [
+    "401454",
+    "VEND sentence 4",
+    ""
+  ],
+  [
+    "401455",
+    "VEND sentence 5",
+    ""
+  ],
+  [
+    "401456",
+    "VEND sentence 6",
+    ""
+  ],
+  [
+    "401460",
+    "SAME Standard Event",
+    ""
+  ],
+  [
+    "401461",
+    "SAME sentence 1",
+    ""
+  ],
+  [
+    "401462",
+    "SAME sentence 2",
+    ""
+  ],
+  [
+    "401463",
+    "SAME sentence 3",
+    ""
+  ],
+  [
+    "401464",
+    "SAME sentence 4",
+    ""
+  ],
+  [
+    "401465",
+    "SAME sentence 5",
+    ""
+  ],
+  [
+    "401466",
+    "SAME sentence 6",
+    ""
+  ],
+  [
+    "401470",
+    "DIMA Standard Event",
+    ""
+  ],
+  [
+    "401471",
+    "DIMA sentence 1",
+    ""
+  ],
+  [
+    "401472",
+    "DIMA sentence 2",
+    ""
+  ],
+  [
+    "401473",
+    "DIMA sentence 3",
+    ""
+  ],
+  [
+    "401474",
+    "DIMA sentence 4",
+    ""
+  ],
+  [
+    "401475",
+    "DIMA sentence 5",
+    ""
+  ],
+  [
+    "401476",
+    "DIMA sentence 6",
+    ""
+  ],
+  [
+    "mardi",
+    "",
+    ""
+  ],
+  [
+    "Le %D était un mardi",
+    "",
+    ""
+  ],
+  [
+    "mardi",
+    "",
+    ""
+  ],
+  [
+    "%D était un mardi",
+    "",
+    ""
+  ],
+  [
+    "mercredi",
+    "",
+    ""
+  ],
+  [
+    "le %D était un mercredi",
+    "",
+    ""
+  ],
+  [
+    "mercredi",
+    "",
+    ""
+  ],
+  [
+    "%D était un mercredi",
+    "",
+    ""
+  ],
+  [
+    "jeudi",
+    "",
+    ""
+  ],
+  [
+    "le %D était un jeudi",
+    "",
+    ""
+  ],
+  [
+    "jeudi",
+    "",
+    ""
+  ],
+  [
+    "%D était un jeudi",
+    "",
+    ""
+  ],
+  [
+    "vendredi",
+    "",
+    ""
+  ],
+  [
+    "le %D était un vendredi",
+    "",
+    ""
+  ],
+  [
+    "vendredi",
+    "",
+    ""
+  ],
+  [
+    "%D était un vendredi",
+    "",
+    ""
+  ],
+  [
+    "samedi",
+    "",
+    ""
+  ],
+  [
+    "le %D était un samedi",
+    "",
+    ""
+  ],
+  [
+    "samedi",
+    "",
+    ""
+  ],
+  [
+    "%D était un samedi",
+    "",
+    ""
+  ],
+  [
+    "dimanche",
+    "",
+    ""
+  ],
+  [
+    "le %D était un dimanche",
+    "",
+    ""
+  ],
+  [
+    "dimanche",
+    "",
+    ""
+  ],
+  [
+    "%D était un dimanche",
+    "",
+    ""
+  ],
+  [
+    "401480",
+    "COUS Standard Event",
+    ""
+  ],
+  [
+    "401481",
+    "COUS sentence 1",
+    ""
+  ],
+  [
+    "401482",
+    "COUS sentence 2",
+    ""
+  ],
+  [
+    "401483",
+    "COUS sentence 3",
+    ""
+  ],
+  [
+    "401484",
+    "COUS sentence 4",
+    ""
+  ],
+  [
+    "401485",
+    "COUS sentence 5",
+    ""
+  ],
+  [
+    "401486",
+    "COUS sentence 6",
+    ""
+  ],
+  [
+    "401490",
+    "AGDC Standard Event",
+    ""
+  ],
+  [
+    "401491",
+    "AGDC sentence 1",
+    ""
+  ],
+  [
+    "401492",
+    "AGDC sentence 2",
+    ""
+  ],
+  [
+    "401493",
+    "AGDC sentence 3",
+    ""
+  ],
+  [
+    "401494",
+    "AGDC sentence 4",
+    ""
+  ],
+  [
+    "401495",
+    "AGDC sentence 5",
+    ""
+  ],
+  [
+    "401496",
+    "AGDC sentence 6",
+    ""
+  ],
+  [
+    "401500",
+    "MART Standard Event",
+    ""
+  ],
+  [
+    "401501",
+    "MART sentence 1",
+    ""
+  ],
+  [
+    "401502",
+    "MART sentence 2",
+    ""
+  ],
+  [
+    "cousinade",
+    "",
+    ""
+  ],
+  [
+    "%N assistera à la cousinade le %D",
+    "",
+    ""
+  ],
+  [
+    "cousinade",
+    "",
+    ""
+  ],
+  [
+    "%N assistera à la cousinade le %D",
+    "",
+    ""
+  ],
+  [
+    "Age décés",
+    "",
+    ""
+  ],
+  [
+    "%N est décédé dans sa %M ième année",
+    "",
+    ""
+  ],
+  [
+    "Age décés",
+    "",
+    ""
+  ],
+  [
+    "%N est décédé dans sa %M ième année",
+    "",
+    ""
+  ],
+  [
+    "%W était temoin au marriage de %N et",
+    "",
+    ""
+  ],
+  [
+    "%S",
+    "",
+    ""
+  ],
+  [
+    "401503",
+    "MART sentence 3",
+    ""
+  ],
+  [
+    "401504",
+    "MART sentence 4",
+    ""
+  ],
+  [
+    "401505",
+    "MART sentence 5",
+    ""
+  ],
+  [
+    "401506",
+    "MART sentence 6",
+    ""
+  ],
+  [
+    "401520",
+    "JUM Standard Event",
+    ""
+  ],
+  [
+    "401521",
+    "JUM sentence 1",
+    ""
+  ],
+  [
+    "401522",
+    "JUM sentence 2",
+    ""
+  ],
+  [
+    "401523",
+    "JUM sentence 3",
+    ""
+  ],
+  [
+    "401524",
+    "JUM sentence 4",
+    ""
+  ],
+  [
+    "401525",
+    "JUM sentence 5",
+    ""
+  ],
+  [
+    "401526",
+    "JUM sentence 6",
+    ""
+  ],
+  [
+    "401530",
+    "PRE Standard Event",
+    ""
+  ],
+  [
+    "401531",
+    "PRE sentence 1",
+    ""
+  ],
+  [
+    "401532",
+    "PRE sentence 2",
+    ""
+  ],
+  [
+    "401533",
+    "PRE sentence 3",
+    ""
+  ],
+  [
+    "401534",
+    "PRE sentence 4",
+    ""
+  ],
+  [
+    "401535",
+    "PRE sentence 5",
+    ""
+  ],
+  [
+    "401536",
+    "PRE sentence 6",
+    ""
+  ],
+  [
+    "Autre prénoms",
+    "",
+    ""
+  ],
+  [
+    "Les autres prénoms de %N sont : %M",
+    "",
+    ""
+  ],
+  [
+    "Autre prénoms",
+    "",
+    ""
+  ],
+  [
+    "Les autres prénoms de %N sont : %M",
+    "",
+    ""
+  ]
+]

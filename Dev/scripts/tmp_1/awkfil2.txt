@@ -1,0 +1,47 @@
+BEGIN    { moisa = "JanFebMarAprMayJunJulAugSepOctNovDec"
+           print "DATE;T1/nb lien;T1/debut;T1/fin;T1/durée;T2/nb carte;T2/nb rejet;T2/debut;T2/fin;T2/durée;T3/debut;T3/fin;T3/durée;T'1/nb lien;T'1/nb carte;T'1/debut;T'1/fin;T'1/durée;T'2/nb carte;T'2/nb rejet;T'2/debut;T'2/fin;T'2/durée;T'3/debut;T'3/fin;T'3/durée;OUVERTURE 3IT;Ratio Article;Ratio Gamme"  > "res1.csv"
+                  }
+{split ( $0, tab) }
+lec == "0" && fini == "1" { 
+           for (f = 1; f <28; f++ ) {printf ("%s;", result[f]) >> "res1.csv" }
+           printf ("%.1d,%-4d;%.1d,%-4d", int(result[5]/(result[2]/100)), result[5]%(result[2]/100),int(result[18]/(result[14]/10)) , result[18]%(result[14]/10)) >> "res1.csv"   
+           print " " >> "res1.csv" 
+           for (f in result ) {delete result[f] }
+           fini = "0"
+            next
+          }
+$1 == "COMPTE-RENDU" { 
+                       dat = $6" "$7" "$8 ; lec = "1"
+                       mois = (index (moisa,$7) -1) / 3
+                       mois = mois + 1
+                       fini = "0" 
+                       result[1] = $6"/"mois"/"$8}
+lec == "0" && fini == "0"   {next}
+$1 == "OUVERTURE" { if ($3= "3IT") { 
+                                     fini = "1" 
+                                     f = 26 + 0}
+                     }
+
+$1 == "T1" { 
+             sgdt = "1"
+             if ($2 == "GAMME") {t ="'1" 
+                                 p = 10 + 0
+                                 f = 14 + 0 } 
+             else {t = "1" ; p = 7 + 0 ; f = 2 + 0  }
+                   }
+$1 == "T2" {if ($2 == "GAMME") {t ="'2" ; p = 6   + 0 ; f = 19 + 0  }
+                      else { t = "2" ; p = 6 + 0 ; f = 6 +0 }
+                      }
+$1 == "T3" {if ($2 == "GAMME") {t ="'3"; f = 23 + 0}
+                        else { t ="3" ; f =10 + 0}
+                      }
+$1 == "Nombre" && sgdt == "1" { if  ($4 == "rejetes" ) { p = 5 + 0; f= f+1}
+                 if  ($4 == "total" ) {p = 6 + 0 ; f = f + 1}
+                  result[f] = tab[p] 
+                } 
+$1 == "Demarrage" && sgdt == "1" {split ($0, d," : "); result[f + 1] = d[2]; f = f + 1
+                    if (fini == "1") {lec = "0";sgdt = "0"} }
+$1 == "Fin"  && sgdt == "1" { split ($0, d," : ") ; result[f + 1] = d[2]; f = f + 1 }
+$1 == "Duree" && sgdt == "1" { split ($0, d," : ") ; split(d[2], dd,"h|mn"); delai = dd[1] * 60 + dd[2] ; result[f + 1] = delai; f = f + 1 
+                                             }
+END  {print "fin de traitement"}

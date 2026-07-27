@@ -1,0 +1,810 @@
+{
+  "DEAT": {
+    "Standard Event": "Death",
+    "M": "%N died %D m{of} %M p{at} %P.",
+    "WM": "%W witnessed the death of %N %D m{of} %M p{at} %P.",
+    "F": "%N died %D m{of} %M p{at} %P.",
+    "WF": "%W witnessed the death of %N %D m{of} %M p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "ADDR": {
+    "Standard Event": "Address",
+    "M": "%N lived %D a{at} %A %M.",
+    "WM": "%W witnessed the address of %N who lived %D a{at} %A.",
+    "F": "%N lived %D a{at} %A %M.",
+    "WF": "%W witnessed the address of %N who lived %D a{at} %A.",
+    "Couple": "%N s{and} %S lived %D a{at} %A %M.",
+    "WCouple": "%W witnessed the address of %N s{and} %S who lived %D a{at} %A."
+  },
+  "ADOP": {
+    "Standard Event": "Adoption",
+    "M": "%N was adopted %D p{at} %P.",
+    "WM": "%W witnessed the adoption of %N %D p {at} %P.",
+    "F": "%N was adopted %D p{at} %P.",
+    "WF": "%W witnessed the adoption of %N %D p {at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "NALT": {
+    "Standard Event": "Alternate Name (unofficial name) Language Report for French",
+    "M": "%N has an alternate name of %M d{(%D)}.",
+    "WM": "%W witnessed the alternate name of %N which is %M d{(%D)}.",
+    "F": "%N has an alternate name of %M d{(%D)}.",
+    "WF": "%W witnessed the alternate name of %N which is %M d{(%D)}.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "AFN": {
+    "Standard Event": "Ancestral File Number",
+    "M": "%N has an Ancestral File Number (AFN) of %M d{(%D)}.",
+    "WM": "%W witnessed the Ancestral File Number (AFN) of %N which is %M d{(%D)}.",
+    "F": "%N has an Ancestral File Number (AFN) of %M d{(%D)}.",
+    "WF": "%W witnessed the Ancestral File Number (AFN) of %N which is %M d{(%D)}.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "ANUL": {
+    "Standard Event": "Annulment",
+    "M": "%N and %S had their marriage annuled %D p{at} %P.",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S had their marriage annuled %D p{at} %P.",
+    "WCouple": "%W witnessed the marriage annulment of %N and %S %D p{at} %P."
+  },
+  "ARVL": {
+    "Standard Event": "Arrival",
+    "M": "%N arrived %D p{at} %P.",
+    "WM": "%W witnessed the arrival of %N %D p{at} %P.",
+    "F": "%N arrived %D p{at} %P.",
+    "WF": "%W witnessed the arrival of %N %D p{at} %P.",
+    "Couple": "%N s{and} %S arrived %D p{at} %P.",
+    "WCouple": "%W witnessed the arrival of %N s{and} %S %D p{at} %P."
+  },
+  "BAPM": {
+    "Standard Event": "Baptism (cannot substitute for Birth)",
+    "M": "%N was baptised %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed the baptism of %N d{on} %D p{at} %P m{by} %M.",
+    "F": "%N was baptised %D p{at} %P m{by} %M.",
+    "WF": "%W witnessed the baptism of %N d{on} %D p{at} %P m{by} %M.",
+    "Couple": "",
+    "WCouple": "Language Report for French"
+  },
+  "BAPL": {
+    "Standard Event": "Baptism (LDS)",
+    "M": "%N was baptised into the LDS Church %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed the baptism of %N into the LDS Church %D p{at} %P m{by} %M.",
+    "F": "%N was baptised into the LDS Church %D p{at} %P m{by} %M.",
+    "WF": "%W witnessed the baptism of %N into the LDS Church %D p{at} %P m{by} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "BARM": {
+    "Standard Event": "Bar Mitzvah",
+    "M": "%N had a Bar Mitzvah %D p{at} %P.",
+    "WM": "%W witnessed the Bar Mitzvah of %N %D p{at} %P.",
+    "F": "",
+    "WF": "",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "BASM": {
+    "Standard Event": "Bas Mitzvah",
+    "M": "",
+    "WM": "",
+    "F": "%N had a Bas Mitzvah %D p{at} %P.",
+    "WF": "%W witness the Bas Mitzvah of %N %D p {at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "BLES": {
+    "Standard Event": "Blessing",
+    "M": "%N was blessed %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed the blessing of %N %D p {at} %P m{by} %M.",
+    "F": "%N was blessed %D p{at} %P m{by} %M.",
+    "WF": "%W witnessed the blessing of %N %D p {at} %P m{by} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "BLSL": {
+    "Standard Event": "Blessing (LDS)",
+    "M": "%N was blessed in the LDS Church %D p {at} %P m{by} %M.",
+    "WM": "%W witnessed the blessing of %N in the LDS Church %D p{at} %P m{by} %M.",
+    "F": "%N was blessed in the LDS Church %D p {at} %P m{by} %M.",
+    "WF": "%W witnessed the blessing of %N in the LDS Church %D p{at} %P m{by} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "BURI": {
+    "Standard Event": "Burial Language Report for French",
+    "M": "%N was buried %D p{at} %P.",
+    "WM": "%W witnessed the burial of %N %D p{at} %P.",
+    "F": "%N was buried %D p{at} %P.",
+    "WF": "%W witnessed the burial of %N %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "BUSN": {
+    "Standard Event": "Business Startup",
+    "M": "%N started a business %D p{at} %P m {called} %M.",
+    "WM": "%W witnessed the business startup of %N %D p{at} %P m{(the business was called} %M m{)}.",
+    "F": "%N started a business %D p{at} %P m {called} %M.",
+    "WF": "%W witnessed the business startup of %N %D p{at} %P m{(the business was called} %M m{)}.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "CANC": {
+    "Standard Event": "Cancellation of Sealing",
+    "M": "%N and %S had their sealing cancelled %D p{at} %P.",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S had their sealing cancelled %D p{at} %P.",
+    "WCouple": "%W witnessed the cancellation of sealing for %N and %S %D p{at} %P."
+  },
+  "CAST": {
+    "Standard Event": "Caste",
+    "M": "%N belonged to the %M caste.",
+    "WM": "%N belonged to the %M caste - as witnessed by %W.",
+    "F": "%N belonged to the %M caste.",
+    "WF": "%N belonged to the %M caste - as witnessed by %W.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "CENS": {
+    "Standard Event": "Census",
+    "M": "%N was recorded in the census %D p{at} %P.",
+    "WM": "%W witnessed the recording in the census of %N %D p{at} %P.",
+    "F": "%N was recorded in the census %D p{at} %P.",
+    "WF": "%W witnessed the recording in the census of %N %D p{at} %P.",
+    "Couple": "Language Report for French",
+    "WCouple": ""
+  },
+  "CHRA": {
+    "Standard Event": "Christening (Adult Baptism)",
+    "M": "%N was christened (as an adult) %D p{at} %P.",
+    "WM": "%W witnessed the christening of %N (as an adult) %D p{at} %P.",
+    "F": "%N was christened (as an adult) %D p{at} %P.",
+    "WF": "%W witnessed the christening of %N (as an adult) %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "CHR": {
+    "Standard Event": "Christening (Infant, may substitute for birth)",
+    "M": "%N was christened %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed the christening of %N %D p{at} %P m{by} %M.",
+    "F": "%N was christened %D p{at} %P m{by} %M.",
+    "WF": "%W witnessed the christening of %N %D p{at} %P m{by} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "COLL": {
+    "Standard Event": "College",
+    "M": "%N attended college %D p{at} %P m{and majored in} %M.",
+    "WM": "%W witnessed the college attendance of %N %D p{at} %P m{majoring in} %M.",
+    "F": "%N attended college %D p{at} %P m{and majored in} %M.",
+    "WF": "%W witnessed the college attendance of %N %D p{at} %P m{majoring in} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "CONF": {
+    "Standard Event": "Confirmation",
+    "M": "%N was confirmed %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed the confirmation of %N %D p{at} %P m{by} %M.",
+    "F": "%N was confirmed %D p{at} %P m{by} %M.",
+    "WF": "%W witnessed the confirmation of %N %D p{at} %P m{by} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "CONL": {
+    "Standard Event": "Confirmation (LDS)",
+    "M": "%N was confirmed into the LDS Church %D p{at} %P m{by} %M. Language Report for French",
+    "WM": "%W witnessed the confirmation of %N into the LDS Church %D p{at} %P m{by} %M.",
+    "F": "%N was confirmed into the LDS Church %D p{at} %P m{by} %M.",
+    "WF": "%W witnessed the confirmation of %N into the LDS Church %D p{at} %P m{by} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "CREM": {
+    "Standard Event": "Cremation",
+    "M": "%N was cremated %D p{at} %P.",
+    "WM": "%W witnessed the cremation of %N %D p {at} %P.",
+    "F": "%N was cremated %D p{at} %P.",
+    "WF": "%W witnessed the cremation of %N %D p {at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "DPRT": {
+    "Standard Event": "Departure",
+    "M": "%N departed %D p{from} %P.",
+    "WM": "%W witnessed the departure of %N %D p {from} %P.",
+    "F": "%N departed %D p{from} %P.",
+    "WF": "%W witnessed the departure of %N %D p {from} %P.",
+    "Couple": "%N s{and} %S departed %D p{from} %P.",
+    "WCouple": "%W witnessed the departure of %N s{and} %S %D p{from} %P."
+  },
+  "DESC": {
+    "Standard Event": "Description",
+    "M": "%N was described as %M d{on} %D.",
+    "WM": "%W witnessed the description of %N as %M d{on} %D.",
+    "F": "%N was described as %M d{on} %D.",
+    "WF": "%W witnessed the description of %N as %M d{on} %D.",
+    "Couple": "",
+    "WCouple": "",
+    "Event": "Divorce",
+    "": "%W witnessed the divorce of %N and %S %D p{at} %P."
+  },
+  "DIVF": {
+    "Standard Event": "Divorce Filing",
+    "M": "%N and %S filed for divorce %D p{at} %P. Language Report for French",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S filed for divorce %D p{at} %P.",
+    "WCouple": ""
+  },
+  "EDUC": {
+    "Standard Event": "Education",
+    "M": "%N was educated %D p{at} %P m {majoring in} %M.",
+    "WM": "%W witnessed the education of %N %D p {at} %P m{majoring in} %M.",
+    "F": "%N was educated %D p{at} %P m {majoring in} %M.",
+    "WF": "%W witnessed the education of %N %D p {at} %P m{majoring in} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "ELEM": {
+    "Standard Event": "Elementary School Attendance",
+    "M": "%N attended Elementary School %D p{at} %P.",
+    "WM": "%W witnessed the Elementary School attendance of %N %D p{at} %P.",
+    "F": "%N attended Elementary School %D p{at} %P.",
+    "WF": "%W witnessed the Elementary School attendance of %N %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "EMIG": {
+    "Standard Event": "Emigration",
+    "M": "%N emigrated %D p{from} %P.",
+    "WM": "%W witnessed the emigration of %N %D p{from} %P.",
+    "F": "%N emigrated %D p{from} %P.",
+    "WF": "%W witnessed the emigration of %N %D p{from} %P.",
+    "Couple": "%N s{and} %S emigrated %D p{from} %P.",
+    "WCouple": "%W witnessed the emigration of %N s {and} %S %D p{from} %P."
+  },
+  "EMPL": {
+    "Standard Event": "Employment",
+    "M": "%N was employed %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed the employment of %N %D p{at} %P m{by} %M.",
+    "F": "%N was employed %D p{at} %P m{by} %M.",
+    "WF": "%W witnessed the employment of %N %D p{at} %P m{by} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "ENDL": {
+    "Standard Event": "Endowment (LDS) Language Report for French",
+    "M": "%N was endowed %D p{at} %P.",
+    "WM": "%W witnessed the endowment of %N %D p{at} %P.",
+    "F": "%N was endowed %D p{at} %P.",
+    "WF": "%W witnessed the endowment of %N %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "ENGA": {
+    "Standard Event": "Engagement of Marriage",
+    "M": "%N and %S were engaged to be married %D p{at} %P.",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S were engaged to be married %D p{at} %P.",
+    "WCouple": "%W witnessed the marriage engagement of %N and %S %D p{at} %P."
+  },
+  "BOUP": {
+    "Standard Event": "Estate Inventory Proceedings",
+    "M": "%N had an estate inventory %D p{at} %P.",
+    "WM": "%W witnessed the estate inventory of %N %D p{at} %P.",
+    "F": "%N had an estate inventory %D p{at} %P.",
+    "WF": "%W witnessed the estate inventory of %N %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "EXCO": {
+    "Standard Event": "Excommunication",
+    "M": "%N was excommunicated %D p{at} %P.",
+    "WM": "%W witnessed the excommunication of %N %D p{at} %P.",
+    "F": "%N was excommunicated %D p{at} %P.",
+    "WF": "%W witnessed the excommunication of %N %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "FCOM": {
+    "Standard Event": "First Communion",
+    "M": "%N received first communion %D p{at} %P.",
+    "WM": "%W witnessed the first communion of %N %D p{at} %P.",
+    "F": "%N received first communion %D p{at} %P.",
+    "WF": "%W witnessed the first communion of %N %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "FDAT": {
+    "Standard Event": "First Date",
+    "M": "Language Report for French",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S had their first date %D p{at} %P.",
+    "WCouple": "%W witnessed the first date of %N and %S %D p{at} %P."
+  },
+  "GRAD": {
+    "Standard Event": "Graduation",
+    "M": "%N graduated %D p{from} %P m{with a degree in} %M.",
+    "WM": "%W witnessed the graduation of %N %D p{from} %P m{with a degree in} %M.",
+    "F": "%N graduated %D p{from} %P m{with a degree in} %M.",
+    "WF": "%W witnessed the graduation of %N %D p{from} %P m{with a degree in} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "HSCH": {
+    "Standard Event": "High School Attendance",
+    "M": "%N attended High School %D p{at} %P.",
+    "WM": "%W witnessed the High School attendance of %N %D p{at} %P.",
+    "F": "%N attended High School %D p{at} %P.",
+    "WF": "%W witnessed the High School attendance of %N %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "HREL": {
+    "Standard Event": "Hospital Release",
+    "M": "%N was released from the hospital %D p {at} %P.",
+    "WM": "%W witnesssed %N released from the hospital %D p{at} %P.",
+    "F": "%N was released from the hospital %D p {at} %P.",
+    "WF": "%W witnesssed %N released from the hospital %D p{at} %P.",
+    "Couple": "",
+    "WCouple": "",
+    "Event": "Immigration Language Report for French",
+    "": "%W witnessed the immigration of %N s {and} %S %D p{to} %P."
+  },
+  "IMMU": {
+    "Standard Event": "Immunization",
+    "M": "%N recieved immunizations %D p{at} %P.",
+    "WM": "%W witnessed that %N recieved immunizations %D p{at} %P.",
+    "F": "%N recieved immunizations %D p{at} %P.",
+    "WF": "%W witnessed that %N recieved immunizations %D p{at} %P.",
+    "Couple": "",
+    "WCouple": "",
+    "Event": "Lived",
+    "": "%w witnessed that %N s{and} %S lived %D p{at} %P."
+  },
+  "LTOG": {
+    "Standard Event": "Lived Together (unmarried)",
+    "M": "",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S lived together %D p{at} %P.",
+    "WCouple": "%W witnessed that %N and %S lived together %D p{at} %P."
+  },
+  "MARR": {
+    "Standard Event": "Marriage",
+    "M": "",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S were married %D p{at} %P m {by} %M.",
+    "WCouple": "%W witnessed %N and %S get married %D p{at} %P m{by} %M."
+  },
+  "MARB": {
+    "Standard Event": "Marriage Bann",
+    "M": "Language Report for French",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S had their marriage bann %D p{at} %P.",
+    "WCouple": "%W witnessed that %N and %S had their marriage bann %D p{at} %P."
+  },
+  "MARC": {
+    "Standard Event": "Marriage Contract",
+    "M": "",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S entered into a marriage contract %D p{at} %P.",
+    "WCouple": "%W witnessed that %N and %S entered into a marriage contract %D p{at} %P."
+  },
+  "MARS": {
+    "Standard Event": "Marriage Settlement",
+    "M": "",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S had a marriage settlement %D p{at} %P.",
+    "WCouple": "%W witnessed the marriage settlement of %N and %S %D p{at} %P."
+  },
+  "MEDI": {
+    "Standard Event": "Medical Condition",
+    "M": "%N had a medical condition %D p{at} %P m{of} %M.",
+    "WM": "%W witnessed that %N had a medical condition %D p{at} %P m{of} %M.",
+    "F": "%N had a medical condition %D p{at} %P m{of} %M.",
+    "WF": "%W witnessed that %N had a medical condition %D p{at} %P m{of} %M.",
+    "Couple": "",
+    "WCouple": "",
+    "Event": "Military",
+    "": ""
+  },
+  "MSRD": {
+    "Standard Event": "Military Service Discharge",
+    "M": "%N was discharged from the %M %D p{at} %P. Language Report for French",
+    "WM": "%W witnessed %N discharged from the %M %D p{at} %P.",
+    "F": "%N was discharged from the %M %D p{at} %P.",
+    "WF": "%W witnessed %N discharged from the %M %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "MSRV": {
+    "Standard Event": "Military Service Entered",
+    "M": "%N entered the %M %D p{at} %P.",
+    "WM": "%W witnessed %N enter the %M %D p{at} %P.",
+    "F": "%N entered the %M %D p{at} %P.",
+    "WF": "%W witnessed %N enter the %M %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "MISS": {
+    "Standard Event": "Mission",
+    "M": "%N went on a mission %D p{to the} %P.",
+    "WM": "%W witnessed %N go on a mission %D p {to the} %P.",
+    "F": "%N went on a mission %D p{to the} %P.",
+    "WF": "%W witnessed %N go on a mission %D p {to the} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "MOVE": {
+    "Standard Event": "Moved",
+    "M": "%N moved %D p{to} %P.",
+    "WM": "%W witnessed that %N moved %D p{to} %P.",
+    "F": "%N moved %D p{to} %P.",
+    "WF": "%W witnessed that %N moved %D p{to} %P.",
+    "Couple": "%N s{and} %S moved %D p{to} %P.",
+    "WCouple": "%W witnessed that %N s{and} %S moved %D p{to} %P."
+  },
+  "NMCH": {
+    "Standard Event": "Name Change (Legal or Official)",
+    "M": "%N had his name changed %D p{at} %P m{to} %M.",
+    "WM": "%W witnessed the name change of %N %D p{at} %P m{to} %M.",
+    "F": "%N had her name changed %D p{at} %P m{to} %M.",
+    "WF": "%W witnessed the name change of %N %D p{at} %P m{to} %M.",
+    "Couple": "",
+    "WCouple": "",
+    "Event": "Nationality",
+    "": ""
+  },
+  "NATU": {
+    "Standard Event": "Naturalization",
+    "M": "%N was naturalized %D p{at} %P.",
+    "WM": "%W witnessed the naturalization of %N %D p{at} %P.",
+    "F": "%N was naturalized %D p{at} %P.",
+    "WF": "%W witnessed the naturalization of %N %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "NOTM": {
+    "Standard Event": "Not Married",
+    "M": "",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S were not married %D p{at} %P.",
+    "WCouple": "%W witnessed that %N and %S were not married %D p{at} %P."
+  },
+  "NURS": {
+    "Standard Event": "Nursery Record",
+    "M": "%N had a nursery record %D p{at} %P.",
+    "WM": "%W witnessed %N's nursery record %D p {at} %P.",
+    "F": "%N had a nursery record %D p{at} %P.",
+    "WF": "%W witnessed %N's nursery record %D p {at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "OCCU": {
+    "Standard Event": "Occupation",
+    "M": "%N's occupation was %M %D p{at} %P.",
+    "WM": "%W witnessed %N's occupation of %M %D p{at} %P.",
+    "F": "%N's occupation was %M %D p{at} %P.",
+    "WF": "%W witnessed %N's occupation of %M %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "ODEA": {
+    "Standard Event": "Ordained Deacon (LDS)",
+    "M": "%N was ordained a Deacon in the LDS Church %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed %N ordained a Deacon in the LDS Church %D p{at} %P m{by} %M. Language Report for French",
+    "F": "",
+    "WF": "",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "OTEA": {
+    "Standard Event": "Ordained Teacher (LDS)",
+    "M": "%N was ordained a Teacher in the LDS Church %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed %N being ordained a Teacher in the LDS Church %D p{at} %P m{by} %M.",
+    "F": "",
+    "WF": "",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "OPRI": {
+    "Standard Event": "Ordained Priest (LDS)",
+    "M": "%N was ordained a Priest in the LDS Church %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed %N ordained a Priest in the LDS Church %D p{at} %P m{by} %M.",
+    "F": "",
+    "WF": "",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "OELD": {
+    "Standard Event": "Ordained Elder (LDS)",
+    "M": "%N was ordained an Elder in the LDS Church %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed %N ordained an Elder in the LDS Church %D p{at} %P m{by} %M.",
+    "F": "",
+    "WF": "",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "OSEV": {
+    "Standard Event": "Ordained Seventy (LDS)",
+    "M": "%N was ordained a Seventy in the LDS Church %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed %N ordained a Seventy in the LDS Church %D p{at} %P m{by} %M.",
+    "F": "",
+    "WF": "",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "OHPR": {
+    "Standard Event": "Ordained High Priest (LDS)",
+    "M": "%N was ordained a High Priest in the LDS Church %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed %N ordained a High Priest in the LDS Church %D p{at} %P m{by} %M.",
+    "F": "Language Report for French",
+    "WF": "",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "ORDN": {
+    "Standard Event": "Ordination",
+    "M": "%N was ordained %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed the ordination of %N %D p {at} %P m{by} %M.",
+    "F": "%N was ordained %D p{at} %P m{by} %M.",
+    "WF": "%W witnessed the ordination of %N %D p {at} %P m{by} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "ORDL": {
+    "Standard Event": "Ordination (LDS)",
+    "M": "%N was ordained in the LDS Church %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed the ordination of %N in the LDS Church %D p{at} %P m{by} %M.",
+    "F": "",
+    "WF": "",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "RFN": {
+    "Standard Event": "Permanent Record File Number",
+    "M": "%N has a permanent record file number m{of} %M d{(%D)}.",
+    "WM": "%W witnessed that %N has a permanent record file number m{of} %M d{(%D)}.",
+    "F": "%N has a permanent record file number m{of} %M d{(%D)}.",
+    "WF": "%W witnessed that %N has a permanent record file number m{of} %M d{(%D)}.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "PROB": {
+    "Standard Event": "Probation of Will",
+    "M": "%N had a will that was probated %D p{at} %P.",
+    "WM": "%W witnessed the will probation of %N %D p{at} %P.",
+    "F": "%N had a will that was probated %D p{at} %P.",
+    "WF": "%W witnessed the will probation of %N %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "PROP": {
+    "Standard Event": "Property",
+    "M": "%N owned property %D p{at} %P.",
+    "WM": "%W witnessed the property ownership of %N %D p{at} %P. Language Report for French",
+    "F": "%N owned property %D p{at} %P.",
+    "WF": "%W witnessed the property ownership of %N %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "PURC": {
+    "Standard Event": "Purchased",
+    "M": "%N purchased %M %D p{at} %P.",
+    "WM": "%W witnessed %N purchase %M %D p {at} %P.",
+    "F": "%N purchased %M %D p{at} %P.",
+    "WF": "%W witnessed %N purchase %M %D p {at} %P.",
+    "Couple": "",
+    "WCouple": "",
+    "Event": "Religion",
+    "": ""
+  },
+  "RESE": {
+    "Standard Event": "Resealed (LDS ordinance)",
+    "M": "",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S were resealed %D p{at} %P.",
+    "WCouple": "%W witnessed %N and %S resealed %D p{at} %P."
+  },
+  "RESI": {
+    "Standard Event": "Residence",
+    "M": "%N resided %D p{at} %P.",
+    "WM": "%W witnessed that %N resided %D p{at} %P.",
+    "F": "%N resided %D p{at} %P.",
+    "WF": "%W witnessed that %N resided %D p{at} %P.",
+    "Couple": "%N s{and} %S resided %D p{at} %P.",
+    "WCouple": "%W witnessed that %N s{and} %S resided %D p{at} %P.",
+    "Event": "Retirement",
+    "": ""
+  },
+  "SCHL": {
+    "Standard Event": "School Attendance",
+    "M": "%N attended school %D p{at} %P.",
+    "WM": "%W witnessed %N attend school %D p{at} %P.",
+    "F": "%N attended school %D p{at} %P.",
+    "WF": "%W witnessed %N attend school %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "SLGC": {
+    "Standard Event": "Sealed to Parents (LDS)",
+    "M": "%N was sealed to his parents %D p{at} %P.",
+    "WM": "%W witnessed %N get sealed to his parents %D p{at} %P.",
+    "F": "%N was sealed to her parents %D p{at} %P.",
+    "WF": "%W witnessed %N get sealed to her parents %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "SLGS": {
+    "Standard Event": "Sealed to Spouse (LDS)",
+    "M": "",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S were sealed together %D p {at} %P.",
+    "WCouple": "%W witnessed %N and %S sealed together %D p{at} %P."
+  },
+  "SEPA": {
+    "Standard Event": "Seperation (of Husband and Wife)",
+    "M": "",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S were seperated %D p{at} %P.",
+    "WCouple": "%W witnessed the seperation of %N and %S %D p{at} %P."
+  },
+  "SOCS": {
+    "Standard Event": "Social Security Number (CFT-Win)",
+    "M": "%N had a Social Security Number m{of} %M d{(%D)}.",
+    "WM": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}.",
+    "F": "%N had a Social Security Number m{of} %M d{(%D)}. Language Report for French",
+    "WF": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "SSN": {
+    "Standard Event": "Social Security Number (GED Std)",
+    "M": "%N had a Social Security Number m{of} %M d{(%D)}.",
+    "WM": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}.",
+    "F": "%N had a Social Security Number m{of} %M d{(%D)}.",
+    "WF": "%W witnessed the Social Security Number of %N m{of} %M d{(%D)}.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "TXPY": {
+    "Standard Event": "Taxpayer",
+    "M": "%N paid taxes %D p{at} %P.",
+    "WM": "%W witnessed %N pay taxes %D p{at} %P.",
+    "F": "%N paid taxes %D p{at} %P.",
+    "WF": "%W witnessed %N pay taxes %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "PHON": {
+    "Standard Event": "Telephone Number",
+    "M": "%N had a telephone number m{of} %M p {at} %P d{(%D)}.",
+    "WM": "%W witnessed the telephone number of %N m{of} %M p{at} %P d{(%D)}.",
+    "F": "%N had a telephone number m{of} %M p {at} %P d{(%D)}.",
+    "WF": "%W witnessed the telephone number of %N m{of} %M p{at} %P d{(%D)}.",
+    "Couple": "",
+    "WCouple": "",
+    "Event": "Trip or Vacation",
+    "": ""
+  },
+  "REFN": {
+    "Standard Event": "User Reference Number",
+    "M": "%N had a User Reference Number m{of} %M d{(%D)}.",
+    "WM": "%W witnessed the User Reference Number of %N m{of} %M d{(%D)}.",
+    "F": "%N had a User Reference Number m{of} %M d{(%D)}. Language Report for French",
+    "WF": "%W witnessed the User Reference Number of %N m{of} %M d{(%D)}.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "ANIV": {
+    "Standard Event": "Wedding Anniversary",
+    "M": "",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "%N and %S had a wedding anniversary %D p{at} %P.",
+    "WCouple": "%W witnessed the wedding anniversary of %N and %S %D p{at} %P."
+  },
+  "WILL": {
+    "Standard Event": "Will",
+    "M": "%N signed a will %D p{at} %P.",
+    "WM": "%W witnessed the signing of a will by %N %D p{at} %P.",
+    "F": "%N signed a will %D p{at} %P.",
+    "WF": "%W witnessed the signing of a will by %N %D p{at} %P.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "WITN": {
+    "Standard Event": "Witness",
+    "M": "[Witness is a special event. No sentences are created here. There are special \"witness\" sentences in every other standard event.]",
+    "WM": "",
+    "F": "",
+    "WF": "",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "PATB": {
+    "Standard Event": "Patriarchal Blessing (LDS)",
+    "M": "%N was given a patriarchal blessing %D p{at} %P m{by} %M.",
+    "WM": "%W witnessed the patriarchal blessing given to %N %D p{at} %P m{by} %M.",
+    "F": "%N was given a patriarchal blessing %D p{at} %P m{by} %M.",
+    "WF": "%W witnessed the patriarchal blessing given to %N %D p{at} %P m{by} %M.",
+    "Couple": "",
+    "WCouple": ""
+  },
+  "IDNO": {
+    "Standard Event": "Identification Number",
+    "sentence 1": "%N has an Identification Number %D p{of} %P.",
+    "sentence 2": "%W witnessed that %N has an Identification Number %D p{of} %P. Language Report for French",
+    "sentence 3": "%N has an Identification Number %D p{of} %P.",
+    "sentence 4": "%W witnessed that %N has an Identification Number %D p{of} %P.",
+    "sentence 5": "",
+    "sentence 6": ""
+  },
+  "CLM": {
+    "Standard Event": "Common Law Marriage",
+    "sentence 1": "",
+    "sentence 2": "",
+    "sentence 3": "",
+    "sentence 4": "",
+    "sentence 5": "%N and %S were married by common law %D p{at} %P m{by} %M.",
+    "sentence 6": "%W witnessed the common law marriage of %N and %S %D p{at} %P m{by} %M."
+  },
+  "ASHS": {
+    "Standard Event": "Ashes Scattered",
+    "sentence 1": "%N's ashes were scattered %D p{at} %P m{by} %M.",
+    "sentence 2": "%W witnessed %N's ashes scattered %D p{at} %P m{by} %M.",
+    "sentence 3": "%N's ashes were scattered %D p{at} %P m{by} %M.",
+    "sentence 4": "%W witnessed %N's ashes scattered %D p{at} %P m{by} %M.",
+    "sentence 5": "",
+    "sentence 6": ""
+  },
+  "FUNL": {
+    "Standard Event": "Funeral",
+    "sentence 1": "%N's funeral was arranged %D p{at} %P m{by} %M.",
+    "sentence 2": "%W witnessed %N's funeral arranged %D p{at} %P m{by} %M.",
+    "sentence 3": "%N's funeral was arranged %D p{at} %P m{by} %M.",
+    "sentence 4": "%W witnessed %N's funeral arranged %D p{at} %P m{by} %M.",
+    "sentence 5": "",
+    "sentence 6": ""
+  },
+  "RMC": {
+    "Standard Event": "Religious Marriage Ceremony",
+    "sentence 1": "",
+    "sentence 2": "",
+    "sentence 3": "",
+    "sentence 4": "",
+    "sentence 5": "%N and %S were married in a religious ceremony %D p{at} %P m{by} %M.",
+    "sentence 6": "%W witnessed %N and %S get married in a religious ceremony %D p{at} %P m{by} %M."
+  }
+}

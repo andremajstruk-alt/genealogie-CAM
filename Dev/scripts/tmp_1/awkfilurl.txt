@@ -1,0 +1,13 @@
+ /Principal:/ && (NR > 1) {printf ("%s;%s;%s;%s;\n", qui, pour,quoi, url) }
+/Subject:/ { split ( $0, t, ":") 
+                        quoi = t[2] }
+/SendTo:/ {
+                       pourtmp = substr($0, index($0,"CN=") + 3)
+                        pour = substr(pourtmp,1, index(pourtmp,"/O=")-1)
+                       }
+ /From:/ {quitmp = substr($0, index($0,"CN=") + 3)
+                    qui = substr(quitmp,1, index(quitmp,"/O=")-1 )
+                          }
+ /http:/   { url = substr($0 , 1 ,  (index ($0, "&titre") >0 ? match($0,"&titre") : length($0)))
+                        }
+END { printf ("%s;%s;%s;%s;\n", qui, pour,quoi, url) }

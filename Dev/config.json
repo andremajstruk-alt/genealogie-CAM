@@ -1,0 +1,16 @@
+{
+  "bases": [
+    "C:/PERSO/genealogie/CAM/bases/dev/genealogie.db",
+    "C:/PERSO/genealogie/CAM/utilitaires/test6.db",
+    "C:/PERSO/genealogie/CAM/utilitaires/test5.db",
+    "C:/PERSO/genealogie/CAM/bases/dev/genealogieV2.db",
+    "C:/PERSO/genealogie/CAM/bases/dev/genealogieV10.db"
+  ],
+  "profil": {
+    "base_active": "C:/PERSO/genealogie/CAM/bases/dev/genealogieV10.db",
+    "dernier_id": "27",
+    "fenetre_largeur": 900,
+    "fenetre_hauteur": 600
+  },
+  "last_id": 27
+}

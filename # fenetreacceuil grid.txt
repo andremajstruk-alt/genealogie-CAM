@@ -1,0 +1,211 @@
+# fenetreacceuil grid
+import tkinter as tk
+from tkinter import messagebox, filedialog
+import os
+
+class FenetreAccueil(tk.Tk):
+    def __init__(self, parent, on_select_db):
+        super().__init__()
+        self.title("Sélection de la base")
+        self.geometry("500x300")
+
+        self.bases = charger_config("bases")
+        self.on_select_db = on_select_db
+        
+        # === CONFIGURATION GRID PRINCIPALE ===
+        self.grid_rowconfigure(0, weight=1)    # Listbox extensible
+        self.grid_rowconfigure(1, weight=0)    # Boutons fixes
+        self.grid_columnconfigure(0, weight=1)
+        
+        # === LISTBOX ===
+        self.listbox = tk.Listbox(self, selectmode=tk.SINGLE, bg="palegreen")
+        self.listbox.grid(row=0, column=0, sticky='nsew', padx=10, pady=10)
+        self.remplir_listbox()
+        
+        # === BARRE DE BOUTONS ===
+        frame_btn = tk.Frame(self, bg="gray70")
+        frame_btn.grid(row=1, column=0, sticky='ew', pady=5)
+        
+        # Configuration : espace extensible au milieu
+        frame_btn.grid_columnconfigure(1, weight=1)  # Espace entre Sortie et les autres
+        
+        # Bouton Sortie à gauche
+        tk.Button(
+            frame_btn, 
+            text="Sortie", 
+            command=self.quit,
+            width=10
+        ).grid(row=0, column=0, padx=5)
+        
+        # Boutons à droite (de droite à gauche)
+        tk.Button(
+            frame_btn, 
+            text="Sélection", 
+            command=self.selectionner,
+            width=12
+        ).grid(row=0, column=5, padx=5)
+        
+        tk.Button(
+            frame_btn, 
+            text="Retirer", 
+            command=self.retirer,
+            width=10
+        ).grid(row=0, column=4, padx=5)
+        
+        tk.Button(
+            frame_btn, 
+            text="Nouvelle base", 
+            command=self.nouvelle_base,
+            width=14
+        ).grid(row=0, column=3, padx=5)
+        
+        tk.Button(
+            frame_btn, 
+            text="Browse", 
+            command=self.browse,
+            width=10
+        ).grid(row=0, column=2, padx=5)
+
+    def remplir_listbox(self):
+        """Remplit la listbox avec les bases, dernière utilisée en premier"""
+        self.listbox.delete(0, tk.END)
+
+        # Charger la dernière base utilisée
+        profil = charger_config("profil")
+        last_base = None
+        if isinstance(profil, dict):
+            last_base = profil.get("base_active")
+
+        # Mettre la dernière base en premier
+        if last_base and self.bases:
+            if last_base in self.bases:
+                self.bases.remove(last_base)
+            self.bases.insert(0, last_base)
+
+        # Remplir la listbox
+        if self.bases:
+            for base in self.bases:
+                self.listbox.insert(tk.END, base)
+            
+            # Sélection automatique de la première
+            self.listbox.selection_set(0)
+            self.listbox.activate(0)
+            self.listbox.see(0)
+
+    def selectionner(self):
+        """Sélectionne une base et lance la fenêtre principale"""
+        sel = self.listbox.curselection()
+        if not sel:
+            messagebox.showwarning("Avertissement", "Sélectionnez une base.")
+            return
+        
+        base = self.bases[sel[0]]
+
+        # Sauvegarder dans le profil
+        profil = charger_config("profil") or {}
+        profil["base_active"] = base
+        sauvegarder_config("profil", profil)
+
+        # Créer la connexion DB et lancer
+        db = DB(base)
+        db.connect()
+        self.on_select_db(self, db)
+
+    def retirer(self):
+        """Retire une base de la liste"""
+        sel = self.listbox.curselection()
+        if not sel:
+            messagebox.showwarning("Avertissement", "Sélectionnez une base à retirer.")
+            return
+        
+        idx = sel[0]
+        base_retiree = self.bases[idx]
+        
+        # Confirmation
+        reponse = messagebox.askyesno(
+            "Confirmation",
+            f"Retirer cette base de la liste ?\n\n{base_retiree}\n\n(Le fichier ne sera pas supprimé)"
+        )
+        if not reponse:
+            return
+        
+        del self.bases[idx]
+        self.remplir_listbox()
+        sauvegarder_config("bases", self.bases)
+
+    def nouvelle_base(self):
+        """Crée une nouvelle base de données"""
+        fichier = filedialog.asksaveasfilename(
+            title="Nouvelle base",
+            defaultextension=".db",
+            filetypes=[("SQLite Database", "*.db")]
+        )
+        if not fichier:
+            return
+        
+        # Créer le fichier s'il n'existe pas
+        if not os.path.exists(fichier):
+            open(fichier, "w").close()
+        
+        # Ajouter à la liste si pas déjà présent
+        if fichier not in self.bases:
+            self.bases.append(fichier)
+            self.remplir_listbox()
+            sauvegarder_config("bases", self.bases)
+        
+        # Initialiser la structure de la base
+        db = DB(fichier)
+        db.init_db()
+        
+        messagebox.showinfo("Succès", f"Base créée :\n{fichier}")
+
+    def browse(self):
+        """Ouvre une base existante"""
+        fichier = filedialog.askopenfilename(
+            title="Ouvrir une base existante",
+            filetypes=[("SQLite Database", "*.db"), ("Tous les fichiers", "*.*")]
+        )
+        if not fichier:
+            return
+        
+        # Vérifier que le fichier existe
+        if not os.path.exists(fichier):
+            messagebox.showerror("Erreur", "Le fichier sélectionné n'existe pas.")
+            return
+        
+        # Initialiser self.bases si None
+        if self.bases is None:
+            self.bases = []
+        
+        # Ajouter à la liste si pas déjà présent
+        if fichier not in self.bases:
+            self.bases.append(fichier)
+            self.remplir_listbox()
+            sauvegarder_config("bases", self.bases)
+        else:
+            messagebox.showinfo("Info", "Cette base est déjà dans la liste.")
+
+
+# ------------------------
+# Fonction de lancement
+# ------------------------
+def lancer_fenetre_principale(fenetre_accueil, db):
+    """Crée la fenêtre principale et ferme l'accueil"""
+    fenetre_accueil.withdraw()  # Cacher la fenêtre d'accueil
+    FenetrePrincipale(fenetre_accueil, db)
+
+
+# ------------------------
+# Lancement
+# ------------------------
+if __name__ == "__main__":
+    # Charger le profil (si nécessaire)
+    profil = charger_profil()
+    if profil:
+        base_active = profil.get("base_active", "")
+        dernier_id = profil.get("dernier_id", 0)
+        largeur = profil.get("fenetre_largeur", 900)
+        hauteur = profil.get("fenetre_hauteur", 600)
+
+    app = FenetreAccueil(None, lancer_fenetre_principale)
+    app.mainloop()
