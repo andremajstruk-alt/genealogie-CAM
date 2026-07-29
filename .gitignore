@@ -1,4 +1,52 @@
-pycache/ *.py[cod] *$py.class *.pyo *.pyd .mypy_cache/ .pytest_cache/ pip-wheel-metadata/ *.egg-info/ venv/ env/ ENV/ build/ dist/
-*.db *.sqlite *.sqlite3 CAM/bases/
-Dev/.mypy_cache/ Dev/pycache/ Dev/locals/
-.vscode/ .idea/ *.suo *.user *.sln.user *.log .DS_Store Thumbs.db *~ *.bak *.tmp.vs/ Dev/fichiers avant nettoyage/ Dev/modules en attente/ Dev/modules obsolètes/ Dev/modules obsoletes/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.mypy_cache/
+.pytest_cache/
+pip-wheel-metadata/
+*.egg-info/
+venv/
+env/
+ENV/
+build/
+dist/
+
+# Bases de données
+*.db
+*.sqlite
+*.sqlite3
+bases/
+
+# Dossiers de dev à exclure
+Dev/.mypy_cache/
+Dev/__pycache__/
+Dev/locals/
+Dev/fichiers avant nettoyage/
+Dev/modules en attente/
+Dev/modules obsol*tes/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.user
+
+# Divers
+*.log
+.DS_Store
+Thumbs.db
+*~
+*.bak
+*.tmp
+
+# Fichiers de travail pour la collaboration avec Claude
+Dev/modules/Liste_*.txt
+Dev/modules/modules_Liste_*.txt
+Dev/modules/concat_modules.awk
+Dev/scripts/concat_modules.awk
+Dev/modules/*Copie*.py

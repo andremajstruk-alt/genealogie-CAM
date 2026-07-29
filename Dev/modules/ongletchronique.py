@@ -1,12 +1,68 @@
+"""
+ongletchronique.py — Onglet "Chronique" : récit en prose de la vie d'une
+personne (naissance, parents, enfants, événements), généré à partir des
+templates de phrases JSON (locals/templates.py + locals/template1.py).
+
+⚠️ POINTS REPÉRÉS lors de la revue de code (non corrigés) :
+
+1. DUPLICATION DE LOGIQUE DE RENDU : `render_event()` (méthode de cette
+   classe, ligne ~286) réimplémente exactement ce que fait déjà
+   `chronique_render.construire_phrase_event()` (charger le template via
+   `render_event()` de locals.templates, puis `render_cft_chronicle()`), sans
+   passer par ce module partagé. Pareil pour `afficher_entete()` et
+   `afficher_parents()`, qui construisent leurs dicts `%NN`/`%N`/`%WD`/`%D`/
+   `%P` à la main plutôt que d'appeler `construire_phrase_event()`. Or
+   `chronique_render.py` a précisément été écrit pour être LE point unique de
+   rendu, découplé de Tkinter, en vue d'un futur export rapport/livre (voir
+   son propre docstring). Cette duplication signifie que toute évolution du
+   rendu (nouveau champ, correction de bug) doit être répercutée à deux
+   endroits. À unifier un jour en faisant passer ongletchronique.py par
+   chronique_render.construire_phrase_event() partout.
+
+2. LA SECTION "ÉVÉNEMENTS" NE S'AFFICHE JAMAIS : `afficher_chronique()`
+   récupère la liste des événements via
+   `if hasattr(self.db, "get_events_for_person"): events = self.db.get_events_for_person(...)`.
+   Cette méthode a été retirée de classDB3.DB lors du nettoyage de ce
+   fichier (elle interrogeait `events.person_id`, colonne qui n'existe plus
+   depuis migration_9 — voir classDB3.py). Le `hasattr` renvoie donc
+   maintenant `False`, `events` reste `[]`, et `afficher_events()` n'affiche
+   jamais rien au-delà de la naissance (déjà traitée dans l'en-tête).
+   IMPORTANT : ce n'est pas une régression introduite par le nettoyage —
+   avant suppression, `get_events_for_person()` levait de toute façon une
+   `sqlite3.OperationalError` immédiatement capturée par le `try/except`
+   englobant, avec le même résultat final (`events = []`). Le comportement
+   observable est donc inchangé, mais le problème de fond demeure : pour que
+   la chronique affiche vraiment les événements (mariages, etc.), il faudra
+   écrire une méthode qui interroge `event_ref`/`events` correctement (sur
+   le modèle de `classGestionEvenements.charger_evenements()`), et adapter
+   `render_event()`/`afficher_events()` en conséquence — ces derniers
+   accèdent à `event.place_nom`/`event.misc_texte`/`event.event_code`,
+   attributs qu'une éventuelle ligne `event_ref` récupérée en tuple brut
+   n'aura pas sous cette forme.
+
+3. `afficher_chronique_old()` est une méthode legacy manifestement
+   remplacée par `afficher_chronique()` (jamais appelée nulle part dans ce
+   fichier ni ailleurs). Laissée en l'état, pas supprimée ici — à toi de
+   confirmer qu'elle peut partir.
+"""
+
 import tkinter as tk
 from tkinter import ttk
 from locals.templates import load_templates, render_event
 from locals.template1 import render_cft_chronicle
 from modules.module2fctdate import get_weekday
-from modules.ClassPerson  import * 
+from modules.ClassPerson import *
 from modules.classFamily import *
 
+
 class OngletChronique(ttk.Frame):
+    """
+    Onglet affichant la chronique (récit en prose) d'une personne : en-tête
+    (nom + naissance), parents, enfants, puis événements (voir avertissement
+    #2 en tête de fichier : cette dernière section est actuellement toujours
+    vide pour les bases migrées au schéma event_ref).
+    """
+
     def __init__(self, parent, db, person_id, lang="fr"):
         super().__init__(parent)
         self.db = db
@@ -21,6 +77,11 @@ class OngletChronique(ttk.Frame):
         self.afficher_chronique(indiv)
 
     def afficher_chronique_old(self):
+        """
+        ⚠️ LEGACY, non appelée (voir avertissement #3 en tête de fichier) :
+        première version de l'affichage de chronique, remplacée par
+        afficher_chronique(). Laissée en l'état pour référence historique.
+        """
         # on efface ce qu'il y a déjà'
         self.text.delete("1.0", "end")
         # récupère la personne principale
@@ -181,6 +242,10 @@ class OngletChronique(ttk.Frame):
         self.afficher_enfants(data_enfants, data_individu)
 
         # === ÉVÉNEMENTS ===
+        # ⚠️ Voir avertissement #2 en tête de fichier : hasattr renvoie
+        # toujours False depuis le retrait de get_events_for_person, donc
+        # cette section reste vide (comportement inchangé par rapport à
+        # avant, où l'appel échouait silencieusement de toute façon).
         events = []
         if hasattr(self.db, "get_events_for_person"):
             try:
@@ -190,18 +255,13 @@ class OngletChronique(ttk.Frame):
         self.afficher_events(person, events)
 
     def afficher_entete(self, data):
-        """Affiche l'en-tête : NOM Prénom"""
+        """Affiche l'en-tête : NOM Prénom, puis la phrase de naissance."""
         nom = f"{data['last_name'].upper()} {data['first_name']}"
         self.text.insert("end", f"\n{'='*50}\n")
         self.text.insert("end", f"{nom}\n")
         self.text.insert("end", f"{'='*50}\n\n")
         
         data_birth = {
-            #"first_name": person.first_name,
-            #"last_name": person.last_name,
-            #"weekday": get_weekday(person.birth_date,"fr",False),
-            #"date": person.birth_date,
-            #"place": person.birth_place
             "%NN": data['last_name'].upper(),
             "%N": data['first_name'],
             "%WD": get_weekday(data['birth_date'],"fr",False),
@@ -214,7 +274,7 @@ class OngletChronique(ttk.Frame):
         self.text.insert("end", phrase_nais + "\n")
 
     def afficher_parents(self, data_pere, data_mere,data_individu):
-        """Affiche père et mère"""
+        """Affiche père et mère : nom + phrase de naissance de chacun."""
         if data_pere: 
             data_ddnp = {"%NN": data_pere['last_name'].upper(),
             "%N": data_pere['first_name'],
@@ -246,7 +306,7 @@ class OngletChronique(ttk.Frame):
             self.text.insert("end", "\n")
 
     def afficher_parent(self, role, data):
-        """Affiche un seul parent"""
+        """Affiche une ligne "Rôle : Prénom Nom ;" (utilisé pour parents ET enfants, rôle="• Enfant")."""
         texte = f"{role} : {data['first_name']} {data['last_name']}; "
         """
         if data['birth_date'] or data['birth_place']:
@@ -261,7 +321,7 @@ class OngletChronique(ttk.Frame):
         self.text.insert("end", texte)
 
     def afficher_enfants(self, data_enfants, data_individu):
-        """Affiche tous les enfants"""
+        """Affiche la liste des enfants (dict {id: dict_chronique}), s'il y en a."""
         if data_enfants:
             self.text.insert("end", f" {data_individu["first_name"]} A EU LES ENFANTS SUIVANTS :\n")
         
@@ -269,7 +329,13 @@ class OngletChronique(ttk.Frame):
                 self.afficher_parent("• Enfant", data)
 
     def afficher_events(self, person, events):
-        """Affiche les événements (hors naissance, déjà traitée dans l'en-tête)."""
+        """
+        Affiche les événements (hors naissance, déjà traitée dans l'en-tête).
+
+        ⚠️ Voir avertissement #2 en tête de fichier : `events` est toujours
+        vide en l'état actuel (get_events_for_person indisponible), donc ce
+        bloc ne produit jamais de sortie visible pour l'instant.
+        """
         if events:
             self.text.insert("end", f"{'='*50}\n")
             self.text.insert("end", f"ÉVÉNEMENTS DE {person.last_name.upper()} {person.first_name}\n")
@@ -285,6 +351,11 @@ class OngletChronique(ttk.Frame):
     def render_event(self, event, person):
         """
         Construit la phrase de chronique pour un événement donné.
+
+        ⚠️ Voir avertissement #1 en tête de fichier : réimplémente
+        manuellement ce que fait déjà chronique_render.construire_phrase_event()
+        (mêmes deux étapes render_event + render_cft_chronicle), sans
+        réutiliser ce module partagé. À unifier un jour.
 
         NB : c'est ici que sera branché, dans un second temps, le champ
         "chronique" saisi/affiché dans FenetreEditionEvenement (texte figé
