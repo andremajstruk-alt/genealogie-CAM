@@ -53,4 +53,4 @@ Dev/modules/Liste_*.txt
 Dev/modules/modules_Liste_*.txt
 Dev/modules/concat_modules.awk
 Dev/scripts/concat_modules.awk
-Dev/modules/*Copie*.py
+Dev/**/*Copie*.py
