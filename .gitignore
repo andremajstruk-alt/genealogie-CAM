@@ -1,3 +1,7 @@
+# Fichiers à la racine du projet : tous ignorés (sauf dossiers)
+/*
+!/*/
+
 # Python
 __pycache__/
 *.py[cod]

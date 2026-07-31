@@ -1,1 +1,0 @@
-print("⚙️ Initialisation base de données (à compléter plus tard)")
