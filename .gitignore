@@ -60,3 +60,5 @@ Dev/**/*Copie*.py
 /python Dev/
 /icones/
 /utilitaires/
+/modules/
+config.json
