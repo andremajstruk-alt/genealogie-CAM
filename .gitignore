@@ -54,3 +54,9 @@ Dev/modules/modules_Liste_*.txt
 Dev/modules/concat_modules.awk
 Dev/scripts/concat_modules.awk
 Dev/**/*Copie*.py
+
+# Dossiers hors périmètre Dev/bases
+/developement/
+/python Dev/
+/icones/
+/utilitaires/
